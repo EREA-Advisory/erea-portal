@@ -1,6 +1,6 @@
 {
-  "gerado_em": "29/11/2026 às 14:14",
-  "total": 28,
+  "gerado_em": "29/11/2026 às 19:28",
+  "total": 25,
   "noticias": [
     {
       "id": "e41e6f5809",
@@ -28,7 +28,7 @@
       "headline": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão - Tribuna do Planalto",
       "source": "Tribunadoplanalto",
       "link": "https://tribunadoplanalto.com.br",
-      "time": "hoje, 16:52",
+      "time": "ontem, 16:52",
       "dt_iso": "2026-11-28T19:52:00+00:00",
       "summary": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão &nbsp;&nbsp; Tribuna do Planalto",
       "category": "expansao",
@@ -127,6 +127,26 @@
       ]
     },
     {
+      "id": "ff0ab78dd5",
+      "headline": "HGLG11 conclui compra de fatia restante do galpão G400 - Suno - Investimentos Inteligentes",
+      "source": "Suno",
+      "link": "https://www.suno.com.br",
+      "time": "26/11 às 19:39",
+      "dt_iso": "2026-11-26T22:39:58+00:00",
+      "summary": "HGLG11 conclui compra de fatia restante do galpão G400 &nbsp;&nbsp; Suno - Investimentos Inteligentes",
+      "category": "logistica",
+      "keywords": [
+        "galpão",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "cce354f827",
       "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
       "source": "E-commerce Brasil",
@@ -170,7 +190,7 @@
       "headline": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões - TV Sim Brasil",
       "source": "Tvsimbrasil",
       "link": "https://tvsimbrasil.com.br",
-      "time": "ontem, 17:49",
+      "time": "27/11 às 17:49",
       "dt_iso": "2026-11-27T20:49:23+00:00",
       "summary": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões &nbsp;&nbsp; TV Sim Brasil",
       "category": "ecommerce",
@@ -268,7 +288,7 @@
       "headline": "C.Vale investe R$ 50 milhões e amplia capacidade de armazenagem em Alto Piquiri - O Presente Rural",
       "source": "Opresenterural",
       "link": "https://opresenterural.com.br",
-      "time": "ontem, 18:32",
+      "time": "27/11 às 18:32",
       "dt_iso": "2026-11-27T21:32:21+00:00",
       "summary": "C.Vale investe R$ 50 milhões e amplia capacidade de armazenagem em Alto Piquiri &nbsp;&nbsp; O Presente Rural",
       "category": "logistica",
@@ -307,7 +327,7 @@
       "headline": "Maersk testa câmeras a bordo para ampliar proteção a cadeias de suprimento - Portos e Navios",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br",
-      "time": "ontem, 17:14",
+      "time": "27/11 às 17:14",
       "dt_iso": "2026-11-27T20:14:28+00:00",
       "summary": "Maersk testa câmeras a bordo para ampliar proteção a cadeias de suprimento &nbsp;&nbsp; Portos e Navios",
       "category": "logistica",
@@ -317,44 +337,6 @@
       ],
       "score": 6,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "26e2026837",
-      "headline": "Assaí confirma abertura de sua terceira unidade em Osasco (SP) - Sincovaga Notícias",
-      "source": "Sincovaganoticias",
-      "link": "https://www.sincovaganoticias.com.br",
-      "time": "24/11 às 14:37",
-      "dt_iso": "2026-11-24T17:37:00+00:00",
-      "summary": "Assaí confirma abertura de sua terceira unidade em Osasco (SP) &nbsp;&nbsp; Sincovaga Notícias",
-      "category": "logistica",
-      "keywords": [
-        "assaí",
-        "abertura"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "bbc07533bf",
-      "headline": "Assaí inaugura terceira loja em Osasco no dia 1º de dezembro com farmácia e mais de 300 vagas de estacionamento - Correio Paulista",
-      "source": "Correiopaulista",
-      "link": "https://correiopaulista.com",
-      "time": "23/11 às 14:17",
-      "dt_iso": "2026-11-23T17:17:11+00:00",
-      "summary": "Assaí inaugura terceira loja em Osasco no dia 1º de dezembro com farmácia e mais de 300 vagas de estacionamento &nbsp;&nbsp; Correio Paulista",
-      "category": "logistica",
-      "keywords": [
-        "assaí",
-        "inaugura"
-      ],
-      "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
@@ -417,30 +399,11 @@
       ]
     },
     {
-      "id": "2898a2e2cc",
-      "headline": "Volparts expande operações no Sul e digitaliza cadeia logística de reposição pesada com soluções TOTVS - Brasil Inovador",
-      "source": "Brasilinovador",
-      "link": "https://brasilinovador.com.br",
-      "time": "25/11 às 00:50",
-      "dt_iso": "2026-11-25T03:50:08+00:00",
-      "summary": "Volparts expande operações no Sul e digitaliza cadeia logística de reposição pesada com soluções TOTVS &nbsp;&nbsp; Brasil Inovador",
-      "category": "logistica",
-      "keywords": [
-        "cadeia logística",
-        "expande"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "3f0c39eade",
       "headline": "Master Freios expande operação logística internacional - Sala da Notícia",
       "source": "Portal",
       "link": "https://portal.saladanoticia.com.br",
-      "time": "ontem, 17:08",
+      "time": "27/11 às 17:08",
       "dt_iso": "2026-11-27T20:08:59+00:00",
       "summary": "Master Freios expande operação logística internacional &nbsp;&nbsp; Sala da Notícia",
       "category": "logistica",
@@ -490,25 +453,6 @@
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "34174fa6b2",
-      "headline": "Mercado livre de energia se abre a novos consumidores, mas economia dependerá da gestão dos contratos - Administradores",
-      "source": "Administradores",
-      "link": "https://www.administradores.com.br",
-      "time": "23/11 às 18:00",
-      "dt_iso": "2026-11-23T21:00:58+00:00",
-      "summary": "Mercado livre de energia se abre a novos consumidores, mas economia dependerá da gestão dos contratos &nbsp;&nbsp; Administradores",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "E-commerce"
       ]
     },
     {
