@@ -1,6 +1,6 @@
 {
-  "gerado_em": "28/11/2026 às 19:22",
-  "total": 26,
+  "gerado_em": "29/11/2026 às 14:14",
+  "total": 28,
   "noticias": [
     {
       "id": "e41e6f5809",
@@ -49,7 +49,7 @@
       "headline": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos - Real News",
       "source": "Realnews",
       "link": "https://realnews.com.br",
-      "time": "hoje, 20:41",
+      "time": "ontem, 20:41",
       "dt_iso": "2026-11-27T23:41:28+00:00",
       "summary": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos &nbsp;&nbsp; Real News",
       "category": "ecommerce",
@@ -127,26 +127,6 @@
       ]
     },
     {
-      "id": "ff0ab78dd5",
-      "headline": "HGLG11 conclui compra de fatia restante do galpão G400 - Suno - Investimentos Inteligentes",
-      "source": "Suno",
-      "link": "https://www.suno.com.br",
-      "time": "ontem, 19:39",
-      "dt_iso": "2026-11-26T22:39:58+00:00",
-      "summary": "HGLG11 conclui compra de fatia restante do galpão G400 &nbsp;&nbsp; Suno - Investimentos Inteligentes",
-      "category": "logistica",
-      "keywords": [
-        "galpão",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "cce354f827",
       "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
       "source": "E-commerce Brasil",
@@ -209,7 +189,7 @@
       "headline": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição - Valor Econômico",
       "source": "Valor Econômico",
       "link": "https://valor.globo.com",
-      "time": "hoje, 19:28",
+      "time": "ontem, 19:28",
       "dt_iso": "2026-11-27T22:28:06+00:00",
       "summary": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição &nbsp;&nbsp; Valor Econômico",
       "category": "logistica",
@@ -228,7 +208,7 @@
       "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
       "source": "Exame",
       "link": "https://exame.com",
-      "time": "ontem, 07:03",
+      "time": "27/11 às 07:03",
       "dt_iso": "2026-11-27T10:03:24+00:00",
       "summary": "Enquanto Mobly e Tok&amp;Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA &nbsp;&nbsp; Exame",
       "category": "logistica",
@@ -261,25 +241,6 @@
       "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Investimento"
-      ]
-    },
-    {
-      "id": "65eb9213c3",
-      "headline": "BTG Pactual fecha acordo de R$ 964,7 milhões por participações em três megagalpões logísticos no Brasil, com 182 mil m² para Mercado Livre e Amazon - CPG Click Petróleo e Gás",
-      "source": "Clickpetroleoegas",
-      "link": "https://clickpetroleoegas.com.br",
-      "time": "25/11 às 21:18",
-      "dt_iso": "2026-11-26T00:18:00+00:00",
-      "summary": "BTG Pactual fecha acordo de R$ 964,7 milhões por participações em três megagalpões logísticos no Brasil, com 182 mil m² para Mercado Livre e Amazon &nbsp;&nbsp; CPG Click Petróleo e Gás",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "galpões"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "E-commerce"
       ]
     },
     {
@@ -323,20 +284,20 @@
       ]
     },
     {
-      "id": "ac7eab3dfe",
-      "headline": "Total Express investe mais de R$ 100 milhões para a Black Friday 2026 - Mundo Logística",
+      "id": "6b3229d803",
+      "headline": "Multilog inaugura terminal alfandegado em Santos (SP) - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "24/11 às 12:05",
-      "dt_iso": "2026-11-24T15:05:07+00:00",
-      "summary": "Total Express investe mais de R$ 100 milhões para a Black Friday 2026 &nbsp;&nbsp; Mundo Logística",
+      "time": "24/11 às 11:28",
+      "dt_iso": "2026-11-24T14:28:17+00:00",
+      "summary": "Multilog inaugura terminal alfandegado em Santos (SP) &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
       "keywords": [
-        "total express",
-        "investe"
+        "multilog",
+        "inaugura"
       ],
       "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
@@ -361,11 +322,49 @@
       ]
     },
     {
+      "id": "26e2026837",
+      "headline": "Assaí confirma abertura de sua terceira unidade em Osasco (SP) - Sincovaga Notícias",
+      "source": "Sincovaganoticias",
+      "link": "https://www.sincovaganoticias.com.br",
+      "time": "24/11 às 14:37",
+      "dt_iso": "2026-11-24T17:37:00+00:00",
+      "summary": "Assaí confirma abertura de sua terceira unidade em Osasco (SP) &nbsp;&nbsp; Sincovaga Notícias",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "abertura"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "bbc07533bf",
+      "headline": "Assaí inaugura terceira loja em Osasco no dia 1º de dezembro com farmácia e mais de 300 vagas de estacionamento - Correio Paulista",
+      "source": "Correiopaulista",
+      "link": "https://correiopaulista.com",
+      "time": "23/11 às 14:17",
+      "dt_iso": "2026-11-23T17:17:11+00:00",
+      "summary": "Assaí inaugura terceira loja em Osasco no dia 1º de dezembro com farmácia e mais de 300 vagas de estacionamento &nbsp;&nbsp; Correio Paulista",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "6d7d1e0aec",
       "headline": "Lojas Colombo inaugura primeira loja em Ourinhos e reforça presença no interior paulista - Passando a Régua",
       "source": "Passandoaregua",
       "link": "https://www.passandoaregua.com.br",
-      "time": "hoje, 09:29",
+      "time": "ontem, 09:29",
       "dt_iso": "2026-11-28T12:29:00+00:00",
       "summary": "Lojas Colombo inaugura primeira loja em Ourinhos e reforça presença no interior paulista &nbsp;&nbsp; Passando a Régua",
       "category": "logistica",
@@ -377,25 +376,6 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "4247cd9da4",
-      "headline": "Expansão da Embraer na Ásia-Pacífico consolida suporte e frota regional - Brasil Inovador",
-      "source": "Brasilinovador",
-      "link": "https://brasilinovador.com.br",
-      "time": "25/11 às 16:10",
-      "dt_iso": "2026-11-25T19:10:09+00:00",
-      "summary": "Expansão da Embraer na Ásia-Pacífico consolida suporte e frota regional &nbsp;&nbsp; Brasil Inovador",
-      "category": "expansao",
-      "keywords": [
-        "embraer",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -437,22 +417,41 @@
       ]
     },
     {
-      "id": "7bf559576a",
-      "headline": "PZ Log aposta em galpões modulares para atender expansão empresarial - Olhar Direto",
-      "source": "Olhardireto",
-      "link": "https://www.olhardireto.com.br",
-      "time": "24/11 às 17:38",
-      "dt_iso": "2026-11-24T20:38:00+00:00",
-      "summary": "PZ Log aposta em galpões modulares para atender expansão empresarial &nbsp;&nbsp; Olhar Direto",
-      "category": "expansao",
+      "id": "2898a2e2cc",
+      "headline": "Volparts expande operações no Sul e digitaliza cadeia logística de reposição pesada com soluções TOTVS - Brasil Inovador",
+      "source": "Brasilinovador",
+      "link": "https://brasilinovador.com.br",
+      "time": "25/11 às 00:50",
+      "dt_iso": "2026-11-25T03:50:08+00:00",
+      "summary": "Volparts expande operações no Sul e digitaliza cadeia logística de reposição pesada com soluções TOTVS &nbsp;&nbsp; Brasil Inovador",
+      "category": "logistica",
       "keywords": [
-        "galpões",
-        "expansão"
+        "cadeia logística",
+        "expande"
       ],
       "score": 6,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Expansão"
+        "Logística"
+      ]
+    },
+    {
+      "id": "3f0c39eade",
+      "headline": "Master Freios expande operação logística internacional - Sala da Notícia",
+      "source": "Portal",
+      "link": "https://portal.saladanoticia.com.br",
+      "time": "ontem, 17:08",
+      "dt_iso": "2026-11-27T20:08:59+00:00",
+      "summary": "Master Freios expande operação logística internacional &nbsp;&nbsp; Sala da Notícia",
+      "category": "logistica",
+      "keywords": [
+        "operação logística",
+        "expande"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -470,6 +469,44 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "6c359b2b55",
+      "headline": "Black Friday: Total Express investe R$ 100 milhões para acelerar entregas - Agência Transporte Moderno",
+      "source": "Transportemoderno",
+      "link": "https://transportemoderno.com.br",
+      "time": "24/11 às 09:00",
+      "dt_iso": "2026-11-24T12:00:00+00:00",
+      "summary": "Black Friday: Total Express investe R$ 100 milhões para acelerar entregas &nbsp;&nbsp; Agência Transporte Moderno",
+      "category": "logistica",
+      "keywords": [
+        "total express",
+        "investe"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "34174fa6b2",
+      "headline": "Mercado livre de energia se abre a novos consumidores, mas economia dependerá da gestão dos contratos - Administradores",
+      "source": "Administradores",
+      "link": "https://www.administradores.com.br",
+      "time": "23/11 às 18:00",
+      "dt_iso": "2026-11-23T21:00:58+00:00",
+      "summary": "Mercado livre de energia se abre a novos consumidores, mas economia dependerá da gestão dos contratos &nbsp;&nbsp; Administradores",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
       ]
