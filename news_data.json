@@ -1,5 +1,435 @@
 {
-  "gerado_em": "01/12/2026 às 03:39",
-  "total": 0,
-  "noticias": []
+  "gerado_em": "02/12/2026 às 03:13",
+  "total": 22,
+  "noticias": [
+    {
+      "id": "d07c3d0d99",
+      "headline": "Mercado Livre mantém a liderança e Shopee cresce 161%: como a logística de fulfillment transformou a Black Friday no Brasil - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "ontem, 10:06",
+      "dt_iso": "2026-11-30T13:06:00+00:00",
+      "summary": "Mercado Livre mantém a liderança e Shopee cresce 161%: como a logística de fulfillment transformou a Black Friday no Brasil &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "mercado livre",
+        "shopee",
+        "fulfillment",
+        "cresce"
+      ],
+      "score": 9,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "Destaque",
+        "Logística"
+      ]
+    },
+    {
+      "id": "90b6691e15",
+      "headline": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão - Tribuna do Planalto",
+      "source": "Tribunadoplanalto",
+      "link": "https://tribunadoplanalto.com.br",
+      "time": "28/11 às 16:52",
+      "dt_iso": "2026-11-28T19:52:00+00:00",
+      "summary": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão &nbsp;&nbsp; Tribuna do Planalto",
+      "category": "expansao",
+      "keywords": [
+        "galpão",
+        "amplia",
+        "novo galpão",
+        "investe"
+      ],
+      "score": 8,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "e594e2305b",
+      "headline": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos - Real News",
+      "source": "Realnews",
+      "link": "https://realnews.com.br",
+      "time": "27/11 às 20:41",
+      "dt_iso": "2026-11-27T23:41:28+00:00",
+      "summary": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos &nbsp;&nbsp; Real News",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "centro de distribuição",
+        "inaugura"
+      ],
+      "score": 8,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Destaque",
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "3639a18999",
+      "headline": "Mercardo Livre e Shopee dominam locação de galpões em 2026 - Valor Econômico",
+      "source": "Valor Econômico",
+      "link": "https://valor.globo.com",
+      "time": "26/11 às 05:00",
+      "dt_iso": "2026-11-26T08:00:01+00:00",
+      "summary": "Mercardo Livre e Shopee dominam locação de galpões em 2026 &nbsp;&nbsp; Valor Econômico",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "galpões",
+        "locação"
+      ],
+      "score": 8,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Destaque",
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "9d2db899c1",
+      "headline": "DHL Supply Chain implementa agentes de IA em operações no Brasil e México - Mundo Logística",
+      "source": "Mundo Logística",
+      "link": "https://mundologistica.com.br",
+      "time": "hoje, 14:46",
+      "dt_iso": "2026-12-01T17:46:22+00:00",
+      "summary": "DHL Supply Chain implementa agentes de IA em operações no Brasil e México &nbsp;&nbsp; Mundo Logística",
+      "category": "logistica",
+      "keywords": [
+        "dhl",
+        "supply chain"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "a3b0dd27de",
+      "headline": "ID Logistics assume operação logística da LVMH Beauty no Brasil - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "25/11 às 11:02",
+      "dt_iso": "2026-11-25T14:02:50+00:00",
+      "summary": "ID Logistics assume operação logística da LVMH Beauty no Brasil &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "id logistics",
+        "operação logística"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "5ac18b3fc2",
+      "headline": "Mercado Livre cresce sem frota própria e amplia rede logística - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://www.modaisemfoco.com.br",
+      "time": "hoje, 14:55",
+      "dt_iso": "2026-12-01T17:55:00+00:00",
+      "summary": "Mercado Livre cresce sem frota própria e amplia rede logística &nbsp;&nbsp; Modais em Foco",
+      "category": "logistica",
+      "keywords": [
+        "mercado livre",
+        "amplia",
+        "cresce"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "0b3ecafaa1",
+      "headline": "Novo centro de distribuição da Shopee entra em operação em São José do Rio Preto - Andravirtual",
+      "source": "Andravirtual",
+      "link": "https://andravirtual.com.br",
+      "time": "29/11 às 19:06",
+      "dt_iso": "2026-11-29T22:06:23+00:00",
+      "summary": "Novo centro de distribuição da Shopee entra em operação em São José do Rio Preto &nbsp;&nbsp; Andravirtual",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "centro de distribuição"
+      ],
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "cce354f827",
+      "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br",
+      "time": "26/11 às 16:45",
+      "dt_iso": "2026-11-26T19:45:00+00:00",
+      "summary": "DHL reforça operação logística para alta de 19% no volume do e-commerce &nbsp;&nbsp; E-Commerce Brasil",
+      "category": "logistica",
+      "keywords": [
+        "dhl",
+        "operação logística"
+      ],
+      "score": 7,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "d21c6e7270",
+      "headline": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões - TV Sim Brasil",
+      "source": "Tvsimbrasil",
+      "link": "https://tvsimbrasil.com.br",
+      "time": "27/11 às 17:49",
+      "dt_iso": "2026-11-27T20:49:23+00:00",
+      "summary": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões &nbsp;&nbsp; TV Sim Brasil",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "galpões"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "3f1b174190",
+      "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
+      "source": "Diariodolitoral",
+      "link": "https://www.diariodolitoral.com.br",
+      "time": "hoje, 18:00",
+      "dt_iso": "2026-12-01T21:00:00+00:00",
+      "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "829f1d0b3e",
+      "headline": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição - Valor Econômico",
+      "source": "Valor Econômico",
+      "link": "https://valor.globo.com",
+      "time": "27/11 às 16:14",
+      "dt_iso": "2026-11-27T19:14:55+00:00",
+      "summary": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição &nbsp;&nbsp; Valor Econômico",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "centro de distribuição"
+      ],
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Intenção declarada de expansão — janela de prospecção ativa.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "56bee4d123",
+      "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
+      "source": "Exame",
+      "link": "https://exame.com",
+      "time": "27/11 às 11:33",
+      "dt_iso": "2026-11-27T14:33:29+00:00",
+      "summary": "Enquanto Mobly e Tok&amp;Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA &nbsp;&nbsp; Exame",
+      "category": "logistica",
+      "keywords": [
+        "tok&stok",
+        "mobly",
+        "abre"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "ce1985b935",
+      "headline": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição - Canal Solar",
+      "source": "Canalsolar",
+      "link": "https://canalsolar.com.br",
+      "time": "hoje, 13:28",
+      "dt_iso": "2026-12-01T16:28:58+00:00",
+      "summary": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição &nbsp;&nbsp; Canal Solar",
+      "category": "expansao",
+      "keywords": [
+        "centros de distribuição",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "df26d99e89",
+      "headline": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "ontem, 08:15",
+      "dt_iso": "2026-11-30T11:15:00+00:00",
+      "summary": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "armazenagem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "17c1664e05",
+      "headline": "Maersk testa câmeras a bordo para ampliar proteção a cadeias de suprimento - Portos e Navios",
+      "source": "Portos e Navios",
+      "link": "https://www.portosenavios.com.br",
+      "time": "27/11 às 17:14",
+      "dt_iso": "2026-11-27T20:14:28+00:00",
+      "summary": "Maersk testa câmeras a bordo para ampliar proteção a cadeias de suprimento &nbsp;&nbsp; Portos e Navios",
+      "category": "logistica",
+      "keywords": [
+        "maersk",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "820e6ed790",
+      "headline": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos - Paraná Central",
+      "source": "Paranacentral",
+      "link": "https://paranacentral.com.br",
+      "time": "ontem, 22:57",
+      "dt_iso": "2026-12-01T01:57:32+00:00",
+      "summary": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos &nbsp;&nbsp; Paraná Central",
+      "category": "logistica",
+      "keywords": [
+        "grupo muffato",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "ff42a59c29",
+      "headline": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa - SuperHiper",
+      "source": "Superhiper",
+      "link": "https://www.superhiper.com.br",
+      "time": "hoje, 16:15",
+      "dt_iso": "2026-12-01T19:15:18+00:00",
+      "summary": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa &nbsp;&nbsp; SuperHiper",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "10707e83a7",
+      "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
+      "source": "Estadão",
+      "link": "https://www.estadao.com.br",
+      "time": "hoje, 20:24",
+      "dt_iso": "2026-12-01T23:24:58+00:00",
+      "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
+      "category": "expansao",
+      "keywords": [
+        "mercado livre",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "c39b8f453f",
+      "headline": "Assaí abre todas as 313 lojas às 6h na Black Friday com mais de 7 mil ofertas de alimentos a eletrodomésticos - NSC Total",
+      "source": "NSC Total",
+      "link": "https://www.nsctotal.com.br",
+      "time": "26/11 às 12:47",
+      "dt_iso": "2026-11-26T15:47:10+00:00",
+      "summary": "Assaí abre todas as 313 lojas às 6h na Black Friday com mais de 7 mil ofertas de alimentos a eletrodomésticos &nbsp;&nbsp; NSC Total",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "6e4bde332c",
+      "headline": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa - E-Commerce Brasil",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br",
+      "time": "hoje, 15:51",
+      "dt_iso": "2026-12-01T18:51:29+00:00",
+      "summary": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa &nbsp;&nbsp; E-Commerce Brasil",
+      "category": "ecommerce",
+      "keywords": [
+        "natura",
+        "cresce"
+      ],
+      "score": 6,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "2268ea83fa",
+      "headline": "Mercado de tratamentos contra pulgas e carrapatos até 2035: humanização dos PETs e assinaturas no e-commerce impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
+      "source": "Indexbox",
+      "link": "https://www.indexbox.io",
+      "time": "25/11 às 19:51",
+      "dt_iso": "2026-11-25T22:51:04+00:00",
+      "summary": "Mercado de tratamentos contra pulgas e carrapatos até 2035: humanização dos PETs e assinaturas no e-commerce impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
+      "category": "ecommerce",
+      "keywords": [
+        "natura",
+        "crescimento"
+      ],
+      "score": 6,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "E-commerce"
+      ]
+    }
+  ]
 }
