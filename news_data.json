@@ -1,13 +1,13 @@
 {
-  "gerado_em": "02/12/2026 às 03:13",
-  "total": 22,
+  "gerado_em": "02/12/2026 às 10:32",
+  "total": 20,
   "noticias": [
     {
       "id": "d07c3d0d99",
       "headline": "Mercado Livre mantém a liderança e Shopee cresce 161%: como a logística de fulfillment transformou a Black Friday no Brasil - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 10:06",
+      "time": "30/11 às 10:06",
       "dt_iso": "2026-11-30T13:06:00+00:00",
       "summary": "Mercado Livre mantém a liderança e Shopee cresce 161%: como a logística de fulfillment transformou a Black Friday no Brasil &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -85,6 +85,25 @@
       "badges": [
         "Destaque",
         "E-commerce"
+      ]
+    },
+    {
+      "id": "cb62bf3a6c",
+      "headline": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí - Giro de Gravataí",
+      "source": "Girodegravatai",
+      "link": "https://girodegravatai.com.br",
+      "time": "ontem, 12:29",
+      "dt_iso": "2026-11-30T15:29:46+00:00",
+      "summary": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí &nbsp;&nbsp; Giro de Gravataí",
+      "category": "logistica",
+      "keywords": [
+        "mercado livre",
+        "operações logísticas"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -184,41 +203,23 @@
       ]
     },
     {
-      "id": "d21c6e7270",
-      "headline": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões - TV Sim Brasil",
-      "source": "Tvsimbrasil",
-      "link": "https://tvsimbrasil.com.br",
-      "time": "27/11 às 17:49",
-      "dt_iso": "2026-11-27T20:49:23+00:00",
-      "summary": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões &nbsp;&nbsp; TV Sim Brasil",
-      "category": "ecommerce",
+      "id": "56bee4d123",
+      "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
+      "source": "Exame",
+      "link": "https://exame.com",
+      "time": "27/11 às 11:33",
+      "dt_iso": "2026-11-27T14:33:29+00:00",
+      "summary": "Enquanto Mobly e Tok&amp;Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA &nbsp;&nbsp; Exame",
+      "category": "logistica",
       "keywords": [
-        "mercado livre",
-        "galpões"
+        "tok&stok",
+        "mobly",
+        "abre"
       ],
       "score": 7,
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "3f1b174190",
-      "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
-      "source": "Diariodolitoral",
-      "link": "https://www.diariodolitoral.com.br",
-      "time": "hoje, 18:00",
-      "dt_iso": "2026-12-01T21:00:00+00:00",
-      "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "galpão"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "E-commerce"
+        "Logística"
       ]
     },
     {
@@ -236,26 +237,6 @@
       ],
       "score": 7,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Intenção declarada de expansão — janela de prospecção ativa.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "56bee4d123",
-      "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "27/11 às 11:33",
-      "dt_iso": "2026-11-27T14:33:29+00:00",
-      "summary": "Enquanto Mobly e Tok&amp;Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA &nbsp;&nbsp; Exame",
-      "category": "logistica",
-      "keywords": [
-        "tok&stok",
-        "mobly",
-        "abre"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
@@ -284,7 +265,7 @@
       "headline": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 08:15",
+      "time": "30/11 às 08:15",
       "dt_iso": "2026-11-30T11:15:00+00:00",
       "summary": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -405,25 +386,6 @@
       "keywords": [
         "natura",
         "cresce"
-      ],
-      "score": 6,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "2268ea83fa",
-      "headline": "Mercado de tratamentos contra pulgas e carrapatos até 2035: humanização dos PETs e assinaturas no e-commerce impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
-      "source": "Indexbox",
-      "link": "https://www.indexbox.io",
-      "time": "25/11 às 19:51",
-      "dt_iso": "2026-11-25T22:51:04+00:00",
-      "summary": "Mercado de tratamentos contra pulgas e carrapatos até 2035: humanização dos PETs e assinaturas no e-commerce impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
-      "category": "ecommerce",
-      "keywords": [
-        "natura",
-        "crescimento"
       ],
       "score": 6,
       "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
