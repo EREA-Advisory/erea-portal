@@ -1,6 +1,6 @@
 {
-  "gerado_em": "02/12/2026 às 10:32",
-  "total": 20,
+  "gerado_em": "03/12/2026 às 07:45",
+  "total": 26,
   "noticias": [
     {
       "id": "d07c3d0d99",
@@ -25,24 +25,25 @@
       ]
     },
     {
-      "id": "90b6691e15",
-      "headline": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão - Tribuna do Planalto",
-      "source": "Tribunadoplanalto",
-      "link": "https://tribunadoplanalto.com.br",
-      "time": "28/11 às 16:52",
-      "dt_iso": "2026-11-28T19:52:00+00:00",
-      "summary": "Aeroporto de Goiânia amplia exploração comercial de terrenos da União e investe em novo galpão &nbsp;&nbsp; Tribuna do Planalto",
-      "category": "expansao",
+      "id": "d7865c18bc",
+      "headline": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos - Suno - Investimentos Inteligentes",
+      "source": "Suno",
+      "link": "https://www.suno.com.br",
+      "time": "hoje, 15:02",
+      "dt_iso": "2026-12-02T18:02:26+00:00",
+      "summary": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos &nbsp;&nbsp; Suno - Investimentos Inteligentes",
+      "category": "ecommerce",
       "keywords": [
+        "shopee",
         "galpão",
-        "amplia",
-        "novo galpão",
-        "investe"
+        "investimento",
+        "investimentos"
       ],
-      "score": 8,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "score": 9,
+      "relevance": "Investimento anunciado — capital disponível para expansão física. Região(ões) mencionada(s): Guarulhos.",
       "badges": [
-        "Expansão"
+        "Destaque",
+        "E-commerce"
       ]
     },
     {
@@ -67,51 +68,11 @@
       ]
     },
     {
-      "id": "3639a18999",
-      "headline": "Mercardo Livre e Shopee dominam locação de galpões em 2026 - Valor Econômico",
-      "source": "Valor Econômico",
-      "link": "https://valor.globo.com",
-      "time": "26/11 às 05:00",
-      "dt_iso": "2026-11-26T08:00:01+00:00",
-      "summary": "Mercardo Livre e Shopee dominam locação de galpões em 2026 &nbsp;&nbsp; Valor Econômico",
-      "category": "ecommerce",
-      "keywords": [
-        "shopee",
-        "galpões",
-        "locação"
-      ],
-      "score": 8,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Destaque",
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "cb62bf3a6c",
-      "headline": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí - Giro de Gravataí",
-      "source": "Girodegravatai",
-      "link": "https://girodegravatai.com.br",
-      "time": "ontem, 12:29",
-      "dt_iso": "2026-11-30T15:29:46+00:00",
-      "summary": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí &nbsp;&nbsp; Giro de Gravataí",
-      "category": "logistica",
-      "keywords": [
-        "mercado livre",
-        "operações logísticas"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "9d2db899c1",
       "headline": "DHL Supply Chain implementa agentes de IA em operações no Brasil e México - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "hoje, 14:46",
+      "time": "ontem, 14:46",
       "dt_iso": "2026-12-01T17:46:22+00:00",
       "summary": "DHL Supply Chain implementa agentes de IA em operações no Brasil e México &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -126,30 +87,11 @@
       ]
     },
     {
-      "id": "a3b0dd27de",
-      "headline": "ID Logistics assume operação logística da LVMH Beauty no Brasil - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "25/11 às 11:02",
-      "dt_iso": "2026-11-25T14:02:50+00:00",
-      "summary": "ID Logistics assume operação logística da LVMH Beauty no Brasil &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "id logistics",
-        "operação logística"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "5ac18b3fc2",
       "headline": "Mercado Livre cresce sem frota própria e amplia rede logística - Modais em Foco",
       "source": "Modais em Foco",
       "link": "https://www.modaisemfoco.com.br",
-      "time": "hoje, 14:55",
+      "time": "ontem, 14:55",
       "dt_iso": "2026-12-01T17:55:00+00:00",
       "summary": "Mercado Livre cresce sem frota própria e amplia rede logística &nbsp;&nbsp; Modais em Foco",
       "category": "logistica",
@@ -160,6 +102,141 @@
       ],
       "score": 7,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "37778d3ab7",
+      "headline": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios - Investidor10",
+      "source": "Investidor10",
+      "link": "https://investidor10.com.br",
+      "time": "hoje, 16:41",
+      "dt_iso": "2026-12-02T19:41:00+00:00",
+      "summary": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios &nbsp;&nbsp; Investidor10",
+      "category": "investimento",
+      "keywords": [
+        "correios",
+        "galpões"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
+      "id": "9b552cd44b",
+      "headline": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
+      "source": "Fiis",
+      "link": "https://fiis.com.br",
+      "time": "hoje, 14:56",
+      "dt_iso": "2026-12-02T17:56:14+00:00",
+      "summary": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos &nbsp;&nbsp; Fiis",
+      "category": "investimento",
+      "keywords": [
+        "shopee",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Intenção declarada de expansão — janela de prospecção ativa. Região(ões) mencionada(s): Guarulhos.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
+      "id": "9d2a739988",
+      "headline": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES - Suno - Investimentos Inteligentes",
+      "source": "Suno",
+      "link": "https://www.suno.com.br",
+      "time": "hoje, 19:15",
+      "dt_iso": "2026-12-02T22:15:45+00:00",
+      "summary": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES &nbsp;&nbsp; Suno - Investimentos Inteligentes",
+      "category": "investimento",
+      "keywords": [
+        "imóvel logístico",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
+      "id": "cce354f827",
+      "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br",
+      "time": "26/11 às 16:45",
+      "dt_iso": "2026-11-26T19:45:00+00:00",
+      "summary": "DHL reforça operação logística para alta de 19% no volume do e-commerce &nbsp;&nbsp; E-Commerce Brasil",
+      "category": "logistica",
+      "keywords": [
+        "dhl",
+        "operação logística"
+      ],
+      "score": 7,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "60638faf57",
+      "headline": "Anac autoriza ampliação de frotas da Gol e Latam com modelo Airbus A330-941 e Embraer E195-E2 - TNOnline - TNOnline",
+      "source": "UOL",
+      "link": "https://tnonline.uol.com.br",
+      "time": "hoje, 13:01",
+      "dt_iso": "2026-12-02T16:01:00+00:00",
+      "summary": "Anac autoriza ampliação de frotas da Gol e Latam com modelo Airbus A330-941 e Embraer E195-E2 - TNOnline &nbsp;&nbsp; TNOnline",
+      "category": "expansao",
+      "keywords": [
+        "embraer",
+        "amplia",
+        "ampliação"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "3f1b174190",
+      "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
+      "source": "Diariodolitoral",
+      "link": "https://www.diariodolitoral.com.br",
+      "time": "ontem, 18:00",
+      "dt_iso": "2026-12-01T21:00:00+00:00",
+      "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "829f1d0b3e",
+      "headline": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição - Valor Econômico",
+      "source": "Valor Econômico",
+      "link": "https://valor.globo.com",
+      "time": "27/11 às 16:14",
+      "dt_iso": "2026-11-27T19:14:55+00:00",
+      "summary": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição &nbsp;&nbsp; Valor Econômico",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "centro de distribuição"
+      ],
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Logística"
       ]
@@ -184,25 +261,6 @@
       ]
     },
     {
-      "id": "cce354f827",
-      "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
-      "source": "E-commerce Brasil",
-      "link": "https://www.ecommercebrasil.com.br",
-      "time": "26/11 às 16:45",
-      "dt_iso": "2026-11-26T19:45:00+00:00",
-      "summary": "DHL reforça operação logística para alta de 19% no volume do e-commerce &nbsp;&nbsp; E-Commerce Brasil",
-      "category": "logistica",
-      "keywords": [
-        "dhl",
-        "operação logística"
-      ],
-      "score": 7,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "56bee4d123",
       "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
       "source": "Exame",
@@ -223,20 +281,40 @@
       ]
     },
     {
-      "id": "829f1d0b3e",
-      "headline": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição - Valor Econômico",
-      "source": "Valor Econômico",
-      "link": "https://valor.globo.com",
-      "time": "27/11 às 16:14",
-      "dt_iso": "2026-11-27T19:14:55+00:00",
-      "summary": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição &nbsp;&nbsp; Valor Econômico",
-      "category": "logistica",
+      "id": "403ebe6fce",
+      "headline": "Magalu (MGLU3) vota fim da poison pill e ampliação de capital em assembleia nesta quarta-feira - Gazeta Mercantil",
+      "source": "Gazetamercantil",
+      "link": "https://gazetamercantil.com",
+      "time": "hoje, 12:19",
+      "dt_iso": "2026-12-02T15:19:56+00:00",
+      "summary": "Magalu (MGLU3) vota fim da poison pill e ampliação de capital em assembleia nesta quarta-feira &nbsp;&nbsp; Gazeta Mercantil",
+      "category": "expansao",
       "keywords": [
         "magalu",
-        "centro de distribuição"
+        "amplia",
+        "ampliação"
       ],
       "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Intenção declarada de expansão — janela de prospecção ativa.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "b86220a285",
+      "headline": "879 mil pedidos: como a Centauro usou suas lojas físicas para bater recorde de vendas pela internet",
+      "source": "Exame",
+      "link": "https://exame.com/negocios/879-mil-pedidos-como-a-centauro-usou-suas-lojas-fisicas-para-bater-recorde-de-vendas-pela-internet/",
+      "time": "hoje, 19:35",
+      "dt_iso": "2026-12-02T22:35:31+00:00",
+      "summary": "Varejista de artigos esportivos vendeu 7,5% mais produtos durante a data promocional e ampliou o uso dos estoques das lojas físicas para atender às compras pela internet",
+      "category": "logistica",
+      "keywords": [
+        "centauro",
+        "ampliou"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -246,7 +324,7 @@
       "headline": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição - Canal Solar",
       "source": "Canalsolar",
       "link": "https://canalsolar.com.br",
-      "time": "hoje, 13:28",
+      "time": "ontem, 13:28",
       "dt_iso": "2026-12-01T16:28:58+00:00",
       "summary": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição &nbsp;&nbsp; Canal Solar",
       "category": "expansao",
@@ -258,25 +336,6 @@
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
-      ]
-    },
-    {
-      "id": "df26d99e89",
-      "headline": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "30/11 às 08:15",
-      "dt_iso": "2026-11-30T11:15:00+00:00",
-      "summary": "Aurora EADI Sorocaba amplia capacidade de armazenagem refrigerada em mais de 1 mil m³ &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -299,11 +358,30 @@
       ]
     },
     {
+      "id": "518cd62918",
+      "headline": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo - Mercado&Consumo",
+      "source": "Mercadoeconsumo",
+      "link": "https://mercadoeconsumo.com.br",
+      "time": "hoje, 16:05",
+      "dt_iso": "2026-12-02T19:05:23+00:00",
+      "summary": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo &nbsp;&nbsp; Mercado&amp;Consumo",
+      "category": "logistica",
+      "keywords": [
+        "centro de distribuição",
+        "investe"
+      ],
+      "score": 6,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "820e6ed790",
       "headline": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos - Paraná Central",
       "source": "Paranacentral",
       "link": "https://paranacentral.com.br",
-      "time": "ontem, 22:57",
+      "time": "30/11 às 22:57",
       "dt_iso": "2026-12-01T01:57:32+00:00",
       "summary": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos &nbsp;&nbsp; Paraná Central",
       "category": "logistica",
@@ -322,7 +400,7 @@
       "headline": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa - SuperHiper",
       "source": "Superhiper",
       "link": "https://www.superhiper.com.br",
-      "time": "hoje, 16:15",
+      "time": "ontem, 16:15",
       "dt_iso": "2026-12-01T19:15:18+00:00",
       "summary": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa &nbsp;&nbsp; SuperHiper",
       "category": "logistica",
@@ -341,7 +419,7 @@
       "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
       "source": "Estadão",
       "link": "https://www.estadao.com.br",
-      "time": "hoje, 20:24",
+      "time": "ontem, 20:24",
       "dt_iso": "2026-12-01T23:24:58+00:00",
       "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
       "category": "expansao",
@@ -353,6 +431,44 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
+      ]
+    },
+    {
+      "id": "924960ef0c",
+      "headline": "Amazon Brasil integra Beleza na Web e Época Cosméticos para acelerar expansão no comércio eletrônico de beleza - Brasil Inovador",
+      "source": "Brasilinovador",
+      "link": "https://brasilinovador.com.br",
+      "time": "30/11 às 10:30",
+      "dt_iso": "2026-11-30T13:30:08+00:00",
+      "summary": "Amazon Brasil integra Beleza na Web e Época Cosméticos para acelerar expansão no comércio eletrônico de beleza &nbsp;&nbsp; Brasil Inovador",
+      "category": "expansao",
+      "keywords": [
+        "amazon brasil",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "f95f1dd859",
+      "headline": "TRBL11 vende 3 galpões por R$ 526,7 milhões e projeta dividendo de R$ 0,57; veja a conta para o cotista - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "hoje, 14:41",
+      "dt_iso": "2026-12-02T17:41:24+00:00",
+      "summary": "TRBL11 vende 3 galpões por R$ 526,7 milhões e projeta dividendo de R$ 0,57; veja a conta para o cotista &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -379,7 +495,7 @@
       "headline": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa - E-Commerce Brasil",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br",
-      "time": "hoje, 15:51",
+      "time": "ontem, 15:51",
       "dt_iso": "2026-12-01T18:51:29+00:00",
       "summary": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa &nbsp;&nbsp; E-Commerce Brasil",
       "category": "ecommerce",
