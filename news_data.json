@@ -1,6 +1,6 @@
 {
-  "gerado_em": "04/12/2026 às 14:29",
-  "total": 33,
+  "gerado_em": "04/12/2026 às 19:59",
+  "total": 30,
   "noticias": [
     {
       "id": "d07c3d0d99",
@@ -29,7 +29,7 @@
       "headline": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos - Suno - Investimentos Inteligentes",
       "source": "Suno",
       "link": "https://www.suno.com.br",
-      "time": "ontem, 15:02",
+      "time": "02/12 às 15:02",
       "dt_iso": "2026-12-02T18:02:26+00:00",
       "summary": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "ecommerce",
@@ -112,7 +112,7 @@
       "headline": "MBRF prepara operação logística para atender à demanda do Natal - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "hoje, 15:59",
+      "time": "ontem, 15:59",
       "dt_iso": "2026-12-03T18:59:27+00:00",
       "summary": "MBRF prepara operação logística para atender à demanda do Natal &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -170,7 +170,7 @@
       "headline": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG - Revista Buildings",
       "source": "Buildings",
       "link": "https://revista.buildings.com.br",
-      "time": "hoje, 17:33",
+      "time": "ontem, 17:33",
       "dt_iso": "2026-12-03T20:33:21+00:00",
       "summary": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG &nbsp;&nbsp; Revista Buildings",
       "category": "expansao",
@@ -190,7 +190,7 @@
       "headline": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
       "source": "Fiis",
       "link": "https://fiis.com.br",
-      "time": "ontem, 14:56",
+      "time": "02/12 às 14:56",
       "dt_iso": "2026-12-02T17:56:14+00:00",
       "summary": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos &nbsp;&nbsp; Fiis",
       "category": "investimento",
@@ -209,7 +209,7 @@
       "headline": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios - Investidor10",
       "source": "Investidor10",
       "link": "https://investidor10.com.br",
-      "time": "ontem, 16:41",
+      "time": "02/12 às 16:41",
       "dt_iso": "2026-12-02T19:41:00+00:00",
       "summary": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios &nbsp;&nbsp; Investidor10",
       "category": "investimento",
@@ -228,7 +228,7 @@
       "headline": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES - Suno - Investimentos Inteligentes",
       "source": "Suno",
       "link": "https://www.suno.com.br",
-      "time": "ontem, 19:15",
+      "time": "02/12 às 19:15",
       "dt_iso": "2026-12-02T22:15:45+00:00",
       "summary": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "investimento",
@@ -244,20 +244,21 @@
       ]
     },
     {
-      "id": "d21c6e7270",
-      "headline": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões - TV Sim Brasil",
-      "source": "Tvsimbrasil",
-      "link": "https://tvsimbrasil.com.br",
-      "time": "27/11 às 17:49",
-      "dt_iso": "2026-11-27T20:49:23+00:00",
-      "summary": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões &nbsp;&nbsp; TV Sim Brasil",
+      "id": "cc4eba089d",
+      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "hoje, 16:11",
+      "dt_iso": "2026-12-04T19:11:58+00:00",
+      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
       "category": "ecommerce",
       "keywords": [
         "mercado livre",
-        "galpões"
+        "amplia",
+        "investimento"
       ],
       "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "E-commerce"
       ]
@@ -282,80 +283,41 @@
       ]
     },
     {
-      "id": "829f1d0b3e",
-      "headline": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição - Valor Econômico",
-      "source": "Valor Econômico",
-      "link": "https://valor.globo.com",
-      "time": "27/11 às 16:14",
-      "dt_iso": "2026-11-27T19:14:55+00:00",
-      "summary": "Magalu prevê despachar 400 mil itens na Black Friday em seu maior centro de distribuição &nbsp;&nbsp; Valor Econômico",
-      "category": "logistica",
-      "keywords": [
-        "magalu",
-        "centro de distribuição"
-      ],
-      "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Intenção declarada de expansão — janela de prospecção ativa.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "62baaf8416",
-      "headline": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas - Portal do Agronegócio",
-      "source": "Portaldoagronegocio",
-      "link": "https://www.portaldoagronegocio.com.br",
-      "time": "ontem, 08:00",
-      "dt_iso": "2026-12-03T11:00:00+00:00",
-      "summary": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas &nbsp;&nbsp; Portal do Agronegócio",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "amplia",
-        "investe"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "5f4b185ee7",
-      "headline": "Stella Artois amplia presença no tênis com patrocínio ao São Paulo Super Match",
+      "id": "41f716baac",
+      "headline": "Cientistas descobrem 'interruptor' natural que pode ajudar a combater a osteoporose",
       "source": "Exame",
-      "link": "https://exame.com/marketing/stella-artois-amplia-presenca-no-tenis-com-patrocinio-ao-sao-paulo-super-match/",
-      "time": "hoje, 09:38",
-      "dt_iso": "2026-12-04T12:38:42+00:00",
-      "summary": "Marca da Ambev leva bar e experiências ao evento para reforçar associação com torneios internacionais e o segmento premium",
+      "link": "https://exame.com/ciencia/cientistas-descobrem-interruptor-natural-que-pode-ajudar-a-combater-a-osteoporose/",
+      "time": "hoje, 13:39",
+      "dt_iso": "2026-12-04T16:39:04+00:00",
+      "summary": "A descoberta abre caminho para o desenvolvimento de tratamentos voltados à perda de massa óssea e muscular associada ao envelhecimento",
       "category": "logistica",
       "keywords": [
-        "ambev",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "24f95eeb6f",
-      "headline": "Empresa capixaba abre primeiro centro de distribuição em SP - ES Brasil",
-      "source": "Esbrasil",
-      "link": "https://esbrasil.com.br",
-      "time": "ontem, 19:21",
-      "dt_iso": "2026-12-02T22:21:44+00:00",
-      "summary": "Empresa capixaba abre primeiro centro de distribuição em SP &nbsp;&nbsp; ES Brasil",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
+        "natura",
         "abre"
       ],
       "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "ce1985b935",
+      "headline": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição - Canal Solar",
+      "source": "Canalsolar",
+      "link": "https://canalsolar.com.br",
+      "time": "01/12 às 13:28",
+      "dt_iso": "2026-12-01T16:28:58+00:00",
+      "summary": "AVT anuncia expansão no Centro-Oeste com novos centros de distribuição &nbsp;&nbsp; Canal Solar",
+      "category": "expansao",
+      "keywords": [
+        "centros de distribuição",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
       ]
     },
     {
@@ -378,11 +340,30 @@
       ]
     },
     {
+      "id": "9a441b4884",
+      "headline": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "ontem, 10:24",
+      "dt_iso": "2026-12-03T13:24:18+00:00",
+      "summary": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "518cd62918",
       "headline": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo - Mercado&Consumo",
       "source": "Mercadoeconsumo",
       "link": "https://mercadoeconsumo.com.br",
-      "time": "ontem, 16:05",
+      "time": "02/12 às 16:05",
       "dt_iso": "2026-12-02T19:05:23+00:00",
       "summary": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo &nbsp;&nbsp; Mercado&amp;Consumo",
       "category": "logistica",
@@ -492,20 +473,20 @@
       ]
     },
     {
-      "id": "3f0c39eade",
-      "headline": "Master Freios expande operação logística internacional - Jornal do Brás",
-      "source": "Jornaldobras",
-      "link": "https://jornaldobras.com.br",
-      "time": "27/11 às 17:08",
-      "dt_iso": "2026-11-27T20:08:59+00:00",
-      "summary": "Master Freios expande operação logística internacional &nbsp;&nbsp; Jornal do Brás",
+      "id": "50093b9739",
+      "headline": "Operadora de logística capixaba abre centro de distribuição em São Paulo - Folha Vitória",
+      "source": "Folhavitoria",
+      "link": "https://www.folhavitoria.com.br",
+      "time": "01/12 às 17:05",
+      "dt_iso": "2026-12-01T20:05:06+00:00",
+      "summary": "Operadora de logística capixaba abre centro de distribuição em São Paulo &nbsp;&nbsp; Folha Vitória",
       "category": "logistica",
       "keywords": [
-        "operação logística",
-        "expande"
+        "centro de distribuição",
+        "abre"
       ],
       "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
       "badges": [
         "Logística"
       ]
@@ -525,44 +506,6 @@
       ],
       "score": 6,
       "relevance": "Interesse em condomínio logístico — cliente potencial para ativos triple-A. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "f95f1dd859",
-      "headline": "TRBL11 vende 3 galpões por R$ 526,7 milhões e projeta dividendo de R$ 0,57; veja a conta para o cotista - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "ontem, 14:41",
-      "dt_iso": "2026-12-02T17:41:24+00:00",
-      "summary": "TRBL11 vende 3 galpões por R$ 526,7 milhões e projeta dividendo de R$ 0,57; veja a conta para o cotista &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "9a441b4884",
-      "headline": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "ontem, 10:24",
-      "dt_iso": "2026-12-03T13:24:18+00:00",
-      "summary": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
@@ -610,7 +553,7 @@
       "headline": "Assaí reduz expansão, corta custos e avalia venda de lojas; veja os bastidores - Times Brasil | CNBC",
       "source": "Timesbrasil",
       "link": "https://timesbrasil.com.br",
-      "time": "ontem, 16:41",
+      "time": "02/12 às 16:41",
       "dt_iso": "2026-12-02T19:41:33+00:00",
       "summary": "Assaí reduz expansão, corta custos e avalia venda de lojas; veja os bastidores &nbsp;&nbsp; Times Brasil | CNBC",
       "category": "expansao",
