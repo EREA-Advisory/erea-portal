@@ -1,6 +1,6 @@
 {
-  "gerado_em": "03/12/2026 às 14:47",
-  "total": 29,
+  "gerado_em": "04/12/2026 às 14:29",
+  "total": 33,
   "noticias": [
     {
       "id": "d07c3d0d99",
@@ -29,7 +29,7 @@
       "headline": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos - Suno - Investimentos Inteligentes",
       "source": "Suno",
       "link": "https://www.suno.com.br",
-      "time": "hoje, 15:02",
+      "time": "ontem, 15:02",
       "dt_iso": "2026-12-02T18:02:26+00:00",
       "summary": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "ecommerce",
@@ -68,6 +68,65 @@
       ]
     },
     {
+      "id": "21f40855cd",
+      "headline": "Assaí amplia presença em Osasco (SP) com inauguração da terceira loja - Giro News",
+      "source": "Gironews",
+      "link": "https://gironews.com",
+      "time": "01/12 às 18:13",
+      "dt_iso": "2026-12-01T21:13:22+00:00",
+      "summary": "Assaí amplia presença em Osasco (SP) com inauguração da terceira loja &nbsp;&nbsp; Giro News",
+      "category": "expansao",
+      "keywords": [
+        "assaí",
+        "inaugura",
+        "inauguração",
+        "amplia"
+      ],
+      "score": 8,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "cb62bf3a6c",
+      "headline": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí - Giro de Gravataí",
+      "source": "Girodegravatai",
+      "link": "https://girodegravatai.com.br",
+      "time": "30/11 às 12:29",
+      "dt_iso": "2026-11-30T15:29:46+00:00",
+      "summary": "Mercado Livre projeta investir em mais duas operações logísticas em Gravataí &nbsp;&nbsp; Giro de Gravataí",
+      "category": "logistica",
+      "keywords": [
+        "mercado livre",
+        "operações logísticas"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "035f235e0f",
+      "headline": "MBRF prepara operação logística para atender à demanda do Natal - Mundo Logística",
+      "source": "Mundo Logística",
+      "link": "https://mundologistica.com.br",
+      "time": "hoje, 15:59",
+      "dt_iso": "2026-12-03T18:59:27+00:00",
+      "summary": "MBRF prepara operação logística para atender à demanda do Natal &nbsp;&nbsp; Mundo Logística",
+      "category": "logistica",
+      "keywords": [
+        "brf",
+        "operação logística"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "9d2db899c1",
       "headline": "DHL Supply Chain implementa agentes de IA em operações no Brasil e México - Mundo Logística",
       "source": "Mundo Logística",
@@ -87,22 +146,43 @@
       ]
     },
     {
-      "id": "37778d3ab7",
-      "headline": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios - Investidor10",
-      "source": "Investidor10",
-      "link": "https://investidor10.com.br",
-      "time": "hoje, 16:41",
-      "dt_iso": "2026-12-02T19:41:00+00:00",
-      "summary": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios &nbsp;&nbsp; Investidor10",
-      "category": "investimento",
+      "id": "5ac18b3fc2",
+      "headline": "Mercado Livre cresce sem frota própria e amplia rede logística - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://www.modaisemfoco.com.br",
+      "time": "01/12 às 14:55",
+      "dt_iso": "2026-12-01T17:55:00+00:00",
+      "summary": "Mercado Livre cresce sem frota própria e amplia rede logística &nbsp;&nbsp; Modais em Foco",
+      "category": "logistica",
       "keywords": [
-        "correios",
-        "galpões"
+        "mercado livre",
+        "amplia",
+        "cresce"
       ],
       "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Investimento"
+        "Logística"
+      ]
+    },
+    {
+      "id": "6f3fec4039",
+      "headline": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG - Revista Buildings",
+      "source": "Buildings",
+      "link": "https://revista.buildings.com.br",
+      "time": "hoje, 17:33",
+      "dt_iso": "2026-12-03T20:33:21+00:00",
+      "summary": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG &nbsp;&nbsp; Revista Buildings",
+      "category": "expansao",
+      "keywords": [
+        "condomínios logísticos",
+        "expansão",
+        "investimento"
+      ],
+      "score": 7,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Expansão"
       ]
     },
     {
@@ -110,7 +190,7 @@
       "headline": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
       "source": "Fiis",
       "link": "https://fiis.com.br",
-      "time": "hoje, 14:56",
+      "time": "ontem, 14:56",
       "dt_iso": "2026-12-02T17:56:14+00:00",
       "summary": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos &nbsp;&nbsp; Fiis",
       "category": "investimento",
@@ -125,23 +205,22 @@
       ]
     },
     {
-      "id": "ff0ab78dd5",
-      "headline": "HGLG11 conclui compra de fatia restante do galpão G400 - Suno - Investimentos Inteligentes",
-      "source": "Suno",
-      "link": "https://www.suno.com.br",
-      "time": "26/11 às 19:39",
-      "dt_iso": "2026-11-26T22:39:58+00:00",
-      "summary": "HGLG11 conclui compra de fatia restante do galpão G400 &nbsp;&nbsp; Suno - Investimentos Inteligentes",
-      "category": "logistica",
+      "id": "37778d3ab7",
+      "headline": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios - Investidor10",
+      "source": "Investidor10",
+      "link": "https://investidor10.com.br",
+      "time": "ontem, 16:41",
+      "dt_iso": "2026-12-02T19:41:00+00:00",
+      "summary": "FII vende 3 galpões logísticos, inclusive imóvel alvo de calote pelos Correios &nbsp;&nbsp; Investidor10",
+      "category": "investimento",
       "keywords": [
-        "galpão",
-        "investimento",
-        "investimentos"
+        "correios",
+        "galpões"
       ],
       "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
       "badges": [
-        "Logística"
+        "Investimento"
       ]
     },
     {
@@ -149,7 +228,7 @@
       "headline": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES - Suno - Investimentos Inteligentes",
       "source": "Suno",
       "link": "https://www.suno.com.br",
-      "time": "hoje, 19:15",
+      "time": "ontem, 19:15",
       "dt_iso": "2026-12-02T22:15:45+00:00",
       "summary": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "investimento",
@@ -165,82 +244,22 @@
       ]
     },
     {
-      "id": "12d2aa9007",
-      "headline": "Conde inaugura unidade dos Correios Essencial e amplia acesso aos serviços postais no município - Prefeitura de Conde - PB",
-      "source": "Conde",
-      "link": "https://conde.pb.gov.br",
-      "time": "01/12 às 12:25",
-      "dt_iso": "2026-12-01T15:25:01+00:00",
-      "summary": "Conde inaugura unidade dos Correios Essencial e amplia acesso aos serviços postais no município &nbsp;&nbsp; Prefeitura de Conde - PB",
-      "category": "logistica",
-      "keywords": [
-        "correios",
-        "inaugura",
-        "amplia"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "cce354f827",
-      "headline": "DHL reforça operação logística para alta de 19% no volume do e-commerce - E-Commerce Brasil",
-      "source": "E-commerce Brasil",
-      "link": "https://www.ecommercebrasil.com.br",
-      "time": "26/11 às 16:45",
-      "dt_iso": "2026-11-26T19:45:00+00:00",
-      "summary": "DHL reforça operação logística para alta de 19% no volume do e-commerce &nbsp;&nbsp; E-Commerce Brasil",
-      "category": "logistica",
-      "keywords": [
-        "dhl",
-        "operação logística"
-      ],
-      "score": 7,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "5ac18b3fc2",
-      "headline": "Mercado Livre cresce sem frota própria e amplia rede logística - Transporte Moderno",
-      "source": "Transportemoderno",
-      "link": "https://transportemoderno.com.br",
-      "time": "30/11 às 11:33",
-      "dt_iso": "2026-11-30T14:33:58+00:00",
-      "summary": "Mercado Livre cresce sem frota própria e amplia rede logística &nbsp;&nbsp; Transporte Moderno",
-      "category": "logistica",
+      "id": "d21c6e7270",
+      "headline": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões - TV Sim Brasil",
+      "source": "Tvsimbrasil",
+      "link": "https://tvsimbrasil.com.br",
+      "time": "27/11 às 17:49",
+      "dt_iso": "2026-11-27T20:49:23+00:00",
+      "summary": "Galpões do Mercado Livre mudam de dono em negócio de R$ 798,5 milhões &nbsp;&nbsp; TV Sim Brasil",
+      "category": "ecommerce",
       "keywords": [
         "mercado livre",
-        "amplia",
-        "cresce"
+        "galpões"
       ],
       "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "60638faf57",
-      "headline": "Anac autoriza ampliação de frotas da Gol e Latam com modelo Airbus A330-941 e Embraer E195-E2 - TNOnline - TNOnline",
-      "source": "UOL",
-      "link": "https://tnonline.uol.com.br",
-      "time": "ontem, 13:01",
-      "dt_iso": "2026-12-02T16:01:00+00:00",
-      "summary": "Anac autoriza ampliação de frotas da Gol e Latam com modelo Airbus A330-941 e Embraer E195-E2 - TNOnline &nbsp;&nbsp; TNOnline",
-      "category": "expansao",
-      "keywords": [
-        "embraer",
-        "amplia",
-        "ampliação"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
+        "E-commerce"
       ]
     },
     {
@@ -248,7 +267,7 @@
       "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
       "source": "Diariodolitoral",
       "link": "https://www.diariodolitoral.com.br",
-      "time": "ontem, 18:00",
+      "time": "01/12 às 18:00",
       "dt_iso": "2026-12-01T21:00:00+00:00",
       "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
       "category": "ecommerce",
@@ -282,51 +301,11 @@
       ]
     },
     {
-      "id": "56bee4d123",
-      "headline": "Enquanto Mobly e Tok&Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "27/11 às 11:33",
-      "dt_iso": "2026-11-27T14:33:29+00:00",
-      "summary": "Enquanto Mobly e Tok&amp;Stok reduzem a rede, MadeiraMadeira abre lojas de olho na IKEA &nbsp;&nbsp; Exame",
-      "category": "logistica",
-      "keywords": [
-        "tok&stok",
-        "mobly",
-        "abre"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "403ebe6fce",
-      "headline": "Magalu (MGLU3) vota fim da poison pill e ampliação de capital em assembleia nesta quarta-feira - Gazeta Mercantil",
-      "source": "Gazetamercantil",
-      "link": "https://gazetamercantil.com",
-      "time": "ontem, 12:19",
-      "dt_iso": "2026-12-02T15:19:56+00:00",
-      "summary": "Magalu (MGLU3) vota fim da poison pill e ampliação de capital em assembleia nesta quarta-feira &nbsp;&nbsp; Gazeta Mercantil",
-      "category": "expansao",
-      "keywords": [
-        "magalu",
-        "amplia",
-        "ampliação"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
       "id": "62baaf8416",
       "headline": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas - Portal do Agronegócio",
       "source": "Portaldoagronegocio",
       "link": "https://www.portaldoagronegocio.com.br",
-      "time": "hoje, 08:00",
+      "time": "ontem, 08:00",
       "dt_iso": "2026-12-03T11:00:00+00:00",
       "summary": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas &nbsp;&nbsp; Portal do Agronegócio",
       "category": "logistica",
@@ -342,39 +321,20 @@
       ]
     },
     {
-      "id": "7788cf2924",
-      "headline": "Luiza Trajano abre caminho para novo sócio no Magalu; ação cai com risco de diluição",
+      "id": "5f4b185ee7",
+      "headline": "Stella Artois amplia presença no tênis com patrocínio ao São Paulo Super Match",
       "source": "Exame",
-      "link": "https://exame.com/invest/mercados/luiza-trajano-abre-caminho-para-novo-socio-no-magalu-acao-cai-com-risco-de-diluicao/",
-      "time": "hoje, 10:46",
-      "dt_iso": "2026-12-03T13:46:22+00:00",
-      "summary": "Retirada de cláusula que dificultava a entrada de grandes investidores e aumento do capital autorizado alimentam especulações sobre uma possível operação",
+      "link": "https://exame.com/marketing/stella-artois-amplia-presenca-no-tenis-com-patrocinio-ao-sao-paulo-super-match/",
+      "time": "hoje, 09:38",
+      "dt_iso": "2026-12-04T12:38:42+00:00",
+      "summary": "Marca da Ambev leva bar e experiências ao evento para reforçar associação com torneios internacionais e o segmento premium",
       "category": "logistica",
       "keywords": [
-        "magalu",
-        "abre"
+        "ambev",
+        "amplia"
       ],
       "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "2d2f933d18",
-      "headline": "market4u investe R$ 500 mil em centro de distribuição em SP - Grupo AMANHÃ",
-      "source": "Amanha",
-      "link": "https://amanha.com.br",
-      "time": "hoje, 04:10",
-      "dt_iso": "2026-12-03T07:10:00+00:00",
-      "summary": "market4u investe R$ 500 mil em centro de distribuição em SP &nbsp;&nbsp; Grupo AMANHÃ",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "investe"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -384,7 +344,7 @@
       "headline": "Empresa capixaba abre primeiro centro de distribuição em SP - ES Brasil",
       "source": "Esbrasil",
       "link": "https://esbrasil.com.br",
-      "time": "hoje, 19:21",
+      "time": "ontem, 19:21",
       "dt_iso": "2026-12-02T22:21:44+00:00",
       "summary": "Empresa capixaba abre primeiro centro de distribuição em SP &nbsp;&nbsp; ES Brasil",
       "category": "logistica",
@@ -403,7 +363,7 @@
       "headline": "Porto de Suape recebe nova estrutura de armazenagem com investimento de R$ 5 milhões - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 11:15",
+      "time": "ontem, 11:15",
       "dt_iso": "2026-12-03T14:15:53+00:00",
       "summary": "Porto de Suape recebe nova estrutura de armazenagem com investimento de R$ 5 milhões &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -418,39 +378,39 @@
       ]
     },
     {
-      "id": "9a441b4884",
-      "headline": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "hoje, 10:24",
-      "dt_iso": "2026-12-03T13:24:18+00:00",
-      "summary": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados &nbsp;&nbsp; melhorinvestimento.net",
+      "id": "518cd62918",
+      "headline": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo - Mercado&Consumo",
+      "source": "Mercadoeconsumo",
+      "link": "https://mercadoeconsumo.com.br",
+      "time": "ontem, 16:05",
+      "dt_iso": "2026-12-02T19:05:23+00:00",
+      "summary": "Market4u investe R$ 500 mil em novo centro de distribuição na Zona Leste de São Paulo &nbsp;&nbsp; Mercado&amp;Consumo",
       "category": "logistica",
       "keywords": [
-        "galpões",
-        "investimento"
+        "centro de distribuição",
+        "investe"
       ],
       "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
     },
     {
-      "id": "820e6ed790",
-      "headline": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos - Paraná Central",
-      "source": "Paranacentral",
-      "link": "https://paranacentral.com.br",
-      "time": "30/11 às 22:57",
-      "dt_iso": "2026-12-01T01:57:32+00:00",
-      "summary": "Grupo Muffato inaugura segunda loja em Guarapuava e projeta mil empregos diretos &nbsp;&nbsp; Paraná Central",
+      "id": "2d87895490",
+      "headline": "Suzano anuncia pacote de obras durante abertura do Natal que Encanta - Diário de Suzano",
+      "source": "Diariodesuzano",
+      "link": "https://www.diariodesuzano.com.br",
+      "time": "hoje, 22:16",
+      "dt_iso": "2026-12-04T01:16:00+00:00",
+      "summary": "Suzano anuncia pacote de obras durante abertura do Natal que Encanta &nbsp;&nbsp; Diário de Suzano",
       "category": "logistica",
       "keywords": [
-        "grupo muffato",
-        "inaugura"
+        "suzano",
+        "abertura"
       ],
       "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Logística"
       ]
@@ -460,7 +420,7 @@
       "headline": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa - SuperHiper",
       "source": "Superhiper",
       "link": "https://www.superhiper.com.br",
-      "time": "ontem, 16:15",
+      "time": "01/12 às 16:15",
       "dt_iso": "2026-12-01T19:15:18+00:00",
       "summary": "Assaí inaugura megaloja em Osasco (SP) e aposta em experiência de compra completa &nbsp;&nbsp; SuperHiper",
       "category": "logistica",
@@ -475,11 +435,30 @@
       ]
     },
     {
+      "id": "9fba77b8c3",
+      "headline": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família - Massa.com.br",
+      "source": "Massa",
+      "link": "https://massa.com.br",
+      "time": "hoje, 13:04",
+      "dt_iso": "2026-12-04T16:04:00+00:00",
+      "summary": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família &nbsp;&nbsp; Massa.com.br",
+      "category": "logistica",
+      "keywords": [
+        "lojas colombo",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "10707e83a7",
       "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
       "source": "Estadão",
       "link": "https://www.estadao.com.br",
-      "time": "hoje, 09:54",
+      "time": "ontem, 09:54",
       "dt_iso": "2026-12-03T12:54:29+00:00",
       "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
       "category": "expansao",
@@ -491,6 +470,63 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
+      ]
+    },
+    {
+      "id": "1636f3b8a1",
+      "headline": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil - Sala da Notícia",
+      "source": "Portal",
+      "link": "https://portal.saladanoticia.com.br",
+      "time": "hoje, 01:00",
+      "dt_iso": "2026-12-04T04:00:09+00:00",
+      "summary": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil &nbsp;&nbsp; Sala da Notícia",
+      "category": "logistica",
+      "keywords": [
+        "fedex",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "3f0c39eade",
+      "headline": "Master Freios expande operação logística internacional - Jornal do Brás",
+      "source": "Jornaldobras",
+      "link": "https://jornaldobras.com.br",
+      "time": "27/11 às 17:08",
+      "dt_iso": "2026-11-27T20:08:59+00:00",
+      "summary": "Master Freios expande operação logística internacional &nbsp;&nbsp; Jornal do Brás",
+      "category": "logistica",
+      "keywords": [
+        "operação logística",
+        "expande"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "f681548340",
+      "headline": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 - CPG Click Petróleo e Gás",
+      "source": "Clickpetroleoegas",
+      "link": "https://clickpetroleoegas.com.br",
+      "time": "hoje, 13:03",
+      "dt_iso": "2026-12-04T16:03:00+00:00",
+      "summary": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 &nbsp;&nbsp; CPG Click Petróleo e Gás",
+      "category": "logistica",
+      "keywords": [
+        "condomínio logístico",
+        "investe"
+      ],
+      "score": 6,
+      "relevance": "Interesse em condomínio logístico — cliente potencial para ativos triple-A. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -513,11 +549,30 @@
       ]
     },
     {
+      "id": "9a441b4884",
+      "headline": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "ontem, 10:24",
+      "dt_iso": "2026-12-03T13:24:18+00:00",
+      "summary": "AZPL11 paga R$ 0,075 por cota e mantém galpões 100% ocupados &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "a0783e7b15",
       "headline": "Shopee lidera investimento em TV entre marketplaces na Black Friday - E-Commerce Brasil",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br",
-      "time": "há 41 min",
+      "time": "ontem, 14:06",
       "dt_iso": "2026-12-03T17:06:16+00:00",
       "summary": "Shopee lidera investimento em TV entre marketplaces na Black Friday &nbsp;&nbsp; E-Commerce Brasil",
       "category": "ecommerce",
@@ -532,11 +587,30 @@
       ]
     },
     {
+      "id": "7788cf2924",
+      "headline": "Luiza Trajano abre caminho para novo sócio no Magalu; ação cai com risco de diluição - Exame",
+      "source": "Exame",
+      "link": "https://exame.com",
+      "time": "ontem, 13:47",
+      "dt_iso": "2026-12-03T16:47:53+00:00",
+      "summary": "Luiza Trajano abre caminho para novo sócio no Magalu; ação cai com risco de diluição &nbsp;&nbsp; Exame",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "3484314214",
       "headline": "Assaí reduz expansão, corta custos e avalia venda de lojas; veja os bastidores - Times Brasil | CNBC",
       "source": "Timesbrasil",
       "link": "https://timesbrasil.com.br",
-      "time": "hoje, 16:41",
+      "time": "ontem, 16:41",
       "dt_iso": "2026-12-02T19:41:33+00:00",
       "summary": "Assaí reduz expansão, corta custos e avalia venda de lojas; veja os bastidores &nbsp;&nbsp; Times Brasil | CNBC",
       "category": "expansao",
@@ -555,7 +629,7 @@
       "headline": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa - E-Commerce Brasil",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br",
-      "time": "ontem, 15:51",
+      "time": "01/12 às 15:51",
       "dt_iso": "2026-12-01T18:51:29+00:00",
       "summary": "Natura e Avon crescem 74% no TikTok Shop e transformam compra em conversa &nbsp;&nbsp; E-Commerce Brasil",
       "category": "ecommerce",
