@@ -1,5 +1,5 @@
 {
-  "gerado_em": "05/12/2026 às 14:33",
+  "gerado_em": "05/12/2026 às 19:35",
   "total": 22,
   "noticias": [
     {
@@ -70,7 +70,7 @@
       "headline": "MBRF prepara operação logística para atender à demanda do Natal - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "ontem, 15:59",
+      "time": "03/12 às 15:59",
       "dt_iso": "2026-12-03T18:59:27+00:00",
       "summary": "MBRF prepara operação logística para atender à demanda do Natal &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -108,7 +108,7 @@
       "headline": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG - Revista Buildings",
       "source": "Buildings",
       "link": "https://revista.buildings.com.br",
-      "time": "ontem, 17:33",
+      "time": "03/12 às 17:33",
       "dt_iso": "2026-12-03T20:33:21+00:00",
       "summary": "Empresa anuncia investimento de R$ 319 milhões para expansão de condomínios logísticos em MG &nbsp;&nbsp; Revista Buildings",
       "category": "expansao",
@@ -148,7 +148,7 @@
       "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
       "source": "Melhorinvestimento",
       "link": "https://melhorinvestimento.net",
-      "time": "hoje, 16:11",
+      "time": "ontem, 16:11",
       "dt_iso": "2026-12-04T19:11:58+00:00",
       "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
       "category": "ecommerce",
@@ -355,25 +355,6 @@
       ]
     },
     {
-      "id": "50093b9739",
-      "headline": "Operadora de logística capixaba abre centro de distribuição em São Paulo - Folha Vitória",
-      "source": "Folhavitoria",
-      "link": "https://www.folhavitoria.com.br",
-      "time": "01/12 às 17:05",
-      "dt_iso": "2026-12-01T20:05:06+00:00",
-      "summary": "Operadora de logística capixaba abre centro de distribuição em São Paulo &nbsp;&nbsp; Folha Vitória",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "f681548340",
       "headline": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 - CPG Click Petróleo e Gás",
       "source": "Clickpetroleoegas",
@@ -390,6 +371,25 @@
       "relevance": "Interesse em condomínio logístico — cliente potencial para ativos triple-A. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "a0783e7b15",
+      "headline": "Shopee lidera investimento em TV entre marketplaces na Black Friday - E-Commerce Brasil",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br",
+      "time": "03/12 às 14:06",
+      "dt_iso": "2026-12-03T17:06:16+00:00",
+      "summary": "Shopee lidera investimento em TV entre marketplaces na Black Friday &nbsp;&nbsp; E-Commerce Brasil",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
