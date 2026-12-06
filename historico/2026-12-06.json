@@ -1,6 +1,6 @@
 {
-  "gerado_em": "06/12/2026 às 14:31",
-  "total": 22,
+  "gerado_em": "06/12/2026 às 19:37",
+  "total": 26,
   "noticias": [
     {
       "id": "d07c3d0d99",
@@ -44,6 +44,25 @@
       "badges": [
         "Destaque",
         "E-commerce"
+      ]
+    },
+    {
+      "id": "3ac8e22e3f",
+      "headline": "Casas Bahia pode ser despejada? A briga por galpão que custa R$ 4,6 milhões por mês",
+      "source": "Exame",
+      "link": "https://exame.com/mercado-imobiliario/casas-bahia-pode-ser-despejada-a-briga-por-um-galpao-que-custa-r-46-milhoes-por-mes/",
+      "time": "hoje, 11:29",
+      "dt_iso": "2026-12-06T14:29:57+00:00",
+      "summary": "Fundo da JiveMauá cobra R$ 34,1 milhões e acusa a varejista de ficar sem fiador, sublocar parte do CD de Jundiaí e operar com laudo dos Bombeiros vencido",
+      "category": "investimento",
+      "keywords": [
+        "casas bahia",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Região(ões) mencionada(s): Jundiaí.",
+      "badges": [
+        "Investimento"
       ]
     },
     {
@@ -124,20 +143,20 @@
       ]
     },
     {
-      "id": "9b552cd44b",
-      "headline": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
+      "id": "1e6c0337de",
+      "headline": "FII anuncia negócio com galpão da Shopee em aeroporto - Fiis",
       "source": "Fiis",
       "link": "https://fiis.com.br",
       "time": "02/12 às 14:56",
       "dt_iso": "2026-12-02T17:56:14+00:00",
-      "summary": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos &nbsp;&nbsp; Fiis",
+      "summary": "FII anuncia negócio com galpão da Shopee em aeroporto &nbsp;&nbsp; Fiis",
       "category": "investimento",
       "keywords": [
         "shopee",
         "galpão"
       ],
       "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Intenção declarada de expansão — janela de prospecção ativa. Região(ões) mencionada(s): Guarulhos.",
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Investimento"
       ]
@@ -163,22 +182,22 @@
       ]
     },
     {
-      "id": "3f1b174190",
-      "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
-      "source": "Diariodolitoral",
-      "link": "https://www.diariodolitoral.com.br",
-      "time": "01/12 às 18:00",
-      "dt_iso": "2026-12-01T21:00:00+00:00",
-      "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
-      "category": "ecommerce",
+      "id": "f2e70bba49",
+      "headline": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo - Tribuna de Jundiaí",
+      "source": "Tribunadejundiai",
+      "link": "https://tribunadejundiai.com.br",
+      "time": "hoje, 14:35",
+      "dt_iso": "2026-12-06T17:35:21+00:00",
+      "summary": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo &nbsp;&nbsp; Tribuna de Jundiaí",
+      "category": "logistica",
       "keywords": [
-        "mercado livre",
-        "galpão"
+        "casas bahia",
+        "centro de distribuição"
       ],
       "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Região(ões) mencionada(s): Jundiaí.",
       "badges": [
-        "E-commerce"
+        "Logística"
       ]
     },
     {
@@ -186,8 +205,8 @@
       "headline": "Fundo pede despejo da Casas Bahia de seus 2 maiores centros de distribuição - UOL Economia",
       "source": "UOL",
       "link": "https://economia.uol.com.br",
-      "time": "hoje, 05:30",
-      "dt_iso": "2026-12-06T08:30:00+00:00",
+      "time": "hoje, 10:30",
+      "dt_iso": "2026-12-06T13:30:00+00:00",
       "summary": "Fundo pede despejo da Casas Bahia de seus 2 maiores centros de distribuição &nbsp;&nbsp; UOL Economia",
       "category": "investimento",
       "keywords": [
@@ -198,6 +217,25 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Investimento"
+      ]
+    },
+    {
+      "id": "7b8a653260",
+      "headline": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
+      "source": "InfoMoney",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
+      "time": "hoje, 15:44",
+      "dt_iso": "2026-12-06T18:44:45+00:00",
+      "summary": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez \n The post  Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda  appeared first on  InfoMoney .",
+      "category": "logistica",
+      "keywords": [
+        "americanas",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -319,8 +357,8 @@
       "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
       "source": "Estadão",
       "link": "https://www.estadao.com.br",
-      "time": "hoje, 00:56",
-      "dt_iso": "2026-12-06T03:56:46+00:00",
+      "time": "hoje, 13:50",
+      "dt_iso": "2026-12-06T16:50:51+00:00",
       "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
       "category": "expansao",
       "keywords": [
@@ -348,6 +386,25 @@
       ],
       "score": 6,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "24249b9989",
+      "headline": "Omoda Jaecoo amplia centro de distribuição de peças em SP - Automotive Business",
+      "source": "Automotive Business",
+      "link": "https://www.automotivebusiness.com.br",
+      "time": "04/12 às 17:05",
+      "dt_iso": "2026-12-04T20:05:41+00:00",
+      "summary": "Omoda Jaecoo amplia centro de distribuição de peças em SP &nbsp;&nbsp; Automotive Business",
+      "category": "logistica",
+      "keywords": [
+        "centro de distribuição",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -405,6 +462,25 @@
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "c74c95f1b5",
+      "headline": "Casas Bahia (BHIA3) enfrenta ações de despejo e cobrança de R$ 58,5 milhões - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "hoje, 18:17",
+      "dt_iso": "2026-12-06T21:17:58+00:00",
+      "summary": "Casas Bahia (BHIA3) enfrenta ações de despejo e cobrança de R$ 58,5 milhões &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "casas bahia",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
