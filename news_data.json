@@ -1,5 +1,5 @@
 {
-  "gerado_em": "05/12/2026 às 19:35",
+  "gerado_em": "06/12/2026 às 14:31",
   "total": 22,
   "noticias": [
     {
@@ -124,6 +124,25 @@
       ]
     },
     {
+      "id": "9b552cd44b",
+      "headline": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
+      "source": "Fiis",
+      "link": "https://fiis.com.br",
+      "time": "02/12 às 14:56",
+      "dt_iso": "2026-12-02T17:56:14+00:00",
+      "summary": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos &nbsp;&nbsp; Fiis",
+      "category": "investimento",
+      "keywords": [
+        "shopee",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Intenção declarada de expansão — janela de prospecção ativa. Região(ões) mencionada(s): Guarulhos.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
       "id": "9d2a739988",
       "headline": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES - Suno - Investimentos Inteligentes",
       "source": "Suno",
@@ -144,62 +163,41 @@
       ]
     },
     {
-      "id": "cc4eba089d",
-      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "ontem, 16:11",
-      "dt_iso": "2026-12-04T19:11:58+00:00",
-      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
+      "id": "3f1b174190",
+      "headline": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas - Diário do Litoral",
+      "source": "Diariodolitoral",
+      "link": "https://www.diariodolitoral.com.br",
+      "time": "01/12 às 18:00",
+      "dt_iso": "2026-12-01T21:00:00+00:00",
+      "summary": "Mercado Livre tem megagalpão do tamanho de 24 campos de futebol em SP com robôs que carregam até 600 kg e tecnologia capaz de acelerar milhares de entregas &nbsp;&nbsp; Diário do Litoral",
       "category": "ecommerce",
       "keywords": [
         "mercado livre",
-        "amplia",
-        "investimento"
+        "galpão"
       ],
       "score": 7,
-      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
       ]
     },
     {
-      "id": "62baaf8416",
-      "headline": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas - Portal do Agronegócio",
-      "source": "Portaldoagronegocio",
-      "link": "https://www.portaldoagronegocio.com.br",
-      "time": "03/12 às 08:00",
-      "dt_iso": "2026-12-03T11:00:00+00:00",
-      "summary": "C.Vale investe R$ 50 milhões em Alto Piquiri e amplia armazenagem de grãos em 330 mil sacas &nbsp;&nbsp; Portal do Agronegócio",
-      "category": "logistica",
+      "id": "fe9acf51a7",
+      "headline": "Fundo pede despejo da Casas Bahia de seus 2 maiores centros de distribuição - UOL Economia",
+      "source": "UOL",
+      "link": "https://economia.uol.com.br",
+      "time": "hoje, 05:30",
+      "dt_iso": "2026-12-06T08:30:00+00:00",
+      "summary": "Fundo pede despejo da Casas Bahia de seus 2 maiores centros de distribuição &nbsp;&nbsp; UOL Economia",
+      "category": "investimento",
       "keywords": [
-        "armazenagem",
-        "amplia",
-        "investe"
+        "casas bahia",
+        "centros de distribuição"
       ],
       "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "235b3ab30a",
-      "headline": "O Brasil pode ser duas vezes maior para a PepsiCo: falta chegar aonde ela não está",
-      "source": "Exame",
-      "link": "https://exame.com/exame-in/o-brasil-pode-ser-duas-vezes-maior-para-a-pepsico-falta-chegar-aonde-ela-nao-esta/",
-      "time": "hoje, 11:30",
-      "dt_iso": "2026-12-05T14:30:48+00:00",
-      "summary": "Chefe global de estratégia da companhia fala do plano de investimento, do adiamento da meta climática e da pressão contra ultraprocessados",
-      "category": "logistica",
-      "keywords": [
-        "pepsico",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
+        "Investimento"
       ]
     },
     {
@@ -302,7 +300,7 @@
       "headline": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família - Massa.com.br",
       "source": "Massa",
       "link": "https://massa.com.br",
-      "time": "ontem, 13:04",
+      "time": "04/12 às 13:04",
       "dt_iso": "2026-12-04T16:04:00+00:00",
       "summary": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família &nbsp;&nbsp; Massa.com.br",
       "category": "logistica",
@@ -321,8 +319,8 @@
       "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
       "source": "Estadão",
       "link": "https://www.estadao.com.br",
-      "time": "hoje, 07:03",
-      "dt_iso": "2026-12-05T10:03:12+00:00",
+      "time": "hoje, 00:56",
+      "dt_iso": "2026-12-06T03:56:46+00:00",
       "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
       "category": "expansao",
       "keywords": [
@@ -340,7 +338,7 @@
       "headline": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil - Sala da Notícia",
       "source": "Portal",
       "link": "https://portal.saladanoticia.com.br",
-      "time": "ontem, 01:00",
+      "time": "04/12 às 01:00",
       "dt_iso": "2026-12-04T04:00:09+00:00",
       "summary": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil &nbsp;&nbsp; Sala da Notícia",
       "category": "logistica",
@@ -359,7 +357,7 @@
       "headline": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 - CPG Click Petróleo e Gás",
       "source": "Clickpetroleoegas",
       "link": "https://clickpetroleoegas.com.br",
-      "time": "ontem, 13:03",
+      "time": "04/12 às 13:03",
       "dt_iso": "2026-12-04T16:03:00+00:00",
       "summary": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 &nbsp;&nbsp; CPG Click Petróleo e Gás",
       "category": "logistica",
