@@ -1,6 +1,6 @@
 {
-  "gerado_em": "07/12/2026 às 19:12",
-  "total": 27,
+  "gerado_em": "08/12/2026 às 01:47",
+  "total": 29,
   "noticias": [
     {
       "id": "d7865c18bc",
@@ -143,26 +143,6 @@
       ]
     },
     {
-      "id": "cc4eba089d",
-      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "04/12 às 16:11",
-      "dt_iso": "2026-12-04T19:11:58+00:00",
-      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "amplia",
-        "investimento"
-      ],
-      "score": 7,
-      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
       "id": "8ee5221ccf",
       "headline": "Atacadão inaugura segunda loja em Suzano e reforça presença no Alto Tietê - Portal Gazeta Regional",
       "source": "Portalgazetaregional",
@@ -180,6 +160,26 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "cc4eba089d",
+      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "04/12 às 16:11",
+      "dt_iso": "2026-12-04T19:11:58+00:00",
+      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "amplia",
+        "investimento"
+      ],
+      "score": 7,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -259,20 +259,21 @@
       ]
     },
     {
-      "id": "f2e70bba49",
-      "headline": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo - Tribuna de Jundiaí",
-      "source": "Tribunadejundiai",
-      "link": "https://tribunadejundiai.com.br",
-      "time": "ontem, 14:35",
-      "dt_iso": "2026-12-06T17:35:21+00:00",
-      "summary": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo &nbsp;&nbsp; Tribuna de Jundiaí",
+      "id": "8e2197e47f",
+      "headline": "HSLG11 revê dividendos após rescisão com Casas Bahia - Suno - Investimentos Inteligentes",
+      "source": "Suno",
+      "link": "https://www.suno.com.br",
+      "time": "hoje, 19:52",
+      "dt_iso": "2026-12-07T22:52:28+00:00",
+      "summary": "HSLG11 revê dividendos após rescisão com Casas Bahia &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "logistica",
       "keywords": [
         "casas bahia",
-        "centro de distribuição"
+        "investimento",
+        "investimentos"
       ],
       "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Região(ões) mencionada(s): Jundiaí.",
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
@@ -330,6 +331,25 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "1c81866f67",
+      "headline": "HSLG11 eleva faixa de proventos e firma locação com DSV - SpaceMoney",
+      "source": "Spacemoney",
+      "link": "https://www.spacemoney.com.br",
+      "time": "hoje, 20:09",
+      "dt_iso": "2026-12-07T23:09:30+00:00",
+      "summary": "HSLG11 eleva faixa de proventos e firma locação com DSV &nbsp;&nbsp; SpaceMoney",
+      "category": "logistica",
+      "keywords": [
+        "dsv",
+        "locação"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
@@ -412,12 +432,12 @@
     },
     {
       "id": "1636f3b8a1",
-      "headline": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil - Sala da Notícia",
-      "source": "Portal",
-      "link": "https://portal.saladanoticia.com.br",
-      "time": "04/12 às 01:00",
-      "dt_iso": "2026-12-04T04:00:09+00:00",
-      "summary": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil &nbsp;&nbsp; Sala da Notícia",
+      "headline": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil - Portal Revista Kdea 360",
+      "source": "Revistakdea360",
+      "link": "https://revistakdea360.com.br",
+      "time": "03/12 às 17:17",
+      "dt_iso": "2026-12-03T20:17:42+00:00",
+      "summary": "FedEx amplia portfólio para gestão da cadeia de suprimentos no Brasil &nbsp;&nbsp; Portal Revista Kdea 360",
       "category": "logistica",
       "keywords": [
         "fedex",
@@ -444,6 +464,25 @@
       ],
       "score": 6,
       "relevance": "Interesse em condomínio logístico — cliente potencial para ativos triple-A. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "77a444571c",
+      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
+      "source": "Aciara",
+      "link": "https://aciara.com.br",
+      "time": "hoje, 23:30",
+      "dt_iso": "2026-12-08T02:30:34+00:00",
+      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
+        "crescimento"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
