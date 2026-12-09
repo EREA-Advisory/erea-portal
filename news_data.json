@@ -1,6 +1,6 @@
 {
-  "gerado_em": "08/12/2026 às 17:58",
-  "total": 33,
+  "gerado_em": "08/12/2026 às 22:39",
+  "total": 29,
   "noticias": [
     {
       "id": "d7865c18bc",
@@ -149,26 +149,6 @@
       ]
     },
     {
-      "id": "9d2a739988",
-      "headline": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES - Suno - Investimentos Inteligentes",
-      "source": "Suno",
-      "link": "https://www.suno.com.br",
-      "time": "02/12 às 19:15",
-      "dt_iso": "2026-12-02T22:15:45+00:00",
-      "summary": "RZZV11: fundo imobiliário recua da venda de imóvel logístico no ES &nbsp;&nbsp; Suno - Investimentos Inteligentes",
-      "category": "investimento",
-      "keywords": [
-        "imóvel logístico",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Investimento"
-      ]
-    },
-    {
       "id": "813402c3ab",
       "headline": "Falta de armazenagem refrigerada limita comercialização de frutas e abre oportunidades de investimento no Brasil - Notícias Agrícolas",
       "source": "Noticiasagricolas",
@@ -247,25 +227,6 @@
       ]
     },
     {
-      "id": "f2e70bba49",
-      "headline": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo - Tribuna de Jundiaí",
-      "source": "Tribunadejundiai",
-      "link": "https://tribunadejundiai.com.br",
-      "time": "06/12 às 14:35",
-      "dt_iso": "2026-12-06T17:35:21+00:00",
-      "summary": "Centro de distribuição da Casas Bahia em Jundiaí é alvo de cobrança milionária e pedido de despejo &nbsp;&nbsp; Tribuna de Jundiaí",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "centro de distribuição"
-      ],
-      "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Região(ões) mencionada(s): Jundiaí.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "30ac66ca20",
       "headline": "Casas Bahia escapa de despejo urgente em megagalpão após cobrança multimilionária em cidade brasileira - NSC Total",
       "source": "NSC Total",
@@ -282,6 +243,25 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "4989f3c2d5",
+      "headline": "Maior centro de distribuição da América Latina terá mutirão de emprego em SC em meio a obras de expansão com R$ 250 milhões investidos por Luciano Hang - ND Mais",
+      "source": "ND Mais",
+      "link": "https://ndmais.com.br",
+      "time": "ontem, 16:26",
+      "dt_iso": "2026-12-07T19:26:30+00:00",
+      "summary": "Maior centro de distribuição da América Latina terá mutirão de emprego em SC em meio a obras de expansão com R$ 250 milhões investidos por Luciano Hang &nbsp;&nbsp; ND Mais",
+      "category": "expansao",
+      "keywords": [
+        "centro de distribuição",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
       ]
     },
     {
@@ -308,7 +288,7 @@
       "headline": "HSLG11 eleva faixa de proventos e firma locação com DSV - SpaceMoney",
       "source": "Spacemoney",
       "link": "https://www.spacemoney.com.br",
-      "time": "hoje, 20:07",
+      "time": "ontem, 20:07",
       "dt_iso": "2026-12-07T23:07:00+00:00",
       "summary": "HSLG11 eleva faixa de proventos e firma locação com DSV &nbsp;&nbsp; SpaceMoney",
       "category": "logistica",
@@ -320,25 +300,6 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "4821b9f767",
-      "headline": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "há 36 min",
-      "dt_iso": "2026-12-08T20:22:07+00:00",
-      "summary": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "ecommerce",
-      "keywords": [
-        "galpão",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
       ]
     },
     {
@@ -358,6 +319,25 @@
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "4821b9f767",
+      "headline": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "hoje, 17:22",
+      "dt_iso": "2026-12-08T20:22:07+00:00",
+      "summary": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "ecommerce",
+      "keywords": [
+        "galpão",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -399,25 +379,6 @@
       ]
     },
     {
-      "id": "24f95eeb6f",
-      "headline": "Empresa capixaba abre primeiro centro de distribuição em SP - ES Brasil",
-      "source": "Esbrasil",
-      "link": "https://esbrasil.com.br",
-      "time": "02/12 às 19:21",
-      "dt_iso": "2026-12-02T22:21:44+00:00",
-      "summary": "Empresa capixaba abre primeiro centro de distribuição em SP &nbsp;&nbsp; ES Brasil",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "9fba77b8c3",
       "headline": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família - Massa.com.br",
       "source": "Massa",
@@ -434,25 +395,6 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "10707e83a7",
-      "headline": "A história do Mercado Livre e sua expansão pela América Latina - Estadão",
-      "source": "Estadão",
-      "link": "https://www.estadao.com.br",
-      "time": "01/12 às 20:24",
-      "dt_iso": "2026-12-01T23:24:58+00:00",
-      "summary": "A história do Mercado Livre e sua expansão pela América Latina &nbsp;&nbsp; Estadão",
-      "category": "expansao",
-      "keywords": [
-        "mercado livre",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -491,25 +433,6 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "7780083e1e",
-      "headline": "Centro de distribuição da Havan promove mutirão de emprego durante expansão de R$ 250 milhões investidos por Luciano Hang - Terra Brasil Notícias",
-      "source": "Terrabrasilnoticias",
-      "link": "https://terrabrasilnoticias.com",
-      "time": "hoje, 11:43",
-      "dt_iso": "2026-12-08T14:43:24+00:00",
-      "summary": "Centro de distribuição da Havan promove mutirão de emprego durante expansão de R$ 250 milhões investidos por Luciano Hang &nbsp;&nbsp; Terra Brasil Notícias",
-      "category": "expansao",
-      "keywords": [
-        "centro de distribuição",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -612,7 +535,7 @@
       "headline": "Casas Bahia (BHIA3) enfrenta ações de despejo e cobrança de R$ 58,5 milhões - melhorinvestimento.net",
       "source": "Melhorinvestimento",
       "link": "https://melhorinvestimento.net",
-      "time": "ontem, 18:17",
+      "time": "06/12 às 18:17",
       "dt_iso": "2026-12-06T21:17:58+00:00",
       "summary": "Casas Bahia (BHIA3) enfrenta ações de despejo e cobrança de R$ 58,5 milhões &nbsp;&nbsp; melhorinvestimento.net",
       "category": "logistica",
