@@ -1,6 +1,6 @@
 {
-  "gerado_em": "09/12/2026 às 20:44",
-  "total": 37,
+  "gerado_em": "10/12/2026 às 03:04",
+  "total": 36,
   "noticias": [
     {
       "id": "c644a3bd0f",
@@ -46,6 +46,27 @@
       ]
     },
     {
+      "id": "cf6344110e",
+      "headline": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://www.modaisemfoco.com.br",
+      "time": "hoje, 15:37",
+      "dt_iso": "2026-12-09T18:37:00+00:00",
+      "summary": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões &nbsp;&nbsp; Modais em Foco",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "shopee",
+        "galpões"
+      ],
+      "score": 8,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Destaque",
+        "E-commerce"
+      ]
+    },
+    {
       "id": "e594e2305b",
       "headline": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos - Real News",
       "source": "Realnews",
@@ -61,27 +82,6 @@
       ],
       "score": 8,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Destaque",
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "c07f001443",
-      "headline": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil - VEJA",
-      "source": "Veja",
-      "link": "https://veja.abril.com.br",
-      "time": "07/12 às 12:00",
-      "dt_iso": "2026-12-07T15:00:03+00:00",
-      "summary": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil &nbsp;&nbsp; VEJA",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "shopee",
-        "galpões"
-      ],
-      "score": 8,
-      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Destaque",
         "E-commerce"
@@ -167,6 +167,26 @@
       ]
     },
     {
+      "id": "cc4eba089d",
+      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "04/12 às 16:11",
+      "dt_iso": "2026-12-04T19:11:58+00:00",
+      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "amplia",
+        "investimento"
+      ],
+      "score": 7,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "c66680cea1",
       "headline": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas - Folha Vitória",
       "source": "Folhavitoria",
@@ -204,46 +224,6 @@
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "cc4eba089d",
-      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "04/12 às 16:11",
-      "dt_iso": "2026-12-04T19:11:58+00:00",
-      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "amplia",
-        "investimento"
-      ],
-      "score": 7,
-      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "08c8b2b1ea",
-      "headline": "Mercado de galpões logísticos cresceu 57% desde 2020; entenda o fenômeno - Fiis",
-      "source": "Fiis",
-      "link": "https://fiis.com.br",
-      "time": "hoje, 16:12",
-      "dt_iso": "2026-12-09T19:12:19+00:00",
-      "summary": "Mercado de galpões logísticos cresceu 57% desde 2020; entenda o fenômeno &nbsp;&nbsp; Fiis",
-      "category": "investimento",
-      "keywords": [
-        "galpões",
-        "cresce",
-        "cresceu"
-      ],
-      "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Investimento"
       ]
     },
     {
@@ -420,6 +400,25 @@
       ]
     },
     {
+      "id": "4989f3c2d5",
+      "headline": "Maior centro de distribuição da América Latina terá mutirão de emprego em SC em meio a obras de expansão com R$ 250 milhões investidos por Luciano Hang - ND Mais",
+      "source": "ND Mais",
+      "link": "https://ndmais.com.br",
+      "time": "07/12 às 16:26",
+      "dt_iso": "2026-12-07T19:26:30+00:00",
+      "summary": "Maior centro de distribuição da América Latina terá mutirão de emprego em SC em meio a obras de expansão com R$ 250 milhões investidos por Luciano Hang &nbsp;&nbsp; ND Mais",
+      "category": "expansao",
+      "keywords": [
+        "centro de distribuição",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "10507fda26",
       "headline": "Porto de Suape recebe nova estrutura de armazenagem com investimento de R$ 5 milhões - Tecnologística",
       "source": "Tecnologística",
@@ -474,25 +473,6 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "4821b9f767",
-      "headline": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "ontem, 17:22",
-      "dt_iso": "2026-12-08T20:22:07+00:00",
-      "summary": "TRBL11 conclui compra de galpão da Amazon em operação de R$ 456,5 milhões &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "ecommerce",
-      "keywords": [
-        "galpão",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
       ]
     },
     {
@@ -652,7 +632,7 @@
       "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
       "source": "Aciara",
       "link": "https://aciara.com.br",
-      "time": "ontem, 23:30",
+      "time": "07/12 às 23:30",
       "dt_iso": "2026-12-08T02:30:34+00:00",
       "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
       "category": "logistica",
