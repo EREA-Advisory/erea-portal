@@ -1,5 +1,5 @@
 {
-  "gerado_em": "10/12/2026 às 23:06",
+  "gerado_em": "11/12/2026 às 04:55",
   "total": 29,
   "noticias": [
     {
@@ -92,7 +92,7 @@
       "headline": "Confirmado: inauguração da nova unidade do atacadista Comercial Esperança em Itaquaquecetuba, próximo aos limites com Suzano, será nesta terça-feira (15) - Hoje Diário",
       "source": "Hojediario",
       "link": "https://hojediario.com",
-      "time": "há 39 min",
+      "time": "hoje, 22:26",
       "dt_iso": "2026-12-11T01:26:17+00:00",
       "summary": "Confirmado: inauguração da nova unidade do atacadista Comercial Esperança em Itaquaquecetuba, próximo aos limites com Suzano, será nesta terça-feira (15) &nbsp;&nbsp; Hoje Diário",
       "category": "expansao",
@@ -251,6 +251,26 @@
       ]
     },
     {
+      "id": "813402c3ab",
+      "headline": "Falta de armazenagem refrigerada limita comercialização de frutas e abre oportunidades de investimento no Brasil - Notícias Agrícolas",
+      "source": "Noticiasagricolas",
+      "link": "https://www.noticiasagricolas.com.br",
+      "time": "07/12 às 10:53",
+      "dt_iso": "2026-12-07T13:53:41+00:00",
+      "summary": "Falta de armazenagem refrigerada limita comercialização de frutas e abre oportunidades de investimento no Brasil &nbsp;&nbsp; Notícias Agrícolas",
+      "category": "logistica",
+      "keywords": [
+        "armazenagem",
+        "abre",
+        "investimento"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "e28679edea",
       "headline": "Em crise, Casas Bahia enfrenta ações de despejo em cinco galpões logísticos - InvestNews",
       "source": "InvestNews",
@@ -300,25 +320,6 @@
       "keywords": [
         "casas bahia",
         "galpões"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "30ac66ca20",
-      "headline": "Casas Bahia escapa de despejo urgente em megagalpão após cobrança multimilionária em cidade brasileira - NSC Total",
-      "source": "NSC Total",
-      "link": "https://www.nsctotal.com.br",
-      "time": "07/12 às 14:53",
-      "dt_iso": "2026-12-07T17:53:43+00:00",
-      "summary": "Casas Bahia escapa de despejo urgente em megagalpão após cobrança multimilionária em cidade brasileira &nbsp;&nbsp; NSC Total",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "galpão"
       ],
       "score": 7,
       "relevance": "Notícia relevante para o mercado logístico.",
