@@ -1,6 +1,6 @@
 {
-  "gerado_em": "11/12/2026 às 04:55",
-  "total": 29,
+  "gerado_em": "11/12/2026 às 22:58",
+  "total": 25,
   "noticias": [
     {
       "id": "c644a3bd0f",
@@ -50,7 +50,7 @@
       "headline": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões - Modais em Foco",
       "source": "Modais em Foco",
       "link": "https://www.modaisemfoco.com.br",
-      "time": "ontem, 15:37",
+      "time": "09/12 às 15:37",
       "dt_iso": "2026-12-09T18:37:00+00:00",
       "summary": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões &nbsp;&nbsp; Modais em Foco",
       "category": "ecommerce",
@@ -88,24 +88,24 @@
       ]
     },
     {
-      "id": "368d36cf42",
-      "headline": "Confirmado: inauguração da nova unidade do atacadista Comercial Esperança em Itaquaquecetuba, próximo aos limites com Suzano, será nesta terça-feira (15) - Hoje Diário",
-      "source": "Hojediario",
-      "link": "https://hojediario.com",
-      "time": "hoje, 22:26",
-      "dt_iso": "2026-12-11T01:26:17+00:00",
-      "summary": "Confirmado: inauguração da nova unidade do atacadista Comercial Esperança em Itaquaquecetuba, próximo aos limites com Suzano, será nesta terça-feira (15) &nbsp;&nbsp; Hoje Diário",
-      "category": "expansao",
+      "id": "56b6f45858",
+      "headline": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade - Vanguarda Alto Tietê",
+      "source": "Vanguardaaltotiete",
+      "link": "https://vanguardaaltotiete.com.br",
+      "time": "hoje, 17:28",
+      "dt_iso": "2026-12-11T20:28:52+00:00",
+      "summary": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade &nbsp;&nbsp; Vanguarda Alto Tietê",
+      "category": "logistica",
       "keywords": [
-        "suzano",
+        "atacadão",
         "inaugura",
-        "inauguração",
-        "nova unidade"
+        "inaugurada",
+        "amplia"
       ],
       "score": 8,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Expansão"
+        "Logística"
       ]
     },
     {
@@ -113,7 +113,7 @@
       "headline": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano - Exame",
       "source": "Exame",
       "link": "https://exame.com",
-      "time": "hoje, 05:01",
+      "time": "ontem, 05:01",
       "dt_iso": "2026-12-10T08:01:58+00:00",
       "summary": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano &nbsp;&nbsp; Exame",
       "category": "logistica",
@@ -134,7 +134,7 @@
       "headline": "Dona de galpões pede na Justiça aluguel 37,5% maior da Shein em Guarulhos - Business Moment",
       "source": "Businessmoment",
       "link": "https://businessmoment.com.br",
-      "time": "hoje, 10:09",
+      "time": "ontem, 10:09",
       "dt_iso": "2026-12-10T13:09:50+00:00",
       "summary": "Dona de galpões pede na Justiça aluguel 37,5% maior da Shein em Guarulhos &nbsp;&nbsp; Business Moment",
       "category": "logistica",
@@ -151,31 +151,11 @@
       ]
     },
     {
-      "id": "6eae42ed65",
-      "headline": "JBS, MBRF e proteína de laboratório: a nova briga de Trump contra o setor de carnes",
-      "source": "Exame",
-      "link": "https://exame.com/agro/jbs-mbrf-e-proteina-de-laboratorio-a-nova-briga-de-trump-contra-o-setor-de-carnes/",
-      "time": "hoje, 14:15",
-      "dt_iso": "2026-12-10T17:15:00+00:00",
-      "summary": "USDA investiga possíveis práticas anticoncorrenciais de frigoríficos e quer ampliar restrições à carne cultivada em laboratório",
-      "category": "logistica",
-      "keywords": [
-        "brf",
-        "jbs",
-        "amplia"
-      ],
-      "score": 7,
-      "relevance": "Demanda de imóvel frigorífico — mercado especializado com poucos ativos disponíveis. Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "5122dff6b2",
       "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 14:53",
+      "time": "09/12 às 14:53",
       "dt_iso": "2026-12-09T17:53:34+00:00",
       "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -191,51 +171,11 @@
       ]
     },
     {
-      "id": "cc4eba089d",
-      "headline": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "04/12 às 16:11",
-      "dt_iso": "2026-12-04T19:11:58+00:00",
-      "summary": "BTLG11 anuncia novas compras de imóveis e amplia exposição ao Mercado Livre &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "amplia",
-        "investimento"
-      ],
-      "score": 7,
-      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "c66680cea1",
-      "headline": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas - Folha Vitória",
-      "source": "Folhavitoria",
-      "link": "https://www.folhavitoria.com.br",
-      "time": "ontem, 16:56",
-      "dt_iso": "2026-12-09T19:56:45+00:00",
-      "summary": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas &nbsp;&nbsp; Folha Vitória",
-      "category": "logistica",
-      "keywords": [
-        "armazém",
-        "cresce",
-        "cresceu"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "92ee52451e",
       "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
       "source": "Exame",
       "link": "https://exame.com",
-      "time": "ontem, 14:17",
+      "time": "09/12 às 14:17",
       "dt_iso": "2026-12-09T17:17:06+00:00",
       "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
       "category": "ecommerce",
@@ -271,11 +211,31 @@
       ]
     },
     {
+      "id": "3844e3a9c0",
+      "headline": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop - allconnected.media",
+      "source": "Allconnected",
+      "link": "https://allconnected.media",
+      "time": "há 56 min",
+      "dt_iso": "2026-12-12T01:01:11+00:00",
+      "summary": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop &nbsp;&nbsp; allconnected.media",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "shopee",
+        "cresce"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "e28679edea",
       "headline": "Em crise, Casas Bahia enfrenta ações de despejo em cinco galpões logísticos - InvestNews",
       "source": "InvestNews",
       "link": "https://investnews.com.br",
-      "time": "ontem, 11:15",
+      "time": "09/12 às 11:15",
       "dt_iso": "2026-12-09T14:15:25+00:00",
       "summary": "Em crise, Casas Bahia enfrenta ações de despejo em cinco galpões logísticos &nbsp;&nbsp; InvestNews",
       "category": "investimento",
@@ -294,7 +254,7 @@
       "headline": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi - Estadão",
       "source": "Estadão",
       "link": "https://www.estadao.com.br",
-      "time": "ontem, 08:47",
+      "time": "09/12 às 08:47",
       "dt_iso": "2026-12-09T11:47:40+00:00",
       "summary": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi &nbsp;&nbsp; Estadão",
       "category": "logistica",
@@ -313,7 +273,7 @@
       "headline": "Casas Bahia confirma pedido de despejo de três galpões, mas diz que aluguéis estão em dia - Exame",
       "source": "Exame",
       "link": "https://exame.com",
-      "time": "ontem, 11:37",
+      "time": "09/12 às 11:37",
       "dt_iso": "2026-12-09T14:37:45+00:00",
       "summary": "Casas Bahia confirma pedido de despejo de três galpões, mas diz que aluguéis estão em dia &nbsp;&nbsp; Exame",
       "category": "logistica",
@@ -370,7 +330,7 @@
       "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
       "source": "Livemarketing",
       "link": "https://livemarketing.com.br",
-      "time": "ontem, 05:30",
+      "time": "09/12 às 05:30",
       "dt_iso": "2026-12-09T08:30:00+00:00",
       "summary": "Renner estreia no formato outlet e amplia expansão física &nbsp;&nbsp; Live MKT News",
       "category": "expansao",
@@ -390,7 +350,7 @@
       "headline": "LIVE! implementa sistema com 59 robôs e amplia produtividade em centro de distribuição - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 08:00",
+      "time": "ontem, 08:00",
       "dt_iso": "2026-12-10T11:00:00+00:00",
       "summary": "LIVE! implementa sistema com 59 robôs e amplia produtividade em centro de distribuição &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -402,25 +362,6 @@
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "3a846631b1",
-      "headline": "HSLG11 reduz exposição à Casas Bahia com nova locação - Clube FII News",
-      "source": "Clubefiinews",
-      "link": "https://www.clubefiinews.com.br",
-      "time": "08/12 às 13:54",
-      "dt_iso": "2026-12-08T16:54:48+00:00",
-      "summary": "HSLG11 reduz exposição à Casas Bahia com nova locação &nbsp;&nbsp; Clube FII News",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "locação"
-      ],
-      "score": 6,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Investimento"
       ]
     },
     {
@@ -443,49 +384,11 @@
       ]
     },
     {
-      "id": "9fba77b8c3",
-      "headline": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família - Massa.com.br",
-      "source": "Massa",
-      "link": "https://massa.com.br",
-      "time": "04/12 às 13:04",
-      "dt_iso": "2026-12-04T16:04:00+00:00",
-      "summary": "Lojas Colombo inaugura unidade em Realeza com ofertas especiais e atrações para toda a família &nbsp;&nbsp; Massa.com.br",
-      "category": "logistica",
-      "keywords": [
-        "lojas colombo",
-        "inaugura"
-      ],
-      "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "54aed81d2b",
-      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
-      "source": "Correiodopovo Al",
-      "link": "https://correiodopovo-al.com.br",
-      "time": "hoje, 09:00",
-      "dt_iso": "2026-12-10T12:00:08+00:00",
-      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
-      "category": "logistica",
-      "keywords": [
-        "j&t express",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "1875303a6f",
       "headline": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 - Portal BE News",
       "source": "Portalbenews",
       "link": "https://portalbenews.com.br",
-      "time": "ontem, 14:15",
+      "time": "09/12 às 14:15",
       "dt_iso": "2026-12-09T17:15:00+00:00",
       "summary": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 &nbsp;&nbsp; Portal BE News",
       "category": "logistica",
@@ -500,11 +403,30 @@
       ]
     },
     {
+      "id": "54aed81d2b",
+      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
+      "source": "Correiodopovo Al",
+      "link": "https://correiodopovo-al.com.br",
+      "time": "ontem, 09:00",
+      "dt_iso": "2026-12-10T12:00:08+00:00",
+      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
+      "category": "logistica",
+      "keywords": [
+        "j&t express",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "238e096e01",
       "headline": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo - bra1.com.br",
       "source": "Bra1",
       "link": "https://www.bra1.com.br",
-      "time": "hoje, 16:35",
+      "time": "ontem, 16:35",
       "dt_iso": "2026-12-10T19:35:27+00:00",
       "summary": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo &nbsp;&nbsp; bra1.com.br",
       "category": "ecommerce",
@@ -516,25 +438,6 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
-      ]
-    },
-    {
-      "id": "f681548340",
-      "headline": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 - CPG Click Petróleo e Gás",
-      "source": "Clickpetroleoegas",
-      "link": "https://clickpetroleoegas.com.br",
-      "time": "04/12 às 13:03",
-      "dt_iso": "2026-12-04T16:03:00+00:00",
-      "summary": "Log investe R$ 182 milhões em condomínio logístico de mais de 74 mil m² em Jaboatão (PE), com 30 módulos e ocupação prevista para julho de 2027 &nbsp;&nbsp; CPG Click Petróleo e Gás",
-      "category": "logistica",
-      "keywords": [
-        "condomínio logístico",
-        "investe"
-      ],
-      "score": 6,
-      "relevance": "Interesse em condomínio logístico — cliente potencial para ativos triple-A. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -554,6 +457,25 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "13424b0bf4",
+      "headline": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&Stok - BH 24 Horas",
+      "source": "Bh24Horas",
+      "link": "https://bh24horas.com.br",
+      "time": "hoje, 21:37",
+      "dt_iso": "2026-12-12T00:37:44+00:00",
+      "summary": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&amp;Stok &nbsp;&nbsp; BH 24 Horas",
+      "category": "investimento",
+      "keywords": [
+        "tok&stok",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Investimento"
       ]
     },
     {
