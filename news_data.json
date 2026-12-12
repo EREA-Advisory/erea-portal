@@ -1,6 +1,6 @@
 {
-  "gerado_em": "11/12/2026 às 22:58",
-  "total": 25,
+  "gerado_em": "12/12/2026 às 05:00",
+  "total": 26,
   "noticias": [
     {
       "id": "c644a3bd0f",
@@ -88,27 +88,6 @@
       ]
     },
     {
-      "id": "56b6f45858",
-      "headline": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade - Vanguarda Alto Tietê",
-      "source": "Vanguardaaltotiete",
-      "link": "https://vanguardaaltotiete.com.br",
-      "time": "hoje, 17:28",
-      "dt_iso": "2026-12-11T20:28:52+00:00",
-      "summary": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade &nbsp;&nbsp; Vanguarda Alto Tietê",
-      "category": "logistica",
-      "keywords": [
-        "atacadão",
-        "inaugura",
-        "inaugurada",
-        "amplia"
-      ],
-      "score": 8,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "360248b279",
       "headline": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano - Exame",
       "source": "Exame",
@@ -151,21 +130,21 @@
       ]
     },
     {
-      "id": "5122dff6b2",
-      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "09/12 às 14:53",
-      "dt_iso": "2026-12-09T17:53:34+00:00",
-      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil &nbsp;&nbsp; Tecnologística",
+      "id": "c66680cea1",
+      "headline": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas - Folha Vitória",
+      "source": "Folhavitoria",
+      "link": "https://www.folhavitoria.com.br",
+      "time": "09/12 às 16:56",
+      "dt_iso": "2026-12-09T19:56:45+00:00",
+      "summary": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas &nbsp;&nbsp; Folha Vitória",
       "category": "logistica",
       "keywords": [
         "armazém",
-        "inaugura",
-        "amplia"
+        "cresce",
+        "cresceu"
       ],
       "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
@@ -215,7 +194,7 @@
       "headline": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop - allconnected.media",
       "source": "Allconnected",
       "link": "https://allconnected.media",
-      "time": "há 56 min",
+      "time": "hoje, 22:01",
       "dt_iso": "2026-12-12T01:01:11+00:00",
       "summary": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop &nbsp;&nbsp; allconnected.media",
       "category": "ecommerce",
@@ -307,6 +286,25 @@
       ]
     },
     {
+      "id": "f96d86e239",
+      "headline": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões - Gazeta Mercantil",
+      "source": "Gazetamercantil",
+      "link": "https://gazetamercantil.com",
+      "time": "hoje, 22:33",
+      "dt_iso": "2026-12-12T01:33:51+00:00",
+      "summary": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões &nbsp;&nbsp; Gazeta Mercantil",
+      "category": "logistica",
+      "keywords": [
+        "casas bahia",
+        "centro de distribuição"
+      ],
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "cfd3d5fc83",
       "headline": "Fundo imobiliário pede despejo da Casas Bahia de três galpões - Terra Brasil Notícias",
       "source": "Terrabrasilnoticias",
@@ -360,6 +358,25 @@
       ],
       "score": 6,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "c5b6e766bd",
+      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://modaisemfoco.com.br",
+      "time": "ontem, 09:23",
+      "dt_iso": "2026-12-10T12:23:00+00:00",
+      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) &nbsp;&nbsp; Modais em Foco",
+      "category": "logistica",
+      "keywords": [
+        "armazém",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
