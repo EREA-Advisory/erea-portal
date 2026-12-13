@@ -1,5 +1,5 @@
 {
-  "gerado_em": "12/12/2026 às 21:41",
+  "gerado_em": "13/12/2026 às 03:13",
   "total": 24,
   "noticias": [
     {
@@ -194,7 +194,7 @@
       "headline": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop - allconnected.media",
       "source": "Allconnected",
       "link": "https://allconnected.media",
-      "time": "hoje, 22:01",
+      "time": "ontem, 22:01",
       "dt_iso": "2026-12-12T01:01:11+00:00",
       "summary": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop &nbsp;&nbsp; allconnected.media",
       "category": "ecommerce",
@@ -290,7 +290,7 @@
       "headline": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões - Gazeta Mercantil",
       "source": "Gazetamercantil",
       "link": "https://gazetamercantil.com",
-      "time": "hoje, 22:33",
+      "time": "ontem, 22:33",
       "dt_iso": "2026-12-12T01:33:51+00:00",
       "summary": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões &nbsp;&nbsp; Gazeta Mercantil",
       "category": "logistica",
@@ -382,6 +382,25 @@
       ]
     },
     {
+      "id": "3a856d67c7",
+      "headline": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 - Brasil Inovador",
+      "source": "Brasilinovador",
+      "link": "https://brasilinovador.com.br",
+      "time": "ontem, 22:41",
+      "dt_iso": "2026-12-12T01:41:41+00:00",
+      "summary": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 &nbsp;&nbsp; Brasil Inovador",
+      "category": "expansao",
+      "keywords": [
+        "assaí",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "238e096e01",
       "headline": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo - bra1.com.br",
       "source": "Bra1",
@@ -420,25 +439,6 @@
       ]
     },
     {
-      "id": "77a444571c",
-      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
-      "source": "Aciara",
-      "link": "https://aciara.com.br",
-      "time": "07/12 às 23:30",
-      "dt_iso": "2026-12-08T02:30:34+00:00",
-      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "crescimento"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "13424b0bf4",
       "headline": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&Stok - BH 24 Horas",
       "source": "Bh24Horas",
@@ -459,12 +459,12 @@
     },
     {
       "id": "9d07067820",
-      "headline": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital - Sala da Notícia",
-      "source": "Portal",
-      "link": "https://portal.saladanoticia.com.br",
+      "headline": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital - Gazeta da Semana",
+      "source": "Gazetadasemana",
+      "link": "https://gazetadasemana.com.br",
       "time": "08/12 às 10:01",
       "dt_iso": "2026-12-08T13:01:23+00:00",
-      "summary": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital &nbsp;&nbsp; Sala da Notícia",
+      "summary": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital &nbsp;&nbsp; Gazeta da Semana",
       "category": "logistica",
       "keywords": [
         "riachuelo",
