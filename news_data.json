@@ -1,6 +1,6 @@
 {
-  "gerado_em": "12/12/2026 às 05:00",
-  "total": 26,
+  "gerado_em": "12/12/2026 às 21:41",
+  "total": 24,
   "noticias": [
     {
       "id": "c644a3bd0f",
@@ -67,24 +67,24 @@
       ]
     },
     {
-      "id": "e594e2305b",
-      "headline": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos - Real News",
-      "source": "Realnews",
-      "link": "https://realnews.com.br",
-      "time": "05/12 às 16:47",
-      "dt_iso": "2026-12-05T19:47:53+00:00",
-      "summary": "Mercado Livre inaugura centro de distribuição em Gravataí com 720 empregos &nbsp;&nbsp; Real News",
-      "category": "ecommerce",
+      "id": "eff37b6adb",
+      "headline": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil - E-Commerce Brasil",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br",
+      "time": "hoje, 07:25",
+      "dt_iso": "2026-12-12T10:25:33+00:00",
+      "summary": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil &nbsp;&nbsp; E-Commerce Brasil",
+      "category": "logistica",
       "keywords": [
-        "mercado livre",
-        "centro de distribuição",
-        "inaugura"
+        "correios",
+        "operações logísticas",
+        "amplia"
       ],
       "score": 8,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Destaque",
-        "E-commerce"
+        "Logística"
       ]
     },
     {
@@ -92,7 +92,7 @@
       "headline": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano - Exame",
       "source": "Exame",
       "link": "https://exame.com",
-      "time": "ontem, 05:01",
+      "time": "10/12 às 05:01",
       "dt_iso": "2026-12-10T08:01:58+00:00",
       "summary": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano &nbsp;&nbsp; Exame",
       "category": "logistica",
@@ -113,7 +113,7 @@
       "headline": "Dona de galpões pede na Justiça aluguel 37,5% maior da Shein em Guarulhos - Business Moment",
       "source": "Businessmoment",
       "link": "https://businessmoment.com.br",
-      "time": "ontem, 10:09",
+      "time": "10/12 às 10:09",
       "dt_iso": "2026-12-10T13:09:50+00:00",
       "summary": "Dona de galpões pede na Justiça aluguel 37,5% maior da Shein em Guarulhos &nbsp;&nbsp; Business Moment",
       "category": "logistica",
@@ -130,21 +130,21 @@
       ]
     },
     {
-      "id": "c66680cea1",
-      "headline": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas - Folha Vitória",
-      "source": "Folhavitoria",
-      "link": "https://www.folhavitoria.com.br",
-      "time": "09/12 às 16:56",
-      "dt_iso": "2026-12-09T19:56:45+00:00",
-      "summary": "Do pequeno armazém à venda bilionária: como a Casa do Adubo nasceu, cresceu e vai fechar as portas &nbsp;&nbsp; Folha Vitória",
+      "id": "67cdadb36d",
+      "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
+      "source": "Hojediario",
+      "link": "https://hojediario.com",
+      "time": "hoje, 11:54",
+      "dt_iso": "2026-12-12T14:54:59+00:00",
+      "summary": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões &nbsp;&nbsp; Hoje Diário",
       "category": "logistica",
       "keywords": [
-        "armazém",
-        "cresce",
-        "cresceu"
+        "atacadão",
+        "inaugura",
+        "investimento"
       ],
       "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
@@ -229,25 +229,6 @@
       ]
     },
     {
-      "id": "2b2750650c",
-      "headline": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi - Estadão",
-      "source": "Estadão",
-      "link": "https://www.estadao.com.br",
-      "time": "09/12 às 08:47",
-      "dt_iso": "2026-12-09T11:47:40+00:00",
-      "summary": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi &nbsp;&nbsp; Estadão",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "centros de distribuição"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "3c4a436adc",
       "headline": "Casas Bahia confirma pedido de despejo de três galpões, mas diz que aluguéis estão em dia - Exame",
       "source": "Exame",
@@ -259,6 +240,25 @@
       "keywords": [
         "casas bahia",
         "galpões"
+      ],
+      "score": 7,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "2b2750650c",
+      "headline": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi - Estadão",
+      "source": "Estadão",
+      "link": "https://www.estadao.com.br",
+      "time": "09/12 às 08:47",
+      "dt_iso": "2026-12-09T11:47:40+00:00",
+      "summary": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi &nbsp;&nbsp; Estadão",
+      "category": "logistica",
+      "keywords": [
+        "casas bahia",
+        "centros de distribuição"
       ],
       "score": 7,
       "relevance": "Notícia relevante para o mercado logístico.",
@@ -305,25 +305,6 @@
       ]
     },
     {
-      "id": "cfd3d5fc83",
-      "headline": "Fundo imobiliário pede despejo da Casas Bahia de três galpões - Terra Brasil Notícias",
-      "source": "Terrabrasilnoticias",
-      "link": "https://terrabrasilnoticias.com",
-      "time": "07/12 às 17:42",
-      "dt_iso": "2026-12-07T20:42:02+00:00",
-      "summary": "Fundo imobiliário pede despejo da Casas Bahia de três galpões &nbsp;&nbsp; Terra Brasil Notícias",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "galpões"
-      ],
-      "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Investimento"
-      ]
-    },
-    {
       "id": "8f6ebb7271",
       "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
       "source": "Livemarketing",
@@ -344,30 +325,11 @@
       ]
     },
     {
-      "id": "1eed836ad9",
-      "headline": "LIVE! implementa sistema com 59 robôs e amplia produtividade em centro de distribuição - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 08:00",
-      "dt_iso": "2026-12-10T11:00:00+00:00",
-      "summary": "LIVE! implementa sistema com 59 robôs e amplia produtividade em centro de distribuição &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "c5b6e766bd",
       "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) - Modais em Foco",
       "source": "Modais em Foco",
       "link": "https://modaisemfoco.com.br",
-      "time": "ontem, 09:23",
+      "time": "10/12 às 09:23",
       "dt_iso": "2026-12-10T12:23:00+00:00",
       "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) &nbsp;&nbsp; Modais em Foco",
       "category": "logistica",
@@ -401,30 +363,11 @@
       ]
     },
     {
-      "id": "1875303a6f",
-      "headline": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 - Portal BE News",
-      "source": "Portalbenews",
-      "link": "https://portalbenews.com.br",
-      "time": "09/12 às 14:15",
-      "dt_iso": "2026-12-09T17:15:00+00:00",
-      "summary": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 &nbsp;&nbsp; Portal BE News",
-      "category": "logistica",
-      "keywords": [
-        "multilog",
-        "crescimento"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "54aed81d2b",
       "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
       "source": "Correiodopovo Al",
       "link": "https://correiodopovo-al.com.br",
-      "time": "ontem, 09:00",
+      "time": "10/12 às 09:00",
       "dt_iso": "2026-12-10T12:00:08+00:00",
       "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
       "category": "logistica",
@@ -443,7 +386,7 @@
       "headline": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo - bra1.com.br",
       "source": "Bra1",
       "link": "https://www.bra1.com.br",
-      "time": "ontem, 16:35",
+      "time": "10/12 às 16:35",
       "dt_iso": "2026-12-10T19:35:27+00:00",
       "summary": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo &nbsp;&nbsp; bra1.com.br",
       "category": "ecommerce",
@@ -455,6 +398,25 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "b42d7aa80b",
+      "headline": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
+      "source": "Indexbox",
+      "link": "https://www.indexbox.io",
+      "time": "ontem, 11:46",
+      "dt_iso": "2026-12-11T14:46:07+00:00",
+      "summary": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
+      "category": "logistica",
+      "keywords": [
+        "natura",
+        "crescimento"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -481,7 +443,7 @@
       "headline": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&Stok - BH 24 Horas",
       "source": "Bh24Horas",
       "link": "https://bh24horas.com.br",
-      "time": "hoje, 21:37",
+      "time": "ontem, 21:37",
       "dt_iso": "2026-12-12T00:37:44+00:00",
       "summary": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&amp;Stok &nbsp;&nbsp; BH 24 Horas",
       "category": "investimento",
