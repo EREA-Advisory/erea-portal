@@ -1,29 +1,7 @@
 {
-  "gerado_em": "13/12/2026 às 21:14",
-  "total": 24,
+  "gerado_em": "14/12/2026 às 03:02",
+  "total": 17,
   "noticias": [
-    {
-      "id": "c644a3bd0f",
-      "headline": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance - InfoMoney",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br",
-      "time": "08/12 às 16:08",
-      "dt_iso": "2026-12-08T19:08:08+00:00",
-      "summary": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance &nbsp;&nbsp; InfoMoney",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "dsv",
-        "galpão",
-        "aluga"
-      ],
-      "score": 9,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Destaque",
-        "Investimento"
-      ]
-    },
     {
       "id": "ca26c24184",
       "headline": "Disputa entre Mercado Livre e Shopee movimenta R$ 2,2 bi em galpões logísticos em 2026 - Tecnologística",
@@ -43,48 +21,6 @@
       "badges": [
         "Destaque",
         "E-commerce"
-      ]
-    },
-    {
-      "id": "c07f001443",
-      "headline": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil - VEJA",
-      "source": "Veja",
-      "link": "https://veja.abril.com.br",
-      "time": "07/12 às 12:00",
-      "dt_iso": "2026-12-07T15:00:03+00:00",
-      "summary": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil &nbsp;&nbsp; VEJA",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "shopee",
-        "galpões"
-      ],
-      "score": 8,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Destaque",
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "eff37b6adb",
-      "headline": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil - E-Commerce Brasil",
-      "source": "E-commerce Brasil",
-      "link": "https://www.ecommercebrasil.com.br",
-      "time": "ontem, 07:25",
-      "dt_iso": "2026-12-12T10:25:33+00:00",
-      "summary": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil &nbsp;&nbsp; E-Commerce Brasil",
-      "category": "logistica",
-      "keywords": [
-        "correios",
-        "operações logísticas",
-        "amplia"
-      ],
-      "score": 8,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Destaque",
-        "Logística"
       ]
     },
     {
@@ -109,6 +45,27 @@
       ]
     },
     {
+      "id": "c07f001443",
+      "headline": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil - VEJA",
+      "source": "Veja",
+      "link": "https://veja.abril.com.br",
+      "time": "07/12 às 12:00",
+      "dt_iso": "2026-12-07T15:00:03+00:00",
+      "summary": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil &nbsp;&nbsp; VEJA",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "shopee",
+        "galpões"
+      ],
+      "score": 8,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Destaque",
+        "E-commerce"
+      ]
+    },
+    {
       "id": "42eb76358b",
       "headline": "Dona de galpões pede na Justiça aluguel 37,5% maior da Shein em Guarulhos - Business Moment",
       "source": "Businessmoment",
@@ -126,6 +83,26 @@
       "relevance": "Região(ões) mencionada(s): Guarulhos.",
       "badges": [
         "Destaque",
+        "Logística"
+      ]
+    },
+    {
+      "id": "4d6fe09423",
+      "headline": "CAP Logística amplia operação em Paranaguá e investe em armazenagem de produtos secos - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "09/12 às 10:05",
+      "dt_iso": "2026-12-09T13:05:47+00:00",
+      "summary": "CAP Logística amplia operação em Paranaguá e investe em armazenagem de produtos secos &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "armazenagem",
+        "amplia",
+        "investe"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
         "Logística"
       ]
     },
@@ -150,31 +127,11 @@
       ]
     },
     {
-      "id": "92ee52451e",
-      "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "09/12 às 14:17",
-      "dt_iso": "2026-12-09T17:17:06+00:00",
-      "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
       "id": "3844e3a9c0",
       "headline": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop - allconnected.media",
       "source": "Allconnected",
       "link": "https://allconnected.media",
-      "time": "ontem, 22:01",
+      "time": "11/12 às 22:01",
       "dt_iso": "2026-12-12T01:01:11+00:00",
       "summary": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop &nbsp;&nbsp; allconnected.media",
       "category": "ecommerce",
@@ -247,23 +204,42 @@
       ]
     },
     {
-      "id": "8f6ebb7271",
-      "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
-      "source": "Livemarketing",
-      "link": "https://livemarketing.com.br",
-      "time": "09/12 às 05:30",
-      "dt_iso": "2026-12-09T08:30:00+00:00",
-      "summary": "Renner estreia no formato outlet e amplia expansão física &nbsp;&nbsp; Live MKT News",
-      "category": "expansao",
+      "id": "f96d86e239",
+      "headline": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões - Gazeta Mercantil",
+      "source": "Gazetamercantil",
+      "link": "https://gazetamercantil.com",
+      "time": "11/12 às 22:33",
+      "dt_iso": "2026-12-12T01:33:51+00:00",
+      "summary": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões &nbsp;&nbsp; Gazeta Mercantil",
+      "category": "logistica",
       "keywords": [
-        "renner",
-        "expansão",
-        "amplia"
+        "casas bahia",
+        "centro de distribuição"
       ],
       "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
       "badges": [
-        "Expansão"
+        "Logística"
+      ]
+    },
+    {
+      "id": "92ee52451e",
+      "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
+      "source": "Exame",
+      "link": "https://exame.com",
+      "time": "09/12 às 14:17",
+      "dt_iso": "2026-12-09T17:17:06+00:00",
+      "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -305,60 +281,22 @@
       ]
     },
     {
-      "id": "1875303a6f",
-      "headline": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 - Portal BE News",
-      "source": "Portalbenews",
-      "link": "https://portalbenews.com.br",
-      "time": "09/12 às 14:15",
-      "dt_iso": "2026-12-09T17:15:00+00:00",
-      "summary": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 &nbsp;&nbsp; Portal BE News",
+      "id": "77a444571c",
+      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
+      "source": "Aciara",
+      "link": "https://aciara.com.br",
+      "time": "07/12 às 23:30",
+      "dt_iso": "2026-12-08T02:30:34+00:00",
+      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
       "category": "logistica",
       "keywords": [
-        "multilog",
+        "galpões",
         "crescimento"
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "54aed81d2b",
-      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
-      "source": "Correiodopovo Al",
-      "link": "https://correiodopovo-al.com.br",
-      "time": "10/12 às 09:00",
-      "dt_iso": "2026-12-10T12:00:08+00:00",
-      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
-      "category": "logistica",
-      "keywords": [
-        "j&t express",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "3a856d67c7",
-      "headline": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 - Brasil Inovador",
-      "source": "Brasilinovador",
-      "link": "https://brasilinovador.com.br",
-      "time": "ontem, 22:41",
-      "dt_iso": "2026-12-12T01:41:41+00:00",
-      "summary": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 &nbsp;&nbsp; Brasil Inovador",
-      "category": "expansao",
-      "keywords": [
-        "assaí",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -381,68 +319,11 @@
       ]
     },
     {
-      "id": "b42d7aa80b",
-      "headline": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
-      "source": "Indexbox",
-      "link": "https://www.indexbox.io",
-      "time": "11/12 às 11:46",
-      "dt_iso": "2026-12-11T14:46:07+00:00",
-      "summary": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
-      "category": "logistica",
-      "keywords": [
-        "natura",
-        "crescimento"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "2ac235674c",
-      "headline": "Loggi aponta que PMEs crescem no e-commerce, mas priorizam pouco a logística - Paraná Urgente",
-      "source": "Paranaurgente",
-      "link": "https://www.paranaurgente.com.br",
-      "time": "hoje, 07:38",
-      "dt_iso": "2026-12-13T10:38:00+00:00",
-      "summary": "Loggi aponta que PMEs crescem no e-commerce, mas priorizam pouco a logística &nbsp;&nbsp; Paraná Urgente",
-      "category": "logistica",
-      "keywords": [
-        "loggi",
-        "cresce"
-      ],
-      "score": 6,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "77a444571c",
-      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
-      "source": "Aciara",
-      "link": "https://aciara.com.br",
-      "time": "07/12 às 23:30",
-      "dt_iso": "2026-12-08T02:30:34+00:00",
-      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "crescimento"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "13424b0bf4",
       "headline": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&Stok - BH 24 Horas",
       "source": "Bh24Horas",
       "link": "https://bh24horas.com.br",
-      "time": "ontem, 21:37",
+      "time": "11/12 às 21:37",
       "dt_iso": "2026-12-12T00:37:44+00:00",
       "summary": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&amp;Stok &nbsp;&nbsp; BH 24 Horas",
       "category": "investimento",
@@ -454,25 +335,6 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Investimento"
-      ]
-    },
-    {
-      "id": "9d07067820",
-      "headline": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital - Gazeta da Semana",
-      "source": "Gazetadasemana",
-      "link": "https://gazetadasemana.com.br",
-      "time": "08/12 às 10:01",
-      "dt_iso": "2026-12-08T13:01:23+00:00",
-      "summary": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital &nbsp;&nbsp; Gazeta da Semana",
-      "category": "logistica",
-      "keywords": [
-        "riachuelo",
-        "inaugura"
-      ],
-      "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Logística"
       ]
     }
   ]
