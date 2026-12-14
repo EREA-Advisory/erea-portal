@@ -1,5 +1,5 @@
 {
-  "gerado_em": "13/12/2026 às 03:13",
+  "gerado_em": "13/12/2026 às 21:14",
   "total": 24,
   "noticias": [
     {
@@ -46,13 +46,13 @@
       ]
     },
     {
-      "id": "cf6344110e",
-      "headline": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões - Modais em Foco",
-      "source": "Modais em Foco",
-      "link": "https://www.modaisemfoco.com.br",
-      "time": "09/12 às 15:37",
-      "dt_iso": "2026-12-09T18:37:00+00:00",
-      "summary": "Mercado Livre e Shopee movimentam R$ 2,2 bi em galpões &nbsp;&nbsp; Modais em Foco",
+      "id": "c07f001443",
+      "headline": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil - VEJA",
+      "source": "Veja",
+      "link": "https://veja.abril.com.br",
+      "time": "07/12 às 12:00",
+      "dt_iso": "2026-12-07T15:00:03+00:00",
+      "summary": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil &nbsp;&nbsp; VEJA",
       "category": "ecommerce",
       "keywords": [
         "mercado livre",
@@ -71,7 +71,7 @@
       "headline": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil - E-Commerce Brasil",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br",
-      "time": "hoje, 07:25",
+      "time": "ontem, 07:25",
       "dt_iso": "2026-12-12T10:25:33+00:00",
       "summary": "Temu e Correios firmam acordo para ampliar operações logísticas no Brasil &nbsp;&nbsp; E-Commerce Brasil",
       "category": "logistica",
@@ -134,7 +134,7 @@
       "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
       "source": "Hojediario",
       "link": "https://hojediario.com",
-      "time": "hoje, 11:54",
+      "time": "ontem, 11:54",
       "dt_iso": "2026-12-12T14:54:59+00:00",
       "summary": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões &nbsp;&nbsp; Hoje Diário",
       "category": "logistica",
@@ -167,26 +167,6 @@
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "E-commerce"
-      ]
-    },
-    {
-      "id": "813402c3ab",
-      "headline": "Falta de armazenagem refrigerada limita comercialização de frutas e abre oportunidades de investimento no Brasil - Notícias Agrícolas",
-      "source": "Noticiasagricolas",
-      "link": "https://www.noticiasagricolas.com.br",
-      "time": "07/12 às 10:53",
-      "dt_iso": "2026-12-07T13:53:41+00:00",
-      "summary": "Falta de armazenagem refrigerada limita comercialização de frutas e abre oportunidades de investimento no Brasil &nbsp;&nbsp; Notícias Agrícolas",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "abre",
-        "investimento"
-      ],
-      "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -267,44 +247,6 @@
       ]
     },
     {
-      "id": "b6563e624a",
-      "headline": "O galpão de R$ 4,6 milhões por mês que virou dor de cabeça para a Casas Bahia - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "06/12 às 14:31",
-      "dt_iso": "2026-12-06T17:31:18+00:00",
-      "summary": "O galpão de R$ 4,6 milhões por mês que virou dor de cabeça para a Casas Bahia &nbsp;&nbsp; Exame",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "galpão"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "f96d86e239",
-      "headline": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões - Gazeta Mercantil",
-      "source": "Gazetamercantil",
-      "link": "https://gazetamercantil.com",
-      "time": "ontem, 22:33",
-      "dt_iso": "2026-12-12T01:33:51+00:00",
-      "summary": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões &nbsp;&nbsp; Gazeta Mercantil",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "centro de distribuição"
-      ],
-      "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "8f6ebb7271",
       "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
       "source": "Livemarketing",
@@ -358,6 +300,25 @@
       ],
       "score": 6,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "1875303a6f",
+      "headline": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 - Portal BE News",
+      "source": "Portalbenews",
+      "link": "https://portalbenews.com.br",
+      "time": "09/12 às 14:15",
+      "dt_iso": "2026-12-09T17:15:00+00:00",
+      "summary": "Com novo terminal, Multilog aponta crescimento de faturamento em 2027 &nbsp;&nbsp; Portal BE News",
+      "category": "logistica",
+      "keywords": [
+        "multilog",
+        "crescimento"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
@@ -424,12 +385,50 @@
       "headline": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
       "source": "Indexbox",
       "link": "https://www.indexbox.io",
-      "time": "ontem, 11:46",
+      "time": "11/12 às 11:46",
       "dt_iso": "2026-12-11T14:46:07+00:00",
       "summary": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
       "category": "logistica",
       "keywords": [
         "natura",
+        "crescimento"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "2ac235674c",
+      "headline": "Loggi aponta que PMEs crescem no e-commerce, mas priorizam pouco a logística - Paraná Urgente",
+      "source": "Paranaurgente",
+      "link": "https://www.paranaurgente.com.br",
+      "time": "hoje, 07:38",
+      "dt_iso": "2026-12-13T10:38:00+00:00",
+      "summary": "Loggi aponta que PMEs crescem no e-commerce, mas priorizam pouco a logística &nbsp;&nbsp; Paraná Urgente",
+      "category": "logistica",
+      "keywords": [
+        "loggi",
+        "cresce"
+      ],
+      "score": 6,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "77a444571c",
+      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
+      "source": "Aciara",
+      "link": "https://aciara.com.br",
+      "time": "07/12 às 23:30",
+      "dt_iso": "2026-12-08T02:30:34+00:00",
+      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
         "crescimento"
       ],
       "score": 6,
