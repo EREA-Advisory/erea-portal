@@ -1,7 +1,29 @@
 {
-  "gerado_em": "14/12/2026 às 03:02",
-  "total": 17,
+  "gerado_em": "15/12/2026 às 02:46",
+  "total": 23,
   "noticias": [
+    {
+      "id": "c644a3bd0f",
+      "headline": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance - InfoMoney",
+      "source": "InfoMoney",
+      "link": "https://www.infomoney.com.br",
+      "time": "08/12 às 16:08",
+      "dt_iso": "2026-12-08T19:08:08+00:00",
+      "summary": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance &nbsp;&nbsp; InfoMoney",
+      "category": "investimento",
+      "keywords": [
+        "casas bahia",
+        "dsv",
+        "galpão",
+        "aluga"
+      ],
+      "score": 9,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Destaque",
+        "Investimento"
+      ]
+    },
     {
       "id": "ca26c24184",
       "headline": "Disputa entre Mercado Livre e Shopee movimenta R$ 2,2 bi em galpões logísticos em 2026 - Tecnologística",
@@ -42,27 +64,6 @@
       "badges": [
         "Destaque",
         "Logística"
-      ]
-    },
-    {
-      "id": "c07f001443",
-      "headline": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil - VEJA",
-      "source": "Veja",
-      "link": "https://veja.abril.com.br",
-      "time": "07/12 às 12:00",
-      "dt_iso": "2026-12-07T15:00:03+00:00",
-      "summary": "A corrida bilionária de Mercado Livre e Shopee por galpões no Brasil &nbsp;&nbsp; VEJA",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "shopee",
-        "galpões"
-      ],
-      "score": 8,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Destaque",
-        "E-commerce"
       ]
     },
     {
@@ -107,11 +108,31 @@
       ]
     },
     {
+      "id": "863ea06127",
+      "headline": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes - Gazeta Popular",
+      "source": "Gazetapopularoficial",
+      "link": "https://gazetapopularoficial.com.br",
+      "time": "hoje, 14:33",
+      "dt_iso": "2026-12-14T17:33:03+00:00",
+      "summary": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes &nbsp;&nbsp; Gazeta Popular",
+      "category": "expansao",
+      "keywords": [
+        "atacadão",
+        "inaugura",
+        "inauguração"
+      ],
+      "score": 7,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "67cdadb36d",
       "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
       "source": "Hojediario",
       "link": "https://hojediario.com",
-      "time": "ontem, 11:54",
+      "time": "12/12 às 11:54",
       "dt_iso": "2026-12-12T14:54:59+00:00",
       "summary": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões &nbsp;&nbsp; Hoje Diário",
       "category": "logistica",
@@ -124,6 +145,26 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "92ee52451e",
+      "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
+      "source": "Exame",
+      "link": "https://exame.com",
+      "time": "09/12 às 14:17",
+      "dt_iso": "2026-12-09T17:17:06+00:00",
+      "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -161,6 +202,25 @@
       ],
       "score": 7,
       "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
+      "id": "2a677f2b26",
+      "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
+      "source": "Clubefiinews",
+      "link": "https://www.clubefiinews.com.br",
+      "time": "hoje, 11:08",
+      "dt_iso": "2026-12-14T14:08:56+00:00",
+      "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
+      "category": "investimento",
+      "keywords": [
+        "casas bahia",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
       "badges": [
         "Investimento"
       ]
@@ -223,23 +283,42 @@
       ]
     },
     {
-      "id": "92ee52451e",
-      "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "09/12 às 14:17",
-      "dt_iso": "2026-12-09T17:17:06+00:00",
-      "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
-      "category": "ecommerce",
+      "id": "8f6ebb7271",
+      "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
+      "source": "Livemarketing",
+      "link": "https://livemarketing.com.br",
+      "time": "09/12 às 05:30",
+      "dt_iso": "2026-12-09T08:30:00+00:00",
+      "summary": "Renner estreia no formato outlet e amplia expansão física &nbsp;&nbsp; Live MKT News",
+      "category": "expansao",
       "keywords": [
-        "mercado livre",
-        "investimento",
-        "investimentos"
+        "renner",
+        "expansão",
+        "amplia"
       ],
       "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "E-commerce"
+        "Expansão"
+      ]
+    },
+    {
+      "id": "5fff24867a",
+      "headline": "Grupo Martins amplia inventário por drone para quatro CDs - Mundo Logística",
+      "source": "Mundo Logística",
+      "link": "https://mundologistica.com.br",
+      "time": "hoje, 10:47",
+      "dt_iso": "2026-12-14T13:47:39+00:00",
+      "summary": "Grupo Martins amplia inventário por drone para quatro CDs &nbsp;&nbsp; Mundo Logística",
+      "category": "logistica",
+      "keywords": [
+        "grupo martins",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -281,16 +360,54 @@
       ]
     },
     {
-      "id": "77a444571c",
-      "headline": "Crescimento das vendas online aumenta a demanda por galpões logísticos - Acia Araçatuba",
-      "source": "Aciara",
-      "link": "https://aciara.com.br",
-      "time": "07/12 às 23:30",
-      "dt_iso": "2026-12-08T02:30:34+00:00",
-      "summary": "Crescimento das vendas online aumenta a demanda por galpões logísticos &nbsp;&nbsp; Acia Araçatuba",
+      "id": "3a856d67c7",
+      "headline": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 - Brasil Inovador",
+      "source": "Brasilinovador",
+      "link": "https://brasilinovador.com.br",
+      "time": "11/12 às 22:41",
+      "dt_iso": "2026-12-12T01:41:41+00:00",
+      "summary": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 &nbsp;&nbsp; Brasil Inovador",
+      "category": "expansao",
+      "keywords": [
+        "assaí",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "54aed81d2b",
+      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
+      "source": "Correiodopovopenedo",
+      "link": "https://correiodopovopenedo.com.br",
+      "time": "10/12 às 09:00",
+      "dt_iso": "2026-12-10T12:00:08+00:00",
+      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
       "category": "logistica",
       "keywords": [
-        "galpões",
+        "j&t express",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "b42d7aa80b",
+      "headline": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
+      "source": "Indexbox",
+      "link": "https://www.indexbox.io",
+      "time": "11/12 às 11:46",
+      "dt_iso": "2026-12-11T14:46:07+00:00",
+      "summary": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas &nbsp;&nbsp; IndexBox",
+      "category": "logistica",
+      "keywords": [
+        "natura",
         "crescimento"
       ],
       "score": 6,
@@ -300,41 +417,41 @@
       ]
     },
     {
-      "id": "238e096e01",
-      "headline": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo - bra1.com.br",
-      "source": "Bra1",
-      "link": "https://www.bra1.com.br",
-      "time": "10/12 às 16:35",
-      "dt_iso": "2026-12-10T19:35:27+00:00",
-      "summary": "Shopee e Amazon dominam a Black Friday no Brasil com crescimento explosivo &nbsp;&nbsp; bra1.com.br",
-      "category": "ecommerce",
+      "id": "9d07067820",
+      "headline": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital - Gazeta da Semana",
+      "source": "Gazetadasemana",
+      "link": "https://gazetadasemana.com.br",
+      "time": "08/12 às 10:01",
+      "dt_iso": "2026-12-08T13:01:23+00:00",
+      "summary": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital &nbsp;&nbsp; Gazeta da Semana",
+      "category": "logistica",
       "keywords": [
-        "shopee",
-        "crescimento"
+        "riachuelo",
+        "inaugura"
       ],
       "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
-        "E-commerce"
+        "Logística"
       ]
     },
     {
-      "id": "13424b0bf4",
-      "headline": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&Stok - BH 24 Horas",
-      "source": "Bh24Horas",
-      "link": "https://bh24horas.com.br",
-      "time": "11/12 às 21:37",
-      "dt_iso": "2026-12-12T00:37:44+00:00",
-      "summary": "Conflito entre acionistas amplia crise financeira do Grupo Toky, controlador da Tok&amp;Stok &nbsp;&nbsp; BH 24 Horas",
-      "category": "investimento",
+      "id": "f67b64102e",
+      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar - Mercedes-Benz",
+      "source": "Imprensa",
+      "link": "https://imprensa.mercedes-benz.com.br",
+      "time": "hoje, 17:04",
+      "dt_iso": "2026-12-14T20:04:59+00:00",
+      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar &nbsp;&nbsp; Mercedes-Benz",
+      "category": "logistica",
       "keywords": [
-        "tok&stok",
+        "mercedes-benz",
         "amplia"
       ],
       "score": 6,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Investimento"
+        "Logística"
       ]
     }
   ]
