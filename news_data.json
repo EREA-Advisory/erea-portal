@@ -1,6 +1,6 @@
 {
-  "gerado_em": "15/12/2026 às 02:46",
-  "total": 23,
+  "gerado_em": "15/12/2026 às 09:26",
+  "total": 24,
   "noticias": [
     {
       "id": "c644a3bd0f",
@@ -128,6 +128,26 @@
       ]
     },
     {
+      "id": "fa96023640",
+      "headline": "Latam inaugura voos para Rondonópolis e avança na expansão de malha com Embraer E195-E2 no Brasil - Mercado e Eventos",
+      "source": "Mercadoeeventos",
+      "link": "https://www.mercadoeeventos.com.br",
+      "time": "hoje, 15:40",
+      "dt_iso": "2026-12-14T18:40:00+00:00",
+      "summary": "Latam inaugura voos para Rondonópolis e avança na expansão de malha com Embraer E195-E2 no Brasil &nbsp;&nbsp; Mercado e Eventos",
+      "category": "expansao",
+      "keywords": [
+        "embraer",
+        "inaugura",
+        "expansão"
+      ],
+      "score": 7,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "67cdadb36d",
       "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
       "source": "Hojediario",
@@ -165,6 +185,26 @@
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "ac48414750",
+      "headline": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado - Nord Investimentos",
+      "source": "Nordinvestimentos",
+      "link": "https://www.nordinvestimentos.com.br",
+      "time": "hoje, 19:39",
+      "dt_iso": "2026-12-14T22:39:09+00:00",
+      "summary": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado &nbsp;&nbsp; Nord Investimentos",
+      "category": "investimento",
+      "keywords": [
+        "casas bahia",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Investimento"
       ]
     },
     {
@@ -223,25 +263,6 @@
       "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
       "badges": [
         "Investimento"
-      ]
-    },
-    {
-      "id": "3c4a436adc",
-      "headline": "Casas Bahia confirma pedido de despejo de três galpões, mas diz que aluguéis estão em dia - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "09/12 às 11:37",
-      "dt_iso": "2026-12-09T14:37:45+00:00",
-      "summary": "Casas Bahia confirma pedido de despejo de três galpões, mas diz que aluguéis estão em dia &nbsp;&nbsp; Exame",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "galpões"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
       ]
     },
     {
