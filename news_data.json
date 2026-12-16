@@ -1,6 +1,6 @@
 {
-  "gerado_em": "16/12/2026 às 16:12",
-  "total": 18,
+  "gerado_em": "16/12/2026 às 19:53",
+  "total": 20,
   "noticias": [
     {
       "id": "360248b279",
@@ -41,6 +41,26 @@
       "relevance": "Região(ões) mencionada(s): Guarulhos.",
       "badges": [
         "Destaque",
+        "Logística"
+      ]
+    },
+    {
+      "id": "f33956e79a",
+      "headline": "Por que a Seara Gourmet aposta no tênis para crescer no mercado premium",
+      "source": "Exame",
+      "link": "https://exame.com/marketing/por-que-a-seara-gourmet-aposta-no-tenis-para-crescer-no-mercado-premium/",
+      "time": "hoje, 14:14",
+      "dt_iso": "2026-12-16T17:14:10+00:00",
+      "summary": "Marca triplicou as vendas de produtos no Rio Open em 2026, ampliou a presença em torneios e clubes esportivos e já confirmou patrocínios para 2027",
+      "category": "logistica",
+      "keywords": [
+        "seara",
+        "ampliou",
+        "cresce"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
         "Logística"
       ]
     },
@@ -88,7 +108,7 @@
       "headline": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado - Nord Investimentos",
       "source": "Nordinvestimentos",
       "link": "https://www.nordinvestimentos.com.br",
-      "time": "ontem, 19:39",
+      "time": "14/12 às 19:39",
       "dt_iso": "2026-12-14T22:39:09+00:00",
       "summary": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado &nbsp;&nbsp; Nord Investimentos",
       "category": "investimento",
@@ -239,6 +259,25 @@
       ]
     },
     {
+      "id": "2904f185a2",
+      "headline": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil - Canal VE",
+      "source": "Canalve",
+      "link": "https://canalve.com.br",
+      "time": "hoje, 16:25",
+      "dt_iso": "2026-12-16T19:25:30+00:00",
+      "summary": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil &nbsp;&nbsp; Canal VE",
+      "category": "logistica",
+      "keywords": [
+        "operação logística",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "0d88e824e7",
       "headline": "BYD vai inaugurar novo centro de distribuição de peças no Brasil - Revista Carro",
       "source": "Revistacarro",
@@ -253,6 +292,25 @@
       ],
       "score": 6,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "54aed81d2b",
+      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
+      "source": "Correiodopovopenedo",
+      "link": "https://correiodopovopenedo.com.br",
+      "time": "10/12 às 09:00",
+      "dt_iso": "2026-12-10T12:00:08+00:00",
+      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
+      "category": "logistica",
+      "keywords": [
+        "j&t express",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -277,25 +335,6 @@
       ]
     },
     {
-      "id": "54aed81d2b",
-      "headline": "J&T Express amplia entregas e conecta comunidades no Brasil - Correio do Povo Penedo",
-      "source": "Correiodopovopenedo",
-      "link": "https://correiodopovopenedo.com.br",
-      "time": "10/12 às 09:00",
-      "dt_iso": "2026-12-10T12:00:08+00:00",
-      "summary": "J&amp;T Express amplia entregas e conecta comunidades no Brasil &nbsp;&nbsp; Correio do Povo Penedo",
-      "category": "logistica",
-      "keywords": [
-        "j&t express",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "fac905e5d4",
       "headline": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro - bra1.com.br",
       "source": "Bra1",
@@ -315,20 +354,20 @@
       ]
     },
     {
-      "id": "f4d54950de",
-      "headline": "Embraer entrega primeiro C-390 Millennium à Coreia do Sul e amplia presença no mercado asiático - Defesa em Foco",
-      "source": "Defesaemfoco",
-      "link": "https://www.defesaemfoco.com.br",
-      "time": "hoje, 07:00",
-      "dt_iso": "2026-12-16T10:00:37+00:00",
-      "summary": "Embraer entrega primeiro C-390 Millennium à Coreia do Sul e amplia presença no mercado asiático &nbsp;&nbsp; Defesa em Foco",
+      "id": "3c351dbf0b",
+      "headline": "Primeiro avião do programa europeu do cargueiro militar C-390 da Embraer realiza voo inaugural - CBN Ribeirão",
+      "source": "Cbnribeirao",
+      "link": "https://cbnribeirao.com.br",
+      "time": "hoje, 10:14",
+      "dt_iso": "2026-12-16T13:14:18+00:00",
+      "summary": "Primeiro avião do programa europeu do cargueiro militar C-390 da Embraer realiza voo inaugural &nbsp;&nbsp; CBN Ribeirão",
       "category": "logistica",
       "keywords": [
         "embraer",
-        "amplia"
+        "inaugura"
       ],
       "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
@@ -338,7 +377,7 @@
       "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... - SEGS Portal Nacional",
       "source": "SEGS",
       "link": "https://www.segs.com.br",
-      "time": "hoje, 18:31",
+      "time": "ontem, 18:31",
       "dt_iso": "2026-12-15T21:31:57+00:00",
       "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... &nbsp;&nbsp; SEGS Portal Nacional",
       "category": "logistica",
