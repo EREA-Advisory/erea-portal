@@ -1,6 +1,6 @@
 {
-  "gerado_em": "16/12/2026 às 04:37",
-  "total": 21,
+  "gerado_em": "16/12/2026 às 16:12",
+  "total": 18,
   "noticias": [
     {
       "id": "360248b279",
@@ -45,51 +45,11 @@
       ]
     },
     {
-      "id": "4d6fe09423",
-      "headline": "CAP Logística amplia operação em Paranaguá e investe em armazenagem de produtos secos - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "09/12 às 10:05",
-      "dt_iso": "2026-12-09T13:05:47+00:00",
-      "summary": "CAP Logística amplia operação em Paranaguá e investe em armazenagem de produtos secos &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "amplia",
-        "investe"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "5122dff6b2",
-      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "09/12 às 14:53",
-      "dt_iso": "2026-12-09T17:53:34+00:00",
-      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazém",
-        "inaugura",
-        "amplia"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "60eb20ef1b",
       "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
       "source": "Metro1",
       "link": "https://www.metro1.com.br",
-      "time": "hoje, 12:06",
+      "time": "ontem, 12:06",
       "dt_iso": "2026-12-15T15:06:00+00:00",
       "summary": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador &nbsp;&nbsp; Rádio Metrópole",
       "category": "ecommerce",
@@ -101,26 +61,6 @@
       "relevance": "Região(ões) mencionada(s): Salvador.",
       "badges": [
         "E-commerce"
-      ]
-    },
-    {
-      "id": "863ea06127",
-      "headline": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes - Gazeta Popular",
-      "source": "Gazetapopularoficial",
-      "link": "https://gazetapopularoficial.com.br",
-      "time": "ontem, 14:33",
-      "dt_iso": "2026-12-14T17:33:03+00:00",
-      "summary": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes &nbsp;&nbsp; Gazeta Popular",
-      "category": "expansao",
-      "keywords": [
-        "atacadão",
-        "inaugura",
-        "inauguração"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -141,26 +81,6 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "92ee52451e",
-      "headline": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo - Exame",
-      "source": "Exame",
-      "link": "https://exame.com",
-      "time": "09/12 às 14:17",
-      "dt_iso": "2026-12-09T17:17:06+00:00",
-      "summary": "Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo &nbsp;&nbsp; Exame",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "E-commerce"
       ]
     },
     {
@@ -204,30 +124,11 @@
       ]
     },
     {
-      "id": "e28679edea",
-      "headline": "Em crise, Casas Bahia enfrenta ações de despejo em cinco galpões logísticos - InvestNews",
-      "source": "InvestNews",
-      "link": "https://investnews.com.br",
-      "time": "09/12 às 11:15",
-      "dt_iso": "2026-12-09T14:15:25+00:00",
-      "summary": "Em crise, Casas Bahia enfrenta ações de despejo em cinco galpões logísticos &nbsp;&nbsp; InvestNews",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "galpões"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Investimento"
-      ]
-    },
-    {
       "id": "2a677f2b26",
       "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
       "source": "Clubefiinews",
       "link": "https://www.clubefiinews.com.br",
-      "time": "ontem, 11:08",
+      "time": "14/12 às 11:08",
       "dt_iso": "2026-12-14T14:08:56+00:00",
       "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
       "category": "investimento",
@@ -242,42 +143,42 @@
       ]
     },
     {
-      "id": "2b2750650c",
-      "headline": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi - Estadão",
-      "source": "Estadão",
-      "link": "https://www.estadao.com.br",
-      "time": "09/12 às 08:47",
-      "dt_iso": "2026-12-09T11:47:40+00:00",
-      "summary": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi &nbsp;&nbsp; Estadão",
+      "id": "8381fa024e",
+      "headline": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "source": "Google News",
+      "link": "https://br.investing.com",
+      "time": "hoje, 09:18",
+      "dt_iso": "2026-12-16T12:18:00+00:00",
+      "summary": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu &nbsp;&nbsp; Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "category": "logistica",
       "keywords": [
-        "casas bahia",
-        "centros de distribuição"
+        "magalu",
+        "investimento",
+        "investimentos"
       ],
       "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
     },
     {
-      "id": "8f6ebb7271",
-      "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
-      "source": "Livemarketing",
-      "link": "https://livemarketing.com.br",
-      "time": "09/12 às 05:30",
-      "dt_iso": "2026-12-09T08:30:00+00:00",
-      "summary": "Renner estreia no formato outlet e amplia expansão física &nbsp;&nbsp; Live MKT News",
-      "category": "expansao",
+      "id": "e34c6ba94e",
+      "headline": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil - Mundo Logística",
+      "source": "Mundo Logística",
+      "link": "https://mundologistica.com.br",
+      "time": "hoje, 11:34",
+      "dt_iso": "2026-12-16T14:34:30+00:00",
+      "summary": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil &nbsp;&nbsp; Mundo Logística",
+      "category": "logistica",
       "keywords": [
-        "renner",
-        "expansão",
-        "amplia"
+        "operação logística",
+        "expande"
       ],
-      "score": 7,
+      "score": 6,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Expansão"
+        "Logística"
       ]
     },
     {
@@ -285,7 +186,7 @@
       "headline": "Grupo Martins amplia inventário por drone para quatro CDs - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "ontem, 10:47",
+      "time": "14/12 às 10:47",
       "dt_iso": "2026-12-14T13:47:39+00:00",
       "summary": "Grupo Martins amplia inventário por drone para quatro CDs &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -304,7 +205,7 @@
       "headline": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 13:59",
+      "time": "ontem, 13:59",
       "dt_iso": "2026-12-15T16:59:05+00:00",
       "summary": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -314,6 +215,44 @@
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "c5b6e766bd",
+      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://www.modaisemfoco.com.br",
+      "time": "10/12 às 09:23",
+      "dt_iso": "2026-12-10T12:23:00+00:00",
+      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) &nbsp;&nbsp; Modais em Foco",
+      "category": "logistica",
+      "keywords": [
+        "armazém",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "0d88e824e7",
+      "headline": "BYD vai inaugurar novo centro de distribuição de peças no Brasil - Revista Carro",
+      "source": "Revistacarro",
+      "link": "https://revistacarro.com.br",
+      "time": "hoje, 09:08",
+      "dt_iso": "2026-12-16T12:08:11+00:00",
+      "summary": "BYD vai inaugurar novo centro de distribuição de peças no Brasil &nbsp;&nbsp; Revista Carro",
+      "category": "logistica",
+      "keywords": [
+        "centro de distribuição",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
@@ -361,7 +300,7 @@
       "headline": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro - bra1.com.br",
       "source": "Bra1",
       "link": "https://www.bra1.com.br",
-      "time": "hoje, 13:50",
+      "time": "ontem, 13:50",
       "dt_iso": "2026-12-15T16:50:23+00:00",
       "summary": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro &nbsp;&nbsp; bra1.com.br",
       "category": "ecommerce",
@@ -376,13 +315,13 @@
       ]
     },
     {
-      "id": "28333471fc",
-      "headline": "Embraer entrega primeiro C-390 à Coreia do Sul e amplia presença no mercado militar - VEJA",
-      "source": "Veja",
-      "link": "https://veja.abril.com.br",
-      "time": "hoje, 11:49",
-      "dt_iso": "2026-12-15T14:49:44+00:00",
-      "summary": "Embraer entrega primeiro C-390 à Coreia do Sul e amplia presença no mercado militar &nbsp;&nbsp; VEJA",
+      "id": "f4d54950de",
+      "headline": "Embraer entrega primeiro C-390 Millennium à Coreia do Sul e amplia presença no mercado asiático - Defesa em Foco",
+      "source": "Defesaemfoco",
+      "link": "https://www.defesaemfoco.com.br",
+      "time": "hoje, 07:00",
+      "dt_iso": "2026-12-16T10:00:37+00:00",
+      "summary": "Embraer entrega primeiro C-390 Millennium à Coreia do Sul e amplia presença no mercado asiático &nbsp;&nbsp; Defesa em Foco",
       "category": "logistica",
       "keywords": [
         "embraer",
