@@ -1,50 +1,7 @@
 {
-  "gerado_em": "15/12/2026 às 09:26",
-  "total": 24,
+  "gerado_em": "16/12/2026 às 00:59",
+  "total": 22,
   "noticias": [
-    {
-      "id": "c644a3bd0f",
-      "headline": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance - InfoMoney",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br",
-      "time": "08/12 às 16:08",
-      "dt_iso": "2026-12-08T19:08:08+00:00",
-      "summary": "FII rescinde contrato com Casas Bahia, aluga galpão à DSV e eleva guidance &nbsp;&nbsp; InfoMoney",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "dsv",
-        "galpão",
-        "aluga"
-      ],
-      "score": 9,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Destaque",
-        "Investimento"
-      ]
-    },
-    {
-      "id": "ca26c24184",
-      "headline": "Disputa entre Mercado Livre e Shopee movimenta R$ 2,2 bi em galpões logísticos em 2026 - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "08/12 às 10:15",
-      "dt_iso": "2026-12-08T13:15:47+00:00",
-      "summary": "Disputa entre Mercado Livre e Shopee movimenta R$ 2,2 bi em galpões logísticos em 2026 &nbsp;&nbsp; Tecnologística",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "shopee",
-        "galpões"
-      ],
-      "score": 8,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Destaque",
-        "E-commerce"
-      ]
-    },
     {
       "id": "360248b279",
       "headline": "Na Faria Lima dos galpões, aluguel da Shein pode subir quase R$ 33 milhões por ano - Exame",
@@ -108,11 +65,50 @@
       ]
     },
     {
+      "id": "5122dff6b2",
+      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "09/12 às 14:53",
+      "dt_iso": "2026-12-09T17:53:34+00:00",
+      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia e amplia estrutura logística no Brasil &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "armazém",
+        "inaugura",
+        "amplia"
+      ],
+      "score": 7,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "60eb20ef1b",
+      "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
+      "source": "Metro1",
+      "link": "https://www.metro1.com.br",
+      "time": "hoje, 12:06",
+      "dt_iso": "2026-12-15T15:06:00+00:00",
+      "summary": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador &nbsp;&nbsp; Rádio Metrópole",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Região(ões) mencionada(s): Salvador.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "863ea06127",
       "headline": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes - Gazeta Popular",
       "source": "Gazetapopularoficial",
       "link": "https://gazetapopularoficial.com.br",
-      "time": "hoje, 14:33",
+      "time": "ontem, 14:33",
       "dt_iso": "2026-12-14T17:33:03+00:00",
       "summary": "Prefeita Mara Bertaiolli participa da inauguração da segunda unidade do Atacadão em Mogi das Cruzes &nbsp;&nbsp; Gazeta Popular",
       "category": "expansao",
@@ -123,26 +119,6 @@
       ],
       "score": 7,
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
-      "id": "fa96023640",
-      "headline": "Latam inaugura voos para Rondonópolis e avança na expansão de malha com Embraer E195-E2 no Brasil - Mercado e Eventos",
-      "source": "Mercadoeeventos",
-      "link": "https://www.mercadoeeventos.com.br",
-      "time": "hoje, 15:40",
-      "dt_iso": "2026-12-14T18:40:00+00:00",
-      "summary": "Latam inaugura voos para Rondonópolis e avança na expansão de malha com Embraer E195-E2 no Brasil &nbsp;&nbsp; Mercado e Eventos",
-      "category": "expansao",
-      "keywords": [
-        "embraer",
-        "inaugura",
-        "expansão"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
       ]
@@ -192,7 +168,7 @@
       "headline": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado - Nord Investimentos",
       "source": "Nordinvestimentos",
       "link": "https://www.nordinvestimentos.com.br",
-      "time": "hoje, 19:39",
+      "time": "ontem, 19:39",
       "dt_iso": "2026-12-14T22:39:09+00:00",
       "summary": "HSLG11 e Casas Bahia: o que a queda do FII revela sobre pânico de mercado &nbsp;&nbsp; Nord Investimentos",
       "category": "investimento",
@@ -251,7 +227,7 @@
       "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
       "source": "Clubefiinews",
       "link": "https://www.clubefiinews.com.br",
-      "time": "hoje, 11:08",
+      "time": "ontem, 11:08",
       "dt_iso": "2026-12-14T14:08:56+00:00",
       "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
       "category": "investimento",
@@ -285,25 +261,6 @@
       ]
     },
     {
-      "id": "f96d86e239",
-      "headline": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões - Gazeta Mercantil",
-      "source": "Gazetamercantil",
-      "link": "https://gazetamercantil.com",
-      "time": "11/12 às 22:33",
-      "dt_iso": "2026-12-12T01:33:51+00:00",
-      "summary": "Casas Bahia consegue revogar despejo de centro de distribuição em meio à disputa de R$ 58,5 milhões &nbsp;&nbsp; Gazeta Mercantil",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "centro de distribuição"
-      ],
-      "score": 7,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "8f6ebb7271",
       "headline": "Renner estreia no formato outlet e amplia expansão física - Live MKT News",
       "source": "Livemarketing",
@@ -328,7 +285,7 @@
       "headline": "Grupo Martins amplia inventário por drone para quatro CDs - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "hoje, 10:47",
+      "time": "ontem, 10:47",
       "dt_iso": "2026-12-14T13:47:39+00:00",
       "summary": "Grupo Martins amplia inventário por drone para quatro CDs &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -343,39 +300,20 @@
       ]
     },
     {
-      "id": "c5b6e766bd",
-      "headline": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) - Modais em Foco",
-      "source": "Modais em Foco",
-      "link": "https://modaisemfoco.com.br",
-      "time": "10/12 às 09:23",
-      "dt_iso": "2026-12-10T12:23:00+00:00",
-      "summary": "Covestro inaugura armazém de 5,1 mil m² em Cotia (SP) &nbsp;&nbsp; Modais em Foco",
+      "id": "6214c675af",
+      "headline": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "hoje, 13:59",
+      "dt_iso": "2026-12-15T16:59:05+00:00",
+      "summary": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
       "keywords": [
         "armazém",
-        "inaugura"
+        "constrói"
       ],
       "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "671988aa97",
-      "headline": "Guabi inaugura centro de distribuição em Campo Grande - Canal Rural",
-      "source": "Canalrural",
-      "link": "https://www.canalrural.com.br",
-      "time": "08/12 às 13:07",
-      "dt_iso": "2026-12-08T16:07:25+00:00",
-      "summary": "Guabi inaugura centro de distribuição em Campo Grande &nbsp;&nbsp; Canal Rural",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "inaugura"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
@@ -419,6 +357,25 @@
       ]
     },
     {
+      "id": "fac905e5d4",
+      "headline": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro - bra1.com.br",
+      "source": "Bra1",
+      "link": "https://www.bra1.com.br",
+      "time": "hoje, 13:50",
+      "dt_iso": "2026-12-15T16:50:23+00:00",
+      "summary": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro &nbsp;&nbsp; bra1.com.br",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "cresce"
+      ],
+      "score": 6,
+      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "b42d7aa80b",
       "headline": "Mercado de suco de limão concentrado até 2035: reformulação clean label e demanda por acidulantes naturais impulsionam o crescimento - Notícias e Estatísticas - IndexBox",
       "source": "Indexbox",
@@ -438,32 +395,32 @@
       ]
     },
     {
-      "id": "9d07067820",
-      "headline": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital - Gazeta da Semana",
-      "source": "Gazetadasemana",
-      "link": "https://gazetadasemana.com.br",
-      "time": "08/12 às 10:01",
-      "dt_iso": "2026-12-08T13:01:23+00:00",
-      "summary": "Riachuelo inaugura loja no Shopping Penha em São Paulo e reforça seu novo conceito de experiência na capital &nbsp;&nbsp; Gazeta da Semana",
+      "id": "28333471fc",
+      "headline": "Embraer entrega primeiro C-390 à Coreia do Sul e amplia presença no mercado militar - VEJA",
+      "source": "Veja",
+      "link": "https://veja.abril.com.br",
+      "time": "hoje, 11:49",
+      "dt_iso": "2026-12-15T14:49:44+00:00",
+      "summary": "Embraer entrega primeiro C-390 à Coreia do Sul e amplia presença no mercado militar &nbsp;&nbsp; VEJA",
       "category": "logistica",
       "keywords": [
-        "riachuelo",
-        "inaugura"
+        "embraer",
+        "amplia"
       ],
       "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
     },
     {
       "id": "f67b64102e",
-      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar - Mercedes-Benz",
-      "source": "Imprensa",
-      "link": "https://imprensa.mercedes-benz.com.br",
-      "time": "hoje, 17:04",
-      "dt_iso": "2026-12-14T20:04:59+00:00",
-      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar &nbsp;&nbsp; Mercedes-Benz",
+      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... - SEGS Portal Nacional",
+      "source": "SEGS",
+      "link": "https://www.segs.com.br",
+      "time": "hoje, 18:31",
+      "dt_iso": "2026-12-15T21:31:57+00:00",
+      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... &nbsp;&nbsp; SEGS Portal Nacional",
       "category": "logistica",
       "keywords": [
         "mercedes-benz",
