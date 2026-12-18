@@ -1,6 +1,6 @@
 {
-  "gerado_em": "18/12/2026 às 12:27",
-  "total": 19,
+  "gerado_em": "18/12/2026 às 17:18",
+  "total": 21,
   "noticias": [
     {
       "id": "70689050fb",
@@ -66,6 +66,26 @@
       ]
     },
     {
+      "id": "9148425ade",
+      "headline": "Renner estreia em outlet no Nordeste de olho no efeito digital",
+      "source": "E-commerce Brasil",
+      "link": "https://www.ecommercebrasil.com.br/noticias/renner-estreia-em-outlet-no-nordeste-de-olho-no-efeito-digital",
+      "time": "15/12 às 12:37",
+      "dt_iso": "2026-12-15T15:37:14+00:00",
+      "summary": "Varejista estreou em formato outlet no Nordeste e usa o efeito da abertura sobre o digital como argumento do plano de expansão",
+      "category": "expansao",
+      "keywords": [
+        "renner",
+        "expansão",
+        "abertura"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "60eb20ef1b",
       "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
       "source": "Metro1",
@@ -122,6 +142,25 @@
       "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Investimento"
+      ]
+    },
+    {
+      "id": "e0bd489640",
+      "headline": "Enseada amplia perspectivas com autorização para operar contêineres",
+      "source": "Portos e Navios",
+      "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/enseada-amplia-perspectivas-com-autorizacao-para-operar-conteineres",
+      "time": "hoje, 15:29",
+      "dt_iso": "2026-12-18T18:29:33+00:00",
+      "summary": "A Agência Nacional de Transportes Aquaviários (Antaq) autorizou a Enseada Indústria Naval a realizar operações de movimentação e armazenagem de cargas conteinerizadas em seu terminal de…Conteúdo…",
+      "category": "logistica",
+      "keywords": [
+        "armazenagem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -201,25 +240,6 @@
       ]
     },
     {
-      "id": "3eb72f945c",
-      "headline": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 08:00",
-      "dt_iso": "2026-12-17T11:00:00+00:00",
-      "summary": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazéns",
-        "instala"
-      ],
-      "score": 6,
-      "relevance": "Demanda de imóvel frigorífico — mercado especializado com poucos ativos disponíveis. Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "aefdc036d8",
       "headline": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns - Tecnologística",
       "source": "Tecnologística",
@@ -243,7 +263,7 @@
       "headline": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos - Modais em Foco",
       "source": "Modais em Foco",
       "link": "https://modaisemfoco.com.br",
-      "time": "ontem, 14:45",
+      "time": "16/12 às 14:45",
       "dt_iso": "2026-12-16T17:45:43+00:00",
       "summary": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos &nbsp;&nbsp; Modais em Foco",
       "category": "logistica",
@@ -262,7 +282,7 @@
       "headline": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil - Canal VE",
       "source": "Canalve",
       "link": "https://canalve.com.br",
-      "time": "ontem, 16:25",
+      "time": "16/12 às 16:25",
       "dt_iso": "2026-12-16T19:25:30+00:00",
       "summary": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil &nbsp;&nbsp; Canal VE",
       "category": "logistica",
@@ -315,6 +335,25 @@
       ]
     },
     {
+      "id": "b3dd99ea14",
+      "headline": "ES amplia distribuição de gás natural e aposta em biometano - ES Brasil",
+      "source": "Esbrasil",
+      "link": "https://esbrasil.com.br",
+      "time": "hoje, 17:42",
+      "dt_iso": "2026-12-17T20:42:48+00:00",
+      "summary": "ES amplia distribuição de gás natural e aposta em biometano &nbsp;&nbsp; ES Brasil",
+      "category": "logistica",
+      "keywords": [
+        "natura",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "fac905e5d4",
       "headline": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro - bra1.com.br",
       "source": "Bra1",
@@ -338,7 +377,7 @@
       "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
       "source": "Melhorinvestimento",
       "link": "https://melhorinvestimento.net",
-      "time": "hoje, 15:44",
+      "time": "ontem, 15:44",
       "dt_iso": "2026-12-17T18:44:23+00:00",
       "summary": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 &nbsp;&nbsp; melhorinvestimento.net",
       "category": "logistica",
