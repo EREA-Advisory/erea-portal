@@ -1,7 +1,28 @@
 {
-  "gerado_em": "17/12/2026 às 17:16",
-  "total": 17,
+  "gerado_em": "18/12/2026 às 12:27",
+  "total": 19,
   "noticias": [
+    {
+      "id": "70689050fb",
+      "headline": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes - Money Times",
+      "source": "Money Times",
+      "link": "https://www.moneytimes.com.br",
+      "time": "hoje, 09:09",
+      "dt_iso": "2026-12-18T12:09:00+00:00",
+      "summary": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes &nbsp;&nbsp; Money Times",
+      "category": "investimento",
+      "keywords": [
+        "heineken",
+        "galpão",
+        "aluguel"
+      ],
+      "score": 8,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Destaque",
+        "Investimento"
+      ]
+    },
     {
       "id": "56b6f45858",
       "headline": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade - Vanguarda Alto Tietê",
@@ -19,6 +40,27 @@
       ],
       "score": 8,
       "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "8003cca221",
+      "headline": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 - XP Investimentos",
+      "source": "Conteudos",
+      "link": "https://conteudos.xpi.com.br",
+      "time": "hoje, 09:05",
+      "dt_iso": "2026-12-18T12:05:47+00:00",
+      "summary": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 &nbsp;&nbsp; XP Investimentos",
+      "category": "logistica",
+      "keywords": [
+        "brf",
+        "amplia",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 8,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
@@ -83,50 +125,11 @@
       ]
     },
     {
-      "id": "3844e3a9c0",
-      "headline": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop - allconnected.media",
-      "source": "Allconnected",
-      "link": "https://allconnected.media",
-      "time": "11/12 às 22:01",
-      "dt_iso": "2026-12-12T01:01:11+00:00",
-      "summary": "As 5 alavancas para crescer no Mercado Livre, Shopee e TikTokShop &nbsp;&nbsp; allconnected.media",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "shopee",
-        "cresce"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "2a677f2b26",
-      "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
-      "source": "Clubefiinews",
-      "link": "https://www.clubefiinews.com.br",
-      "time": "14/12 às 11:08",
-      "dt_iso": "2026-12-14T14:08:56+00:00",
-      "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
-      "category": "investimento",
-      "keywords": [
-        "casas bahia",
-        "galpão"
-      ],
-      "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Investimento"
-      ]
-    },
-    {
       "id": "a6f7b4bead",
       "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
       "source": "Curitiba",
       "link": "https://www.curitiba.pr.gov.br",
-      "time": "hoje, 10:46",
+      "time": "ontem, 10:46",
       "dt_iso": "2026-12-17T13:46:00+00:00",
       "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
       "category": "expansao",
@@ -145,7 +148,7 @@
       "headline": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil - Mundo Logística",
       "source": "Mundo Logística",
       "link": "https://mundologistica.com.br",
-      "time": "ontem, 11:34",
+      "time": "16/12 às 11:34",
       "dt_iso": "2026-12-16T14:34:30+00:00",
       "summary": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil &nbsp;&nbsp; Mundo Logística",
       "category": "logistica",
@@ -202,7 +205,7 @@
       "headline": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 08:00",
+      "time": "ontem, 08:00",
       "dt_iso": "2026-12-17T11:00:00+00:00",
       "summary": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -212,6 +215,25 @@
       ],
       "score": 6,
       "relevance": "Demanda de imóvel frigorífico — mercado especializado com poucos ativos disponíveis. Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "aefdc036d8",
+      "headline": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "hoje, 08:05",
+      "dt_iso": "2026-12-18T11:05:55+00:00",
+      "summary": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "armazéns",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -259,7 +281,7 @@
       "headline": "BYD vai inaugurar novo centro de distribuição de peças no Brasil - Revista Carro",
       "source": "Revistacarro",
       "link": "https://revistacarro.com.br",
-      "time": "ontem, 09:08",
+      "time": "16/12 às 09:08",
       "dt_iso": "2026-12-16T12:08:11+00:00",
       "summary": "BYD vai inaugurar novo centro de distribuição de peças no Brasil &nbsp;&nbsp; Revista Carro",
       "category": "logistica",
@@ -309,6 +331,25 @@
       "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "9902fec377",
+      "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "hoje, 15:44",
+      "dt_iso": "2026-12-17T18:44:23+00:00",
+      "summary": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
       ]
     },
     {
