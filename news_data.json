@@ -1,56 +1,14 @@
 {
-  "gerado_em": "18/12/2026 às 17:18",
+  "gerado_em": "19/12/2026 às 11:46",
   "total": 21,
   "noticias": [
-    {
-      "id": "70689050fb",
-      "headline": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes - Money Times",
-      "source": "Money Times",
-      "link": "https://www.moneytimes.com.br",
-      "time": "hoje, 09:09",
-      "dt_iso": "2026-12-18T12:09:00+00:00",
-      "summary": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes &nbsp;&nbsp; Money Times",
-      "category": "investimento",
-      "keywords": [
-        "heineken",
-        "galpão",
-        "aluguel"
-      ],
-      "score": 8,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Destaque",
-        "Investimento"
-      ]
-    },
-    {
-      "id": "56b6f45858",
-      "headline": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade - Vanguarda Alto Tietê",
-      "source": "Vanguardaaltotiete",
-      "link": "https://vanguardaaltotiete.com.br",
-      "time": "11/12 às 17:28",
-      "dt_iso": "2026-12-11T20:28:52+00:00",
-      "summary": "Nova loja do Atacadão é inaugurada no Mogi Moderno e amplia oferta de empregos na cidade &nbsp;&nbsp; Vanguarda Alto Tietê",
-      "category": "logistica",
-      "keywords": [
-        "atacadão",
-        "inaugura",
-        "inaugurada",
-        "amplia"
-      ],
-      "score": 8,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
     {
       "id": "8003cca221",
       "headline": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 - XP Investimentos",
       "source": "Conteudos",
       "link": "https://conteudos.xpi.com.br",
-      "time": "hoje, 09:05",
-      "dt_iso": "2026-12-18T12:05:47+00:00",
+      "time": "ontem, 05:00",
+      "dt_iso": "2026-12-18T08:00:00+00:00",
       "summary": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 &nbsp;&nbsp; XP Investimentos",
       "category": "logistica",
       "keywords": [
@@ -86,25 +44,6 @@
       ]
     },
     {
-      "id": "60eb20ef1b",
-      "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
-      "source": "Metro1",
-      "link": "https://www.metro1.com.br",
-      "time": "15/12 às 12:06",
-      "dt_iso": "2026-12-15T15:06:00+00:00",
-      "summary": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador &nbsp;&nbsp; Rádio Metrópole",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "galpão"
-      ],
-      "score": 7,
-      "relevance": "Região(ões) mencionada(s): Salvador.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
       "id": "67cdadb36d",
       "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
       "source": "Hojediario",
@@ -122,6 +61,25 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "60eb20ef1b",
+      "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
+      "source": "Metro1",
+      "link": "https://www.metro1.com.br",
+      "time": "15/12 às 12:06",
+      "dt_iso": "2026-12-15T15:06:00+00:00",
+      "summary": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador &nbsp;&nbsp; Rádio Metrópole",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Região(ões) mencionada(s): Salvador.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -145,13 +103,71 @@
       ]
     },
     {
+      "id": "2a677f2b26",
+      "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
+      "source": "Clubefiinews",
+      "link": "https://www.clubefiinews.com.br",
+      "time": "14/12 às 11:08",
+      "dt_iso": "2026-12-14T14:08:56+00:00",
+      "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
+      "category": "investimento",
+      "keywords": [
+        "casas bahia",
+        "galpão"
+      ],
+      "score": 7,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Investimento"
+      ]
+    },
+    {
+      "id": "8381fa024e",
+      "headline": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "source": "Google News",
+      "link": "https://br.investing.com",
+      "time": "16/12 às 09:18",
+      "dt_iso": "2026-12-16T12:18:00+00:00",
+      "summary": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu &nbsp;&nbsp; Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "9a135ea438",
+      "headline": "CI aprova regras para reaproveitamento de plataformas de petróleo",
+      "source": "Portos e Navios",
+      "link": "https://www.portosenavios.com.br/noticias/offshore/ci-aprova-regras-para-reaproveitamento-de-plataformas-de-petroleo",
+      "time": "hoje, 19:53",
+      "dt_iso": "2026-12-18T22:53:32+00:00",
+      "summary": "A Comissão de Infraestrutura (CI) do Senado aprovou, na última quarta-feira (16), o projeto de lei que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da desativação dessas estruturas. O PL 5.028/2026, de autoria do presidente do Senado Davi, Alcolumbre (União-AP), altera a Lei [&#8230;]",
+      "category": "logistica",
+      "keywords": [
+        "natura",
+        "instala"
+      ],
+      "score": 6,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "e0bd489640",
       "headline": "Enseada amplia perspectivas com autorização para operar contêineres",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/enseada-amplia-perspectivas-com-autorizacao-para-operar-conteineres",
       "time": "hoje, 15:29",
       "dt_iso": "2026-12-18T18:29:33+00:00",
-      "summary": "A Agência Nacional de Transportes Aquaviários (Antaq) autorizou a Enseada Indústria Naval a realizar operações de movimentação e armazenagem de cargas conteinerizadas em seu terminal de…Conteúdo…",
+      "summary": "A Agência Nacional de Transportes Aquaviários (Antaq) autorizou a Enseada Indústria Naval a realizar, temporariamente, operações de movimentação e armazenagem de cargas conteinerizadas em seu terminal…Conteúdo…",
       "category": "logistica",
       "keywords": [
         "armazenagem",
@@ -168,7 +184,7 @@
       "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
       "source": "Curitiba",
       "link": "https://www.curitiba.pr.gov.br",
-      "time": "ontem, 10:46",
+      "time": "17/12 às 10:46",
       "dt_iso": "2026-12-17T13:46:00+00:00",
       "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
       "category": "expansao",
@@ -180,25 +196,6 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
       "badges": [
         "Expansão"
-      ]
-    },
-    {
-      "id": "e34c6ba94e",
-      "headline": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil - Mundo Logística",
-      "source": "Mundo Logística",
-      "link": "https://mundologistica.com.br",
-      "time": "16/12 às 11:34",
-      "dt_iso": "2026-12-16T14:34:30+00:00",
-      "summary": "Amazon expande escalas de trabalho 3x2 e 4x3 para toda a operação logística no Brasil &nbsp;&nbsp; Mundo Logística",
-      "category": "logistica",
-      "keywords": [
-        "operação logística",
-        "expande"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -240,11 +237,30 @@
       ]
     },
     {
+      "id": "3eb72f945c",
+      "headline": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "17/12 às 08:00",
+      "dt_iso": "2026-12-17T11:00:00+00:00",
+      "summary": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "armazéns",
+        "instala"
+      ],
+      "score": 6,
+      "relevance": "Demanda de imóvel frigorífico — mercado especializado com poucos ativos disponíveis. Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "aefdc036d8",
       "headline": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 08:05",
+      "time": "ontem, 08:05",
       "dt_iso": "2026-12-18T11:05:55+00:00",
       "summary": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -316,30 +332,11 @@
       ]
     },
     {
-      "id": "3a856d67c7",
-      "headline": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 - Brasil Inovador",
-      "source": "Brasilinovador",
-      "link": "https://brasilinovador.com.br",
-      "time": "11/12 às 22:41",
-      "dt_iso": "2026-12-12T01:41:41+00:00",
-      "summary": "Assaí projeta ecossistema integrado ao redor do atacarejo e programa expansão multisserviço para 2027 &nbsp;&nbsp; Brasil Inovador",
-      "category": "expansao",
-      "keywords": [
-        "assaí",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
       "id": "b3dd99ea14",
       "headline": "ES amplia distribuição de gás natural e aposta em biometano - ES Brasil",
       "source": "Esbrasil",
       "link": "https://esbrasil.com.br",
-      "time": "hoje, 17:42",
+      "time": "ontem, 17:42",
       "dt_iso": "2026-12-17T20:42:48+00:00",
       "summary": "ES amplia distribuição de gás natural e aposta em biometano &nbsp;&nbsp; ES Brasil",
       "category": "logistica",
@@ -373,20 +370,20 @@
       ]
     },
     {
-      "id": "9902fec377",
-      "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "ontem, 15:44",
-      "dt_iso": "2026-12-17T18:44:23+00:00",
-      "summary": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 &nbsp;&nbsp; melhorinvestimento.net",
+      "id": "37490eded2",
+      "headline": "Gigante logística abre 600 vagas de emprego com salários de R$ 2,2 mil e benefícios para atuar em centro de distribuição de SC - ND Mais",
+      "source": "ND Mais",
+      "link": "https://ndmais.com.br",
+      "time": "15/12 às 12:30",
+      "dt_iso": "2026-12-15T15:30:27+00:00",
+      "summary": "Gigante logística abre 600 vagas de emprego com salários de R$ 2,2 mil e benefícios para atuar em centro de distribuição de SC &nbsp;&nbsp; ND Mais",
       "category": "logistica",
       "keywords": [
-        "magalu",
-        "investimento"
+        "centro de distribuição",
+        "abre"
       ],
       "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
       "badges": [
         "Logística"
       ]
