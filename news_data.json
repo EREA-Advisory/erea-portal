@@ -1,7 +1,28 @@
 {
-  "gerado_em": "19/12/2026 às 11:46",
+  "gerado_em": "19/12/2026 às 16:30",
   "total": 21,
   "noticias": [
+    {
+      "id": "70689050fb",
+      "headline": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes - Money Times",
+      "source": "Money Times",
+      "link": "https://www.moneytimes.com.br",
+      "time": "ontem, 09:09",
+      "dt_iso": "2026-12-18T12:09:00+00:00",
+      "summary": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes &nbsp;&nbsp; Money Times",
+      "category": "investimento",
+      "keywords": [
+        "heineken",
+        "galpão",
+        "aluguel"
+      ],
+      "score": 8,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Destaque",
+        "Investimento"
+      ]
+    },
     {
       "id": "8003cca221",
       "headline": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 - XP Investimentos",
@@ -41,26 +62,6 @@
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
-      ]
-    },
-    {
-      "id": "67cdadb36d",
-      "headline": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões - Hoje Diário",
-      "source": "Hojediario",
-      "link": "https://hojediario.com",
-      "time": "12/12 às 11:54",
-      "dt_iso": "2026-12-12T14:54:59+00:00",
-      "summary": "Atacadão inaugura segunda loja em Mogi das Cruzes com investimento de R$ 100 milhões &nbsp;&nbsp; Hoje Diário",
-      "category": "logistica",
-      "keywords": [
-        "atacadão",
-        "inaugura",
-        "investimento"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -122,26 +123,6 @@
       ]
     },
     {
-      "id": "8381fa024e",
-      "headline": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "source": "Google News",
-      "link": "https://br.investing.com",
-      "time": "16/12 às 09:18",
-      "dt_iso": "2026-12-16T12:18:00+00:00",
-      "summary": "MGLU3: BB-BI eleva preço-alvo a R$ 11,50; mantém recomendação neutra para Magalu &nbsp;&nbsp; Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "category": "logistica",
-      "keywords": [
-        "magalu",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 7,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "9a135ea438",
       "headline": "CI aprova regras para reaproveitamento de plataformas de petróleo",
       "source": "Portos e Navios",
@@ -165,7 +146,7 @@
       "headline": "Enseada amplia perspectivas com autorização para operar contêineres",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/enseada-amplia-perspectivas-com-autorizacao-para-operar-conteineres",
-      "time": "hoje, 15:29",
+      "time": "ontem, 15:29",
       "dt_iso": "2026-12-18T18:29:33+00:00",
       "summary": "A Agência Nacional de Transportes Aquaviários (Antaq) autorizou a Enseada Indústria Naval a realizar, temporariamente, operações de movimentação e armazenagem de cargas conteinerizadas em seu terminal…Conteúdo…",
       "category": "logistica",
@@ -384,6 +365,25 @@
       ],
       "score": 6,
       "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "9902fec377",
+      "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
+      "source": "Melhorinvestimento",
+      "link": "https://melhorinvestimento.net",
+      "time": "17/12 às 15:44",
+      "dt_iso": "2026-12-17T18:44:23+00:00",
+      "summary": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 &nbsp;&nbsp; melhorinvestimento.net",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
