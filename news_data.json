@@ -1,13 +1,13 @@
 {
-  "gerado_em": "19/12/2026 às 16:30",
-  "total": 21,
+  "gerado_em": "20/12/2026 às 11:55",
+  "total": 19,
   "noticias": [
     {
       "id": "70689050fb",
       "headline": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes - Money Times",
       "source": "Money Times",
       "link": "https://www.moneytimes.com.br",
-      "time": "ontem, 09:09",
+      "time": "18/12 às 09:09",
       "dt_iso": "2026-12-18T12:09:00+00:00",
       "summary": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes &nbsp;&nbsp; Money Times",
       "category": "investimento",
@@ -28,7 +28,7 @@
       "headline": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 - XP Investimentos",
       "source": "Conteudos",
       "link": "https://conteudos.xpi.com.br",
-      "time": "ontem, 05:00",
+      "time": "18/12 às 05:00",
       "dt_iso": "2026-12-18T08:00:00+00:00",
       "summary": "MBRF amplia produção de empanados no Oriente Médio e prevê operação em 2027 | Dezembro 2026 &nbsp;&nbsp; XP Investimentos",
       "category": "logistica",
@@ -104,22 +104,22 @@
       ]
     },
     {
-      "id": "2a677f2b26",
-      "headline": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP - Clube FII News",
-      "source": "Clubefiinews",
-      "link": "https://www.clubefiinews.com.br",
-      "time": "14/12 às 11:08",
-      "dt_iso": "2026-12-14T14:08:56+00:00",
-      "summary": "Casas Bahia acerta saída de galpão no Paraná, mas pode ser despejada em SP &nbsp;&nbsp; Clube FII News",
-      "category": "investimento",
+      "id": "ddb26ccd56",
+      "headline": "Gigante dos supermercados com 310 lojas terá cestas por R$ 45,90 e até triciclos elétricos no Natal",
+      "source": "Exame",
+      "link": "https://exame.com/negocios/gigante-dos-supermercados-com-310-lojas-tera-cestas-por-r-4590-e-ate-triciclos-eletricos-no-natal/",
+      "time": "hoje, 05:33",
+      "dt_iso": "2026-12-20T08:33:07+00:00",
+      "summary": "Com faturamento de R$ 84,7 bilhões, Assaí amplia a oferta de produtos para as festas de fim de ano e passa a vender veículos elétricos infantis em mais de 50 lojas de SP e RJ",
+      "category": "logistica",
       "keywords": [
-        "casas bahia",
-        "galpão"
+        "assaí",
+        "amplia"
       ],
-      "score": 7,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Investimento"
+        "Logística"
       ]
     },
     {
@@ -127,7 +127,7 @@
       "headline": "CI aprova regras para reaproveitamento de plataformas de petróleo",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br/noticias/offshore/ci-aprova-regras-para-reaproveitamento-de-plataformas-de-petroleo",
-      "time": "hoje, 19:53",
+      "time": "ontem, 19:53",
       "dt_iso": "2026-12-18T22:53:32+00:00",
       "summary": "A Comissão de Infraestrutura (CI) do Senado aprovou, na última quarta-feira (16), o projeto de lei que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da desativação dessas estruturas. O PL 5.028/2026, de autoria do presidente do Senado Davi, Alcolumbre (União-AP), altera a Lei [&#8230;]",
       "category": "logistica",
@@ -137,25 +137,6 @@
       ],
       "score": 6,
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "e0bd489640",
-      "headline": "Enseada amplia perspectivas com autorização para operar contêineres",
-      "source": "Portos e Navios",
-      "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/enseada-amplia-perspectivas-com-autorizacao-para-operar-conteineres",
-      "time": "ontem, 15:29",
-      "dt_iso": "2026-12-18T18:29:33+00:00",
-      "summary": "A Agência Nacional de Transportes Aquaviários (Antaq) autorizou a Enseada Indústria Naval a realizar, temporariamente, operações de movimentação e armazenagem de cargas conteinerizadas em seu terminal…Conteúdo…",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -241,7 +222,7 @@
       "headline": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 08:05",
+      "time": "18/12 às 08:05",
       "dt_iso": "2026-12-18T11:05:55+00:00",
       "summary": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -270,6 +251,25 @@
       ],
       "score": 6,
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Investimento anunciado — capital disponível para expansão física. Região(ões) mencionada(s): Guarulhos.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "c77f7818ca",
+      "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
+      "source": "Investidor10",
+      "link": "https://investidor10.com.br",
+      "time": "ontem, 16:28",
+      "dt_iso": "2026-12-18T19:28:00+00:00",
+      "summary": "FII de logística sobe contrato de aluguel com Heineken em 35% &nbsp;&nbsp; Investidor10",
+      "category": "logistica",
+      "keywords": [
+        "heineken",
+        "aluguel"
+      ],
+      "score": 6,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
       "badges": [
         "Logística"
       ]
@@ -317,7 +317,7 @@
       "headline": "ES amplia distribuição de gás natural e aposta em biometano - ES Brasil",
       "source": "Esbrasil",
       "link": "https://esbrasil.com.br",
-      "time": "ontem, 17:42",
+      "time": "17/12 às 17:42",
       "dt_iso": "2026-12-17T20:42:48+00:00",
       "summary": "ES amplia distribuição de gás natural e aposta em biometano &nbsp;&nbsp; ES Brasil",
       "category": "logistica",
@@ -351,25 +351,6 @@
       ]
     },
     {
-      "id": "37490eded2",
-      "headline": "Gigante logística abre 600 vagas de emprego com salários de R$ 2,2 mil e benefícios para atuar em centro de distribuição de SC - ND Mais",
-      "source": "ND Mais",
-      "link": "https://ndmais.com.br",
-      "time": "15/12 às 12:30",
-      "dt_iso": "2026-12-15T15:30:27+00:00",
-      "summary": "Gigante logística abre 600 vagas de emprego com salários de R$ 2,2 mil e benefícios para atuar em centro de distribuição de SC &nbsp;&nbsp; ND Mais",
-      "category": "logistica",
-      "keywords": [
-        "centro de distribuição",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "9902fec377",
       "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
       "source": "Melhorinvestimento",
@@ -384,25 +365,6 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "f67b64102e",
-      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar - Mercedes-Benz",
-      "source": "Imprensa",
-      "link": "https://imprensa.mercedes-benz.com.br",
-      "time": "14/12 às 17:04",
-      "dt_iso": "2026-12-14T20:04:59+00:00",
-      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar &nbsp;&nbsp; Mercedes-Benz",
-      "category": "logistica",
-      "keywords": [
-        "mercedes-benz",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
