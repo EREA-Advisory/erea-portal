@@ -1,6 +1,6 @@
 {
-  "gerado_em": "20/12/2026 às 11:55",
-  "total": 19,
+  "gerado_em": "20/12/2026 às 16:46",
+  "total": 18,
   "noticias": [
     {
       "id": "70689050fb",
@@ -101,25 +101,6 @@
       "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos. Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Investimento"
-      ]
-    },
-    {
-      "id": "ddb26ccd56",
-      "headline": "Gigante dos supermercados com 310 lojas terá cestas por R$ 45,90 e até triciclos elétricos no Natal",
-      "source": "Exame",
-      "link": "https://exame.com/negocios/gigante-dos-supermercados-com-310-lojas-tera-cestas-por-r-4590-e-ate-triciclos-eletricos-no-natal/",
-      "time": "hoje, 05:33",
-      "dt_iso": "2026-12-20T08:33:07+00:00",
-      "summary": "Com faturamento de R$ 84,7 bilhões, Assaí amplia a oferta de produtos para as festas de fim de ano e passa a vender veículos elétricos infantis em mais de 50 lojas de SP e RJ",
-      "category": "logistica",
-      "keywords": [
-        "assaí",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
       ]
     },
     {
@@ -260,7 +241,7 @@
       "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
       "source": "Investidor10",
       "link": "https://investidor10.com.br",
-      "time": "ontem, 16:28",
+      "time": "18/12 às 16:28",
       "dt_iso": "2026-12-18T19:28:00+00:00",
       "summary": "FII de logística sobe contrato de aluguel com Heineken em 35% &nbsp;&nbsp; Investidor10",
       "category": "logistica",
