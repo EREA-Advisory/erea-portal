@@ -1,6 +1,6 @@
 {
-  "gerado_em": "21/12/2026 às 15:18",
-  "total": 13,
+  "gerado_em": "21/12/2026 às 19:50",
+  "total": 19,
   "noticias": [
     {
       "id": "70689050fb",
@@ -21,6 +21,26 @@
       "badges": [
         "Destaque",
         "Investimento"
+      ]
+    },
+    {
+      "id": "25278ead7b",
+      "headline": "A nova estratégia da Casa Riachuelo para conquistar os lares brasileiros",
+      "source": "Exame",
+      "link": "https://exame.com/negocios/casa-riachuelo-nova-loja-estrategia/",
+      "time": "hoje, 14:18",
+      "dt_iso": "2026-12-21T17:18:17+00:00",
+      "summary": "Com a assinatura \"Brasileira no viver\", marca inaugura em São Paulo um formato de loja que traduz seu novo posicionamento",
+      "category": "logistica",
+      "keywords": [
+        "riachuelo",
+        "natura",
+        "inaugura"
+      ],
+      "score": 7,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -80,6 +100,44 @@
       "relevance": "Região(ões) mencionada(s): Salvador.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "a22a755975",
+      "headline": "Assinatura de IA vale a pena? Como calcular o retorno antes de pagar pela versão profissional",
+      "source": "Exame",
+      "link": "https://exame.com/inteligencia-artificial/assinatura-de-ia-vale-a-pena-como-calcular-o-retorno-antes-de-pagar-pela-versao-profissional/",
+      "time": "hoje, 14:25",
+      "dt_iso": "2026-12-21T17:25:52+00:00",
+      "summary": "A assinatura pode ampliar limites e recursos, mas o retorno depende da frequência de uso, das tarefas e da revisão das entregas",
+      "category": "logistica",
+      "keywords": [
+        "natura",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "decab2e710",
+      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35%",
+      "source": "InfoMoney",
+      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/",
+      "time": "hoje, 18:28",
+      "dt_iso": "2026-12-21T21:28:31+00:00",
+      "summary": "A varejista apresentou um terceiro trimestre bastante pressionado \n The post  Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35%  appeared first on  InfoMoney .",
+      "category": "logistica",
+      "keywords": [
+        "casas bahia",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -159,6 +217,44 @@
       ]
     },
     {
+      "id": "d10d935f95",
+      "headline": "Braskem amplia controle sobre logística marítima com frota própria de navios - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "hoje, 16:00",
+      "dt_iso": "2026-12-21T19:00:27+00:00",
+      "summary": "Braskem amplia controle sobre logística marítima com frota própria de navios &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "braskem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "d273e8b9d6",
+      "headline": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos - Modais em Foco",
+      "source": "Modais em Foco",
+      "link": "https://modaisemfoco.com.br",
+      "time": "16/12 às 14:45",
+      "dt_iso": "2026-12-16T17:45:43+00:00",
+      "summary": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos &nbsp;&nbsp; Modais em Foco",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Investimento anunciado — capital disponível para expansão física. Região(ões) mencionada(s): Guarulhos.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "2904f185a2",
       "headline": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil - Canal VE",
       "source": "Canalve",
@@ -216,6 +312,44 @@
       ]
     },
     {
+      "id": "c7c35fa6f1",
+      "headline": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas - BA de Valor",
+      "source": "Badevalor",
+      "link": "https://badevalor.com.br",
+      "time": "hoje, 17:50",
+      "dt_iso": "2026-12-21T20:50:27+00:00",
+      "summary": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas &nbsp;&nbsp; BA de Valor",
+      "category": "logistica",
+      "keywords": [
+        "braskem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "eb3bf3ff3c",
+      "headline": "Às margens da Via Dutra, Shopee inaugura maior centro logístico do Brasil - Life Informa",
+      "source": "Informa",
+      "link": "https://informa.life",
+      "time": "há 6 min",
+      "dt_iso": "2026-12-21T22:43:46+00:00",
+      "summary": "Às margens da Via Dutra, Shopee inaugura maior centro logístico do Brasil &nbsp;&nbsp; Life Informa",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "9902fec377",
       "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
       "source": "Melhorinvestimento",
@@ -230,25 +364,6 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "cece601ab9",
-      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai forte - InfoMoney",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br",
-      "time": "hoje, 10:14",
-      "dt_iso": "2026-12-21T13:14:34+00:00",
-      "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai forte &nbsp;&nbsp; InfoMoney",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "Logística"
       ]
