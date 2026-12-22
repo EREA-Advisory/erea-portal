@@ -1,6 +1,6 @@
 {
-  "gerado_em": "21/12/2026 às 19:50",
-  "total": 19,
+  "gerado_em": "22/12/2026 às 13:16",
+  "total": 14,
   "noticias": [
     {
       "id": "70689050fb",
@@ -24,31 +24,11 @@
       ]
     },
     {
-      "id": "25278ead7b",
-      "headline": "A nova estratégia da Casa Riachuelo para conquistar os lares brasileiros",
-      "source": "Exame",
-      "link": "https://exame.com/negocios/casa-riachuelo-nova-loja-estrategia/",
-      "time": "hoje, 14:18",
-      "dt_iso": "2026-12-21T17:18:17+00:00",
-      "summary": "Com a assinatura \"Brasileira no viver\", marca inaugura em São Paulo um formato de loja que traduz seu novo posicionamento",
-      "category": "logistica",
-      "keywords": [
-        "riachuelo",
-        "natura",
-        "inaugura"
-      ],
-      "score": 7,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "5b79c5147c",
       "headline": "Na reta final do ano, a logística faz a diferença na disputa pelo consumidor",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br/noticias/na-reta-final-do-ano-a-logistica-faz-a-diferenca-na-disputa-pelo-consumidor",
-      "time": "hoje, 01:00",
+      "time": "ontem, 01:00",
       "dt_iso": "2026-12-21T04:00:00+00:00",
       "summary": "Com investimentos em infraestrutura, tecnologia e soluções de entrega e logística reversa, Jadlog apoia o comércio eletrônico em um dos períodos mais estratégicos do calendário do varejo",
       "category": "logistica",
@@ -64,75 +44,17 @@
       ]
     },
     {
-      "id": "9148425ade",
-      "headline": "Renner estreia em outlet no Nordeste de olho no efeito digital",
-      "source": "E-commerce Brasil",
-      "link": "https://www.ecommercebrasil.com.br/noticias/renner-estreia-em-outlet-no-nordeste-de-olho-no-efeito-digital",
-      "time": "15/12 às 12:37",
-      "dt_iso": "2026-12-15T15:37:14+00:00",
-      "summary": "Varejista estreou em formato outlet no Nordeste e usa o efeito da abertura sobre o digital como argumento do plano de expansão",
-      "category": "expansao",
+      "id": "f7f41a8a0e",
+      "headline": "Renner testa espelho com IA que permite experimentar roupas sem vesti-las",
+      "source": "Exame",
+      "link": "https://exame.com/inteligencia-artificial/renner-espelho-digital-ia-roupas/",
+      "time": "hoje, 07:28",
+      "dt_iso": "2026-12-22T10:28:52+00:00",
+      "summary": "Varejista instalou provador virtual em loja do Shopping Eldorado, em São Paulo, para avaliar se a tecnologia pode reduzir filas",
+      "category": "logistica",
       "keywords": [
         "renner",
-        "expansão",
-        "abertura"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
-      "id": "60eb20ef1b",
-      "headline": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador - Rádio Metrópole",
-      "source": "Metro1",
-      "link": "https://www.metro1.com.br",
-      "time": "15/12 às 12:06",
-      "dt_iso": "2026-12-15T15:06:00+00:00",
-      "summary": "MP da Bahia mira Amazon e Mercado Livre em ação por danos ambientais causados por galpão em Salvador &nbsp;&nbsp; Rádio Metrópole",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "galpão"
-      ],
-      "score": 7,
-      "relevance": "Região(ões) mencionada(s): Salvador.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
-      "id": "a22a755975",
-      "headline": "Assinatura de IA vale a pena? Como calcular o retorno antes de pagar pela versão profissional",
-      "source": "Exame",
-      "link": "https://exame.com/inteligencia-artificial/assinatura-de-ia-vale-a-pena-como-calcular-o-retorno-antes-de-pagar-pela-versao-profissional/",
-      "time": "hoje, 14:25",
-      "dt_iso": "2026-12-21T17:25:52+00:00",
-      "summary": "A assinatura pode ampliar limites e recursos, mas o retorno depende da frequência de uso, das tarefas e da revisão das entregas",
-      "category": "logistica",
-      "keywords": [
-        "natura",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "decab2e710",
-      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35%",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-tem-prejuizo-bilionario-no-3t-abre-caminho-para-rivais-desempenho-acoes/",
-      "time": "hoje, 18:28",
-      "dt_iso": "2026-12-21T21:28:31+00:00",
-      "summary": "A varejista apresentou um terceiro trimestre bastante pressionado \n The post  Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35%  appeared first on  InfoMoney .",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "abre"
+        "instalou"
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
@@ -236,25 +158,6 @@
       ]
     },
     {
-      "id": "d273e8b9d6",
-      "headline": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos - Modais em Foco",
-      "source": "Modais em Foco",
-      "link": "https://modaisemfoco.com.br",
-      "time": "16/12 às 14:45",
-      "dt_iso": "2026-12-16T17:45:43+00:00",
-      "summary": "TRXF11 anuncia investimento de R$ 1,4 bi em galpões em Guarulhos &nbsp;&nbsp; Modais em Foco",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Intenção declarada de expansão — janela de prospecção ativa. Investimento anunciado — capital disponível para expansão física. Região(ões) mencionada(s): Guarulhos.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "2904f185a2",
       "headline": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil - Canal VE",
       "source": "Canalve",
@@ -331,13 +234,13 @@
       ]
     },
     {
-      "id": "eb3bf3ff3c",
-      "headline": "Às margens da Via Dutra, Shopee inaugura maior centro logístico do Brasil - Life Informa",
+      "id": "4e9b164607",
+      "headline": "Às margens da Via Dutra, Shopee inaugura maior centro logístico no Brasil - Life Informa",
       "source": "Informa",
       "link": "https://informa.life",
-      "time": "há 6 min",
+      "time": "hoje, 19:43",
       "dt_iso": "2026-12-21T22:43:46+00:00",
-      "summary": "Às margens da Via Dutra, Shopee inaugura maior centro logístico do Brasil &nbsp;&nbsp; Life Informa",
+      "summary": "Às margens da Via Dutra, Shopee inaugura maior centro logístico no Brasil &nbsp;&nbsp; Life Informa",
       "category": "ecommerce",
       "keywords": [
         "shopee",
