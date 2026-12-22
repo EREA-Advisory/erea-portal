@@ -1,5 +1,5 @@
 {
-  "gerado_em": "22/12/2026 às 13:16",
+  "gerado_em": "22/12/2026 às 18:14",
   "total": 14,
   "noticias": [
     {
@@ -44,58 +44,40 @@
       ]
     },
     {
-      "id": "f7f41a8a0e",
-      "headline": "Renner testa espelho com IA que permite experimentar roupas sem vesti-las",
-      "source": "Exame",
-      "link": "https://exame.com/inteligencia-artificial/renner-espelho-digital-ia-roupas/",
-      "time": "hoje, 07:28",
-      "dt_iso": "2026-12-22T10:28:52+00:00",
-      "summary": "Varejista instalou provador virtual em loja do Shopping Eldorado, em São Paulo, para avaliar se a tecnologia pode reduzir filas",
-      "category": "logistica",
+      "id": "e1849bc844",
+      "headline": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial - Três Passos News",
+      "source": "Trespassosnews",
+      "link": "https://trespassosnews.com.br",
+      "time": "hoje, 22:16",
+      "dt_iso": "2026-12-22T01:16:00+00:00",
+      "summary": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial &nbsp;&nbsp; Três Passos News",
+      "category": "industrial",
       "keywords": [
-        "renner",
-        "instalou"
+        "galpão",
+        "galpão industrial",
+        "construção"
       ],
-      "score": 6,
+      "score": 7,
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
-        "Logística"
+        "Industrial"
       ]
     },
     {
-      "id": "a6f7b4bead",
-      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
-      "source": "Curitiba",
-      "link": "https://www.curitiba.pr.gov.br",
-      "time": "17/12 às 10:46",
-      "dt_iso": "2026-12-17T13:46:00+00:00",
-      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
-      "category": "expansao",
-      "keywords": [
-        "galpões",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
-      "id": "6214c675af",
-      "headline": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "15/12 às 13:59",
-      "dt_iso": "2026-12-15T16:59:05+00:00",
-      "summary": "Emergent Cold LatAm constrói novo armazém refrigerado na Colômbia e aumenta em 40% capacidade na costa colombiana &nbsp;&nbsp; Tecnologística",
+      "id": "9c91adf5dc",
+      "headline": "Hengli vai construir os primeiros navios de 24 mil TEUs da Maersk",
+      "source": "Portos e Navios",
+      "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/hengli-vai-construir-os-primeiros-navios-de-24-mil-teus-da-maersk",
+      "time": "hoje, 16:00",
+      "dt_iso": "2026-12-22T19:00:25+00:00",
+      "summary": "O estaleiro chinês Hengli Heavy Industry confirmou que entraram em vigor os pedidos da Maersk para a construção de 12 porta-contêineres de 24 mil TEUs, os maiores já encomendados pela armadora dinamarquesa. A confirmação, de 16 de dezembro, identifica o construtor das unidades anunciadas pela companhia em novembro. Os navios serão construídos em Dalian, terão [&#8230;]",
       "category": "logistica",
       "keywords": [
-        "armazém",
-        "constrói"
+        "maersk",
+        "construção"
       ],
       "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Logística"
       ]
@@ -143,7 +125,7 @@
       "headline": "Braskem amplia controle sobre logística marítima com frota própria de navios - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "hoje, 16:00",
+      "time": "ontem, 16:00",
       "dt_iso": "2026-12-21T19:00:27+00:00",
       "summary": "Braskem amplia controle sobre logística marítima com frota própria de navios &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -196,30 +178,11 @@
       ]
     },
     {
-      "id": "fac905e5d4",
-      "headline": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro - bra1.com.br",
-      "source": "Bra1",
-      "link": "https://www.bra1.com.br",
-      "time": "15/12 às 13:50",
-      "dt_iso": "2026-12-15T16:50:23+00:00",
-      "summary": "TikTok Shop cresce 300 vezes e ameaça domínio da Shopee no e-commerce brasileiro &nbsp;&nbsp; bra1.com.br",
-      "category": "ecommerce",
-      "keywords": [
-        "shopee",
-        "cresce"
-      ],
-      "score": 6,
-      "relevance": "E-commerce em expansão — típico de contratos longos e galpões Classe A.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
-    {
       "id": "c7c35fa6f1",
       "headline": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas - BA de Valor",
       "source": "Badevalor",
       "link": "https://badevalor.com.br",
-      "time": "hoje, 17:50",
+      "time": "ontem, 17:50",
       "dt_iso": "2026-12-21T20:50:27+00:00",
       "summary": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas &nbsp;&nbsp; BA de Valor",
       "category": "logistica",
@@ -234,22 +197,22 @@
       ]
     },
     {
-      "id": "4e9b164607",
-      "headline": "Às margens da Via Dutra, Shopee inaugura maior centro logístico no Brasil - Life Informa",
-      "source": "Informa",
-      "link": "https://informa.life",
-      "time": "hoje, 19:43",
-      "dt_iso": "2026-12-21T22:43:46+00:00",
-      "summary": "Às margens da Via Dutra, Shopee inaugura maior centro logístico no Brasil &nbsp;&nbsp; Life Informa",
-      "category": "ecommerce",
+      "id": "a6f7b4bead",
+      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
+      "source": "Curitiba",
+      "link": "https://www.curitiba.pr.gov.br",
+      "time": "17/12 às 10:46",
+      "dt_iso": "2026-12-17T13:46:00+00:00",
+      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
+      "category": "expansao",
       "keywords": [
-        "shopee",
-        "inaugura"
+        "galpões",
+        "expansão"
       ],
       "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
       "badges": [
-        "E-commerce"
+        "Expansão"
       ]
     },
     {
@@ -267,6 +230,44 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "decab2e710",
+      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% - InfoMoney",
+      "source": "InfoMoney",
+      "link": "https://www.infomoney.com.br",
+      "time": "hoje, 18:28",
+      "dt_iso": "2026-12-21T21:28:31+00:00",
+      "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% &nbsp;&nbsp; InfoMoney",
+      "category": "logistica",
+      "keywords": [
+        "casas bahia",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "f67b64102e",
+      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... - SEGS Portal Nacional",
+      "source": "SEGS",
+      "link": "https://www.segs.com.br",
+      "time": "15/12 às 18:31",
+      "dt_iso": "2026-12-15T21:31:57+00:00",
+      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... &nbsp;&nbsp; SEGS Portal Nacional",
+      "category": "logistica",
+      "keywords": [
+        "mercedes-benz",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
