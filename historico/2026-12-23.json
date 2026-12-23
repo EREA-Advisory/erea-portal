@@ -1,6 +1,6 @@
 {
-  "gerado_em": "23/12/2026 às 13:03",
-  "total": 14,
+  "gerado_em": "23/12/2026 às 18:03",
+  "total": 16,
   "noticias": [
     {
       "id": "70689050fb",
@@ -44,22 +44,22 @@
       ]
     },
     {
-      "id": "6df3c80abe",
-      "headline": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados",
-      "source": "Exame",
-      "link": "https://exame.com/negocios/a-proxima-jbs-do-acougue-a-farmacia-a-gigante-de-us-862-bilhoes-mira-novos-mercados/",
-      "time": "hoje, 07:27",
-      "dt_iso": "2026-12-23T10:27:18+00:00",
-      "summary": "Em sua última entrevista como CEO global, Gilberto Tomazoni revela os planos de expansão, a aposta em novos produtos para além da carne e comenta o processo de sucessão que marca o retorno da família Batista ao comando da companhia",
-      "category": "expansao",
+      "id": "68ca1449bd",
+      "headline": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol - China 2 Brazil",
+      "source": "China2Brazil",
+      "link": "https://china2brazil.com.br",
+      "time": "hoje, 13:04",
+      "dt_iso": "2026-12-23T16:04:04+00:00",
+      "summary": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol &nbsp;&nbsp; China 2 Brazil",
+      "category": "ecommerce",
       "keywords": [
-        "jbs",
-        "expansão"
+        "shopee",
+        "centro de distribuição"
       ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
       "badges": [
-        "Expansão"
+        "E-commerce"
       ]
     },
     {
@@ -67,7 +67,7 @@
       "headline": "Hengli vai construir os primeiros navios de 24 mil TEUs da Maersk",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/hengli-vai-construir-os-primeiros-navios-de-24-mil-teus-da-maersk",
-      "time": "hoje, 16:00",
+      "time": "ontem, 16:00",
       "dt_iso": "2026-12-22T19:00:25+00:00",
       "summary": "O estaleiro chinês Hengli Heavy Industry confirmou que entraram em vigor os pedidos da Maersk para a construção de 12 porta-contêineres de 24 mil TEUs, os maiores já encomendados pela armadora dinamarquesa. A confirmação, de 16 de dezembro, identifica o construtor das unidades anunciadas pela companhia em novembro. Os navios serão construídos em Dalian, terão [&#8230;]",
       "category": "logistica",
@@ -79,25 +79,6 @@
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Logística"
-      ]
-    },
-    {
-      "id": "a6f7b4bead",
-      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
-      "source": "Curitiba",
-      "link": "https://www.curitiba.pr.gov.br",
-      "time": "17/12 às 10:46",
-      "dt_iso": "2026-12-17T13:46:00+00:00",
-      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
-      "category": "expansao",
-      "keywords": [
-        "galpões",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
-      "badges": [
-        "Expansão"
       ]
     },
     {
@@ -143,7 +124,7 @@
       "headline": "Braskem amplia controle sobre logística marítima com frota própria de navios - Tecnologística",
       "source": "Tecnologística",
       "link": "https://www.tecnologistica.com.br",
-      "time": "ontem, 16:00",
+      "time": "21/12 às 16:00",
       "dt_iso": "2026-12-21T19:00:27+00:00",
       "summary": "Braskem amplia controle sobre logística marítima com frota própria de navios &nbsp;&nbsp; Tecnologística",
       "category": "logistica",
@@ -158,20 +139,20 @@
       ]
     },
     {
-      "id": "2904f185a2",
-      "headline": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil - Canal VE",
-      "source": "Canalve",
-      "link": "https://canalve.com.br",
-      "time": "16/12 às 16:25",
-      "dt_iso": "2026-12-16T19:25:30+00:00",
-      "summary": "BYD aumenta estoque de peças em 367% e amplia operação logística no Brasil &nbsp;&nbsp; Canal VE",
+      "id": "c77f7818ca",
+      "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
+      "source": "Investidor10",
+      "link": "https://investidor10.com.br",
+      "time": "18/12 às 16:28",
+      "dt_iso": "2026-12-18T19:28:00+00:00",
+      "summary": "FII de logística sobe contrato de aluguel com Heineken em 35% &nbsp;&nbsp; Investidor10",
       "category": "logistica",
       "keywords": [
-        "operação logística",
-        "amplia"
+        "heineken",
+        "aluguel"
       ],
       "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
       "badges": [
         "Logística"
       ]
@@ -181,7 +162,7 @@
       "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
       "source": "Serranoticiario",
       "link": "https://serranoticiario.com.br",
-      "time": "há 39 min",
+      "time": "hoje, 12:24",
       "dt_iso": "2026-12-23T15:24:00+00:00",
       "summary": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil &nbsp;&nbsp; Serra Noticiário",
       "category": "ecommerce",
@@ -193,6 +174,25 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "6fe4fd07ac",
+      "headline": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" - NSC Total",
+      "source": "NSC Total",
+      "link": "https://www.nsctotal.com.br",
+      "time": "hoje, 16:39",
+      "dt_iso": "2026-12-23T19:39:39+00:00",
+      "summary": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" &nbsp;&nbsp; NSC Total",
+      "category": "logistica",
+      "keywords": [
+        "operação logística",
+        "cresce"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -219,12 +219,50 @@
       "headline": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas - BA de Valor",
       "source": "Badevalor",
       "link": "https://badevalor.com.br",
-      "time": "ontem, 17:50",
+      "time": "21/12 às 17:50",
       "dt_iso": "2026-12-21T20:50:27+00:00",
       "summary": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas &nbsp;&nbsp; BA de Valor",
       "category": "logistica",
       "keywords": [
         "braskem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "a6f7b4bead",
+      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
+      "source": "Curitiba",
+      "link": "https://www.curitiba.pr.gov.br",
+      "time": "17/12 às 10:46",
+      "dt_iso": "2026-12-17T13:46:00+00:00",
+      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
+      "category": "expansao",
+      "keywords": [
+        "galpões",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "eb4d3dceed",
+      "headline": "Entregas de Natal ampliam relevância dos galpões logísticos - Jornal de Uberaba",
+      "source": "Jornaldeuberaba",
+      "link": "https://www.jornaldeuberaba.com.br",
+      "time": "hoje, 16:31",
+      "dt_iso": "2026-12-23T19:31:32+00:00",
+      "summary": "Entregas de Natal ampliam relevância dos galpões logísticos &nbsp;&nbsp; Jornal de Uberaba",
+      "category": "logistica",
+      "keywords": [
+        "galpões",
         "amplia"
       ],
       "score": 6,
