@@ -1,5 +1,5 @@
 {
-  "gerado_em": "22/12/2026 às 18:14",
+  "gerado_em": "23/12/2026 às 13:03",
   "total": 14,
   "noticias": [
     {
@@ -28,7 +28,7 @@
       "headline": "Na reta final do ano, a logística faz a diferença na disputa pelo consumidor",
       "source": "E-commerce Brasil",
       "link": "https://www.ecommercebrasil.com.br/noticias/na-reta-final-do-ano-a-logistica-faz-a-diferenca-na-disputa-pelo-consumidor",
-      "time": "ontem, 01:00",
+      "time": "21/12 às 01:00",
       "dt_iso": "2026-12-21T04:00:00+00:00",
       "summary": "Com investimentos em infraestrutura, tecnologia e soluções de entrega e logística reversa, Jadlog apoia o comércio eletrônico em um dos períodos mais estratégicos do calendário do varejo",
       "category": "logistica",
@@ -44,23 +44,22 @@
       ]
     },
     {
-      "id": "e1849bc844",
-      "headline": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial - Três Passos News",
-      "source": "Trespassosnews",
-      "link": "https://trespassosnews.com.br",
-      "time": "hoje, 22:16",
-      "dt_iso": "2026-12-22T01:16:00+00:00",
-      "summary": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial &nbsp;&nbsp; Três Passos News",
-      "category": "industrial",
+      "id": "6df3c80abe",
+      "headline": "A próxima JBS: do açougue à farmácia, a gigante de US$ 86,2 bilhões mira novos mercados",
+      "source": "Exame",
+      "link": "https://exame.com/negocios/a-proxima-jbs-do-acougue-a-farmacia-a-gigante-de-us-862-bilhoes-mira-novos-mercados/",
+      "time": "hoje, 07:27",
+      "dt_iso": "2026-12-23T10:27:18+00:00",
+      "summary": "Em sua última entrevista como CEO global, Gilberto Tomazoni revela os planos de expansão, a aposta em novos produtos para além da carne e comenta o processo de sucessão que marca o retorno da família Batista ao comando da companhia",
+      "category": "expansao",
       "keywords": [
-        "galpão",
-        "galpão industrial",
-        "construção"
+        "jbs",
+        "expansão"
       ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Industrial"
+        "Expansão"
       ]
     },
     {
@@ -80,6 +79,25 @@
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
       "badges": [
         "Logística"
+      ]
+    },
+    {
+      "id": "a6f7b4bead",
+      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
+      "source": "Curitiba",
+      "link": "https://www.curitiba.pr.gov.br",
+      "time": "17/12 às 10:46",
+      "dt_iso": "2026-12-17T13:46:00+00:00",
+      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
+      "category": "expansao",
+      "keywords": [
+        "galpões",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
+      "badges": [
+        "Expansão"
       ]
     },
     {
@@ -159,6 +177,25 @@
       ]
     },
     {
+      "id": "50ae488b6e",
+      "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
+      "source": "Serranoticiario",
+      "link": "https://serranoticiario.com.br",
+      "time": "há 39 min",
+      "dt_iso": "2026-12-23T15:24:00+00:00",
+      "summary": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil &nbsp;&nbsp; Serra Noticiário",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
       "id": "b3dd99ea14",
       "headline": "ES amplia distribuição de gás natural e aposta em biometano - ES Brasil",
       "source": "Esbrasil",
@@ -197,22 +234,22 @@
       ]
     },
     {
-      "id": "a6f7b4bead",
-      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
-      "source": "Curitiba",
-      "link": "https://www.curitiba.pr.gov.br",
-      "time": "17/12 às 10:46",
-      "dt_iso": "2026-12-17T13:46:00+00:00",
-      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
-      "category": "expansao",
+      "id": "decab2e710",
+      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% - InfoMoney",
+      "source": "InfoMoney",
+      "link": "https://www.infomoney.com.br",
+      "time": "ontem, 18:28",
+      "dt_iso": "2026-12-21T21:28:31+00:00",
+      "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% &nbsp;&nbsp; InfoMoney",
+      "category": "logistica",
       "keywords": [
-        "galpões",
-        "expansão"
+        "casas bahia",
+        "abre"
       ],
       "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
+      "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
-        "Expansão"
+        "Logística"
       ]
     },
     {
@@ -230,44 +267,6 @@
       ],
       "score": 6,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "decab2e710",
-      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% - InfoMoney",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br",
-      "time": "hoje, 18:28",
-      "dt_iso": "2026-12-21T21:28:31+00:00",
-      "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% &nbsp;&nbsp; InfoMoney",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "f67b64102e",
-      "headline": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... - SEGS Portal Nacional",
-      "source": "SEGS",
-      "link": "https://www.segs.com.br",
-      "time": "15/12 às 18:31",
-      "dt_iso": "2026-12-15T21:31:57+00:00",
-      "summary": "Mercedes-Benz amplia presença da Sprinter elétrica no Brasil com venda de 20 unidades para a Medicar |... &nbsp;&nbsp; SEGS Portal Nacional",
-      "category": "logistica",
-      "keywords": [
-        "mercedes-benz",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
