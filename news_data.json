@@ -1,6 +1,6 @@
 {
-  "gerado_em": "23/12/2026 às 18:03",
-  "total": 16,
+  "gerado_em": "24/12/2026 às 12:58",
+  "total": 15,
   "noticias": [
     {
       "id": "70689050fb",
@@ -48,8 +48,8 @@
       "headline": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol - China 2 Brazil",
       "source": "China2Brazil",
       "link": "https://china2brazil.com.br",
-      "time": "hoje, 13:04",
-      "dt_iso": "2026-12-23T16:04:04+00:00",
+      "time": "hoje, 14:52",
+      "dt_iso": "2026-12-23T17:52:42+00:00",
       "summary": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol &nbsp;&nbsp; China 2 Brazil",
       "category": "ecommerce",
       "keywords": [
@@ -60,6 +60,26 @@
       "relevance": "Expansão de CD — demanda direta por imóvel logístico.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "7e21656293",
+      "headline": "CDB da MagaluPay: vale a pena? Rentabilidade, riscos e análise completa - Nord Investimentos",
+      "source": "Nordinvestimentos",
+      "link": "https://www.nordinvestimentos.com.br",
+      "time": "hoje, 21:05",
+      "dt_iso": "2026-12-24T00:05:11+00:00",
+      "summary": "CDB da MagaluPay: vale a pena? Rentabilidade, riscos e análise completa &nbsp;&nbsp; Nord Investimentos",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
       ]
     },
     {
@@ -77,25 +97,6 @@
       ],
       "score": 6,
       "relevance": "Intenção declarada de expansão — janela de prospecção ativa.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "3eb72f945c",
-      "headline": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "17/12 às 08:00",
-      "dt_iso": "2026-12-17T11:00:00+00:00",
-      "summary": "Emergent Cold LatAm instala plantas solares em três armazéns frigoríficos na Região Sul &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazéns",
-        "instala"
-      ],
-      "score": 6,
-      "relevance": "Demanda de imóvel frigorífico — mercado especializado com poucos ativos disponíveis. Indústria de alimentos — potencial demanda de câmara fria ou galpão refrigerado.",
       "badges": [
         "Logística"
       ]
@@ -139,6 +140,25 @@
       ]
     },
     {
+      "id": "6055b44675",
+      "headline": "Sulog abre área de armazenagem para granéis e carga de projeto perto do Porto de Suape - Portos e Navios",
+      "source": "Portos e Navios",
+      "link": "https://www.portosenavios.com.br",
+      "time": "20/12 às 03:20",
+      "dt_iso": "2026-12-20T06:20:17+00:00",
+      "summary": "Sulog abre área de armazenagem para granéis e carga de projeto perto do Porto de Suape &nbsp;&nbsp; Portos e Navios",
+      "category": "logistica",
+      "keywords": [
+        "armazenagem",
+        "abre"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "c77f7818ca",
       "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
       "source": "Investidor10",
@@ -162,7 +182,7 @@
       "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
       "source": "Serranoticiario",
       "link": "https://serranoticiario.com.br",
-      "time": "hoje, 12:24",
+      "time": "ontem, 12:24",
       "dt_iso": "2026-12-23T15:24:00+00:00",
       "summary": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil &nbsp;&nbsp; Serra Noticiário",
       "category": "ecommerce",
@@ -234,49 +254,11 @@
       ]
     },
     {
-      "id": "a6f7b4bead",
-      "headline": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba - Prefeitura de Curitiba",
-      "source": "Curitiba",
-      "link": "https://www.curitiba.pr.gov.br",
-      "time": "17/12 às 10:46",
-      "dt_iso": "2026-12-17T13:46:00+00:00",
-      "summary": "Comércio eletrônico impulsiona expansão de galpões logísticos na Grande Curitiba &nbsp;&nbsp; Prefeitura de Curitiba",
-      "category": "expansao",
-      "keywords": [
-        "galpões",
-        "expansão"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada. Região(ões) mencionada(s): Curitiba.",
-      "badges": [
-        "Expansão"
-      ]
-    },
-    {
-      "id": "eb4d3dceed",
-      "headline": "Entregas de Natal ampliam relevância dos galpões logísticos - Jornal de Uberaba",
-      "source": "Jornaldeuberaba",
-      "link": "https://www.jornaldeuberaba.com.br",
-      "time": "hoje, 16:31",
-      "dt_iso": "2026-12-23T19:31:32+00:00",
-      "summary": "Entregas de Natal ampliam relevância dos galpões logísticos &nbsp;&nbsp; Jornal de Uberaba",
-      "category": "logistica",
-      "keywords": [
-        "galpões",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "decab2e710",
       "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% - InfoMoney",
       "source": "InfoMoney",
       "link": "https://www.infomoney.com.br",
-      "time": "ontem, 18:28",
+      "time": "21/12 às 18:28",
       "dt_iso": "2026-12-21T21:28:31+00:00",
       "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% &nbsp;&nbsp; InfoMoney",
       "category": "logistica",
