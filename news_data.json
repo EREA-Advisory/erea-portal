@@ -1,6 +1,6 @@
 {
-  "gerado_em": "24/12/2026 às 12:58",
-  "total": 15,
+  "gerado_em": "24/12/2026 às 18:00",
+  "total": 13,
   "noticias": [
     {
       "id": "70689050fb",
@@ -21,6 +21,26 @@
       "badges": [
         "Destaque",
         "Investimento"
+      ]
+    },
+    {
+      "id": "e88281454a",
+      "headline": "Conta de luz: abertura do mercado livre pode colocar R$ 1,4 bi por mês em disputa",
+      "source": "Exame",
+      "link": "https://exame.com/esg/conta-de-luz-abertura-do-mercado-livre-pode-colocar-r-14-bi-por-mes-em-disputa/",
+      "time": "hoje, 11:00",
+      "dt_iso": "2026-12-24T14:00:59+00:00",
+      "summary": "A abertura começa em 2027, com 6,42 milhões de unidades comerciais e industriais, e chega às residências em 2028, ampliando as possibilidades de acesso à energia renovável",
+      "category": "ecommerce",
+      "keywords": [
+        "mercado livre",
+        "amplia",
+        "abertura"
+      ],
+      "score": 7,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "E-commerce"
       ]
     },
     {
@@ -48,7 +68,7 @@
       "headline": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol - China 2 Brazil",
       "source": "China2Brazil",
       "link": "https://china2brazil.com.br",
-      "time": "hoje, 14:52",
+      "time": "ontem, 14:52",
       "dt_iso": "2026-12-23T17:52:42+00:00",
       "summary": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol &nbsp;&nbsp; China 2 Brazil",
       "category": "ecommerce",
@@ -87,7 +107,7 @@
       "headline": "Hengli vai construir os primeiros navios de 24 mil TEUs da Maersk",
       "source": "Portos e Navios",
       "link": "https://www.portosenavios.com.br/noticias/ind-naval-e-offshore/hengli-vai-construir-os-primeiros-navios-de-24-mil-teus-da-maersk",
-      "time": "ontem, 16:00",
+      "time": "22/12 às 16:00",
       "dt_iso": "2026-12-22T19:00:25+00:00",
       "summary": "O estaleiro chinês Hengli Heavy Industry confirmou que entraram em vigor os pedidos da Maersk para a construção de 12 porta-contêineres de 24 mil TEUs, os maiores já encomendados pela armadora dinamarquesa. A confirmação, de 16 de dezembro, identifica o construtor das unidades anunciadas pela companhia em novembro. Os navios serão construídos em Dalian, terão [&#8230;]",
       "category": "logistica",
@@ -140,25 +160,6 @@
       ]
     },
     {
-      "id": "6055b44675",
-      "headline": "Sulog abre área de armazenagem para granéis e carga de projeto perto do Porto de Suape - Portos e Navios",
-      "source": "Portos e Navios",
-      "link": "https://www.portosenavios.com.br",
-      "time": "20/12 às 03:20",
-      "dt_iso": "2026-12-20T06:20:17+00:00",
-      "summary": "Sulog abre área de armazenagem para granéis e carga de projeto perto do Porto de Suape &nbsp;&nbsp; Portos e Navios",
-      "category": "logistica",
-      "keywords": [
-        "armazenagem",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "c77f7818ca",
       "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
       "source": "Investidor10",
@@ -201,7 +202,7 @@
       "headline": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" - NSC Total",
       "source": "NSC Total",
       "link": "https://www.nsctotal.com.br",
-      "time": "hoje, 16:39",
+      "time": "ontem, 16:39",
       "dt_iso": "2026-12-23T19:39:39+00:00",
       "summary": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" &nbsp;&nbsp; NSC Total",
       "category": "logistica",
@@ -211,25 +212,6 @@
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "b3dd99ea14",
-      "headline": "ES amplia distribuição de gás natural e aposta em biometano - ES Brasil",
-      "source": "Esbrasil",
-      "link": "https://esbrasil.com.br",
-      "time": "17/12 às 17:42",
-      "dt_iso": "2026-12-17T20:42:48+00:00",
-      "summary": "ES amplia distribuição de gás natural e aposta em biometano &nbsp;&nbsp; ES Brasil",
-      "category": "logistica",
-      "keywords": [
-        "natura",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Logística"
       ]
@@ -268,25 +250,6 @@
       ],
       "score": 6,
       "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "9902fec377",
-      "headline": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 - melhorinvestimento.net",
-      "source": "Melhorinvestimento",
-      "link": "https://melhorinvestimento.net",
-      "time": "17/12 às 15:44",
-      "dt_iso": "2026-12-17T18:44:23+00:00",
-      "summary": "XP vê lucro maior para o Magalu, mas mantém recomendação neutra para MGLU3 &nbsp;&nbsp; melhorinvestimento.net",
-      "category": "logistica",
-      "keywords": [
-        "magalu",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
       "badges": [
         "Logística"
       ]
