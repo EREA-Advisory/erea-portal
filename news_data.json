@@ -1,6 +1,6 @@
 {
-  "gerado_em": "25/12/2026 às 13:02",
-  "total": 8,
+  "gerado_em": "25/12/2026 às 18:05",
+  "total": 9,
   "noticias": [
     {
       "id": "5b79c5147c",
@@ -27,7 +27,7 @@
       "headline": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol - China 2 Brazil",
       "source": "China2Brazil",
       "link": "https://china2brazil.com.br",
-      "time": "ontem, 14:52",
+      "time": "23/12 às 14:52",
       "dt_iso": "2026-12-23T17:52:42+00:00",
       "summary": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol &nbsp;&nbsp; China 2 Brazil",
       "category": "ecommerce",
@@ -81,6 +81,25 @@
       ]
     },
     {
+      "id": "d10d935f95",
+      "headline": "Braskem amplia controle sobre logística marítima com frota própria de navios - Tecnologística",
+      "source": "Tecnologística",
+      "link": "https://www.tecnologistica.com.br",
+      "time": "21/12 às 16:00",
+      "dt_iso": "2026-12-21T19:00:27+00:00",
+      "summary": "Braskem amplia controle sobre logística marítima com frota própria de navios &nbsp;&nbsp; Tecnologística",
+      "category": "logistica",
+      "keywords": [
+        "braskem",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "50ae488b6e",
       "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
       "source": "Serranoticiario",
@@ -104,7 +123,7 @@
       "headline": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" - NSC Total",
       "source": "NSC Total",
       "link": "https://www.nsctotal.com.br",
-      "time": "ontem, 16:39",
+      "time": "23/12 às 16:39",
       "dt_iso": "2026-12-23T19:39:39+00:00",
       "summary": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\" &nbsp;&nbsp; NSC Total",
       "category": "logistica",
