@@ -1,48 +1,7 @@
 {
-  "gerado_em": "24/12/2026 às 18:00",
-  "total": 13,
+  "gerado_em": "25/12/2026 às 13:02",
+  "total": 8,
   "noticias": [
-    {
-      "id": "70689050fb",
-      "headline": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes - Money Times",
-      "source": "Money Times",
-      "link": "https://www.moneytimes.com.br",
-      "time": "18/12 às 09:09",
-      "dt_iso": "2026-12-18T12:09:00+00:00",
-      "summary": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes &nbsp;&nbsp; Money Times",
-      "category": "investimento",
-      "keywords": [
-        "heineken",
-        "galpão",
-        "aluguel"
-      ],
-      "score": 8,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Destaque",
-        "Investimento"
-      ]
-    },
-    {
-      "id": "e88281454a",
-      "headline": "Conta de luz: abertura do mercado livre pode colocar R$ 1,4 bi por mês em disputa",
-      "source": "Exame",
-      "link": "https://exame.com/esg/conta-de-luz-abertura-do-mercado-livre-pode-colocar-r-14-bi-por-mes-em-disputa/",
-      "time": "hoje, 11:00",
-      "dt_iso": "2026-12-24T14:00:59+00:00",
-      "summary": "A abertura começa em 2027, com 6,42 milhões de unidades comerciais e industriais, e chega às residências em 2028, ampliando as possibilidades de acesso à energia renovável",
-      "category": "ecommerce",
-      "keywords": [
-        "mercado livre",
-        "amplia",
-        "abertura"
-      ],
-      "score": 7,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "E-commerce"
-      ]
-    },
     {
       "id": "5b79c5147c",
       "headline": "Na reta final do ano, a logística faz a diferença na disputa pelo consumidor",
@@ -87,7 +46,7 @@
       "headline": "CDB da MagaluPay: vale a pena? Rentabilidade, riscos e análise completa - Nord Investimentos",
       "source": "Nordinvestimentos",
       "link": "https://www.nordinvestimentos.com.br",
-      "time": "hoje, 21:05",
+      "time": "ontem, 21:05",
       "dt_iso": "2026-12-24T00:05:11+00:00",
       "summary": "CDB da MagaluPay: vale a pena? Rentabilidade, riscos e análise completa &nbsp;&nbsp; Nord Investimentos",
       "category": "logistica",
@@ -122,68 +81,11 @@
       ]
     },
     {
-      "id": "aefdc036d8",
-      "headline": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "18/12 às 08:05",
-      "dt_iso": "2026-12-18T11:05:55+00:00",
-      "summary": "Retrak amplia portfólio com 60 empilhadeiras STILL compactas voltadas à otimização do espaço em armazéns &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "armazéns",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "d10d935f95",
-      "headline": "Braskem amplia controle sobre logística marítima com frota própria de navios - Tecnologística",
-      "source": "Tecnologística",
-      "link": "https://www.tecnologistica.com.br",
-      "time": "21/12 às 16:00",
-      "dt_iso": "2026-12-21T19:00:27+00:00",
-      "summary": "Braskem amplia controle sobre logística marítima com frota própria de navios &nbsp;&nbsp; Tecnologística",
-      "category": "logistica",
-      "keywords": [
-        "braskem",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "c77f7818ca",
-      "headline": "FII de logística sobe contrato de aluguel com Heineken em 35% - Investidor10",
-      "source": "Investidor10",
-      "link": "https://investidor10.com.br",
-      "time": "18/12 às 16:28",
-      "dt_iso": "2026-12-18T19:28:00+00:00",
-      "summary": "FII de logística sobe contrato de aluguel com Heineken em 35% &nbsp;&nbsp; Investidor10",
-      "category": "logistica",
-      "keywords": [
-        "heineken",
-        "aluguel"
-      ],
-      "score": 6,
-      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
       "id": "50ae488b6e",
       "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
       "source": "Serranoticiario",
       "link": "https://serranoticiario.com.br",
-      "time": "ontem, 12:24",
+      "time": "23/12 às 12:24",
       "dt_iso": "2026-12-23T15:24:00+00:00",
       "summary": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil &nbsp;&nbsp; Serra Noticiário",
       "category": "ecommerce",
