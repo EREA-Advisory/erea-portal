@@ -1,28 +1,7 @@
 {
-  "gerado_em": "28/12/2026 às 21:26",
+  "gerado_em": "29/12/2026 às 13:50",
   "total": 10,
   "noticias": [
-    {
-      "id": "7396e0bbd5",
-      "headline": "Fundação Grupo Boticário gerou quase R$ 1 bi para o país a partir da conservação da natureza",
-      "source": "Exame",
-      "link": "https://exame.com/esg/fundacao-grupo-boticario-gerou-quase-r-1-bi-para-o-pais-a-partir-da-conservacao-da-natureza/",
-      "time": "hoje, 14:50",
-      "dt_iso": "2026-12-28T17:50:05+00:00",
-      "summary": "Estudo da Unicamp revela como 35 anos de investimentos na conservação da biodiversidade contribuíram para gerar empregos e impulsionar a economia",
-      "category": "logistica",
-      "keywords": [
-        "grupo boticário",
-        "boticário",
-        "investimento",
-        "investimentos"
-      ],
-      "score": 8,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
-      ]
-    },
     {
       "id": "9af72fb25f",
       "headline": "Luciano Hang investe R$ 250 milhões na expansão do Centro de Distribuição da Havan, o maior da América Latina, com capacidade para carga de 1.500 carretas em SC - ND Mais",
@@ -48,7 +27,7 @@
       "headline": "Galpão do Mercado Livre utiliza sistema de água gelada - Revista do Frio",
       "source": "Revistadofrio",
       "link": "https://revistadofrio.com.br",
-      "time": "hoje, 09:00",
+      "time": "ontem, 09:00",
       "dt_iso": "2026-12-28T12:00:56+00:00",
       "summary": "Galpão do Mercado Livre utiliza sistema de água gelada &nbsp;&nbsp; Revista do Frio",
       "category": "ecommerce",
@@ -102,36 +81,16 @@
       ]
     },
     {
-      "id": "e1849bc844",
-      "headline": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial - Três Passos News",
-      "source": "Trespassosnews",
-      "link": "https://trespassosnews.com.br",
-      "time": "21/12 às 22:16",
-      "dt_iso": "2026-12-22T01:16:00+00:00",
-      "summary": "Secretaria de Tiradentes do Sul conclui obra de terraplanagem para construção de galpão industrial &nbsp;&nbsp; Três Passos News",
-      "category": "industrial",
-      "keywords": [
-        "galpão",
-        "galpão industrial",
-        "construção"
-      ],
-      "score": 7,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Industrial"
-      ]
-    },
-    {
-      "id": "ae00fcc9eb",
-      "headline": "Sob o radar do mercado, bilionário Carlos Slim avança sobre a Braskem | Dezembro 2026 - XP Investimentos",
+      "id": "ae0eb1fea0",
+      "headline": "Sócio chinês? Magalu dispara 12% na bolsa com notícia de negociação com JD.com | Dezembro 2026 - XP Investimentos",
       "source": "Conteudos",
       "link": "https://conteudos.xpi.com.br",
-      "time": "hoje, 10:55",
-      "dt_iso": "2026-12-28T13:55:06+00:00",
-      "summary": "Sob o radar do mercado, bilionário Carlos Slim avança sobre a Braskem | Dezembro 2026 &nbsp;&nbsp; XP Investimentos",
+      "time": "hoje, 11:59",
+      "dt_iso": "2026-12-29T14:59:33+00:00",
+      "summary": "Sócio chinês? Magalu dispara 12% na bolsa com notícia de negociação com JD.com | Dezembro 2026 &nbsp;&nbsp; XP Investimentos",
       "category": "logistica",
       "keywords": [
-        "braskem",
+        "magalu",
         "investimento",
         "investimentos"
       ],
@@ -142,39 +101,40 @@
       ]
     },
     {
-      "id": "029d850407",
-      "headline": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística",
-      "source": "Exame",
-      "link": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
-      "time": "hoje, 15:30",
-      "dt_iso": "2026-12-28T18:30:59+00:00",
-      "summary": "Projeto de reorganização de rotas para ampliar o uso de biometano, desenvolvido com a Transmaroni, venceu o prêmio da Abralog 2026",
-      "category": "logistica",
+      "id": "16ec7876a5",
+      "headline": "Família Muffato negocia ampliação de participação acionária no Assaí - Giro News",
+      "source": "Gironews",
+      "link": "https://gironews.com",
+      "time": "hoje, 10:10",
+      "dt_iso": "2026-12-29T13:10:41+00:00",
+      "summary": "Família Muffato negocia ampliação de participação acionária no Assaí &nbsp;&nbsp; Giro News",
+      "category": "expansao",
       "keywords": [
-        "mercado livre",
-        "amplia"
+        "assaí",
+        "amplia",
+        "ampliação"
       ],
-      "score": 6,
+      "score": 7,
       "relevance": "Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
-        "Logística"
+        "Expansão"
       ]
     },
     {
-      "id": "891f9b3d3b",
-      "headline": "Assaí inaugura sua primeira loja no bairro M'Boi Mirim na Zona Sul de São Paulo - SuperVarejo",
-      "source": "Supervarejo",
-      "link": "https://www.supervarejo.com.br",
-      "time": "23/12 às 10:12",
-      "dt_iso": "2026-12-23T13:12:47+00:00",
-      "summary": "Assaí inaugura sua primeira loja no bairro M'Boi Mirim na Zona Sul de São Paulo &nbsp;&nbsp; SuperVarejo",
+      "id": "71248a929d",
+      "headline": "A MM Mega Market Vietnam inaugura oficialmente seu centro de distribuição em Hoi An. - Vietnam.vn",
+      "source": "Vietnam",
+      "link": "https://www.vietnam.vn",
+      "time": "hoje, 05:44",
+      "dt_iso": "2026-12-29T08:44:33+00:00",
+      "summary": "A MM Mega Market Vietnam inaugura oficialmente seu centro de distribuição em Hoi An. &nbsp;&nbsp; Vietnam.vn",
       "category": "logistica",
       "keywords": [
-        "assaí",
+        "centro de distribuição",
         "inaugura"
       ],
       "score": 6,
-      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "Logística"
       ]
@@ -196,6 +156,44 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "b236d52e1e",
+      "headline": "EDGE APOSTA EM EXPANSÃO DO MERCADO OFF-GRID E NOVOS NEGÓCIOS DE GÁS NATURAL EM 2027 - Petronotícias",
+      "source": "Petronoticias",
+      "link": "https://petronoticias.com.br",
+      "time": "hoje, 06:40",
+      "dt_iso": "2026-12-29T09:40:25+00:00",
+      "summary": "EDGE APOSTA EM EXPANSÃO DO MERCADO OFF-GRID E NOVOS NEGÓCIOS DE GÁS NATURAL EM 2027 &nbsp;&nbsp; Petronotícias",
+      "category": "expansao",
+      "keywords": [
+        "natura",
+        "expansão"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
+      "id": "98596b6b8e",
+      "headline": "Irmãos Muffato: como a fatia crescente no Assaí ilustra o redesenho dos supermercados no Brasil - InvestNews",
+      "source": "InvestNews",
+      "link": "https://investnews.com.br",
+      "time": "hoje, 10:34",
+      "dt_iso": "2026-12-29T13:34:13+00:00",
+      "summary": "Irmãos Muffato: como a fatia crescente no Assaí ilustra o redesenho dos supermercados no Brasil &nbsp;&nbsp; InvestNews",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "cresce"
+      ],
+      "score": 6,
+      "relevance": "Notícia relevante para o mercado logístico.",
+      "badges": [
+        "Logística"
       ]
     }
   ]
