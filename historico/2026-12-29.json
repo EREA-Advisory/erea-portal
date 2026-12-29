@@ -1,13 +1,13 @@
 {
-  "gerado_em": "29/12/2026 às 13:50",
-  "total": 10,
+  "gerado_em": "29/12/2026 às 19:00",
+  "total": 12,
   "noticias": [
     {
       "id": "9af72fb25f",
       "headline": "Luciano Hang investe R$ 250 milhões na expansão do Centro de Distribuição da Havan, o maior da América Latina, com capacidade para carga de 1.500 carretas em SC - ND Mais",
       "source": "ND Mais",
       "link": "https://ndmais.com.br",
-      "time": "hoje, 18:48",
+      "time": "ontem, 18:48",
       "dt_iso": "2026-12-28T21:48:44+00:00",
       "summary": "Luciano Hang investe R$ 250 milhões na expansão do Centro de Distribuição da Havan, o maior da América Latina, com capacidade para carga de 1.500 carretas em SC &nbsp;&nbsp; ND Mais",
       "category": "expansao",
@@ -42,6 +42,26 @@
       ]
     },
     {
+      "id": "fee22ac2c0",
+      "headline": "Mercado Livre está construindo em Campinas seu maior centro logístico com 461 mil m²; Inauguração será feita em etapas até 2028 - portalporque.com.br",
+      "source": "Portalporque",
+      "link": "https://www.portalporque.com.br",
+      "time": "hoje, 17:19",
+      "dt_iso": "2026-12-29T20:19:47+00:00",
+      "summary": "Mercado Livre está construindo em Campinas seu maior centro logístico com 461 mil m²; Inauguração será feita em etapas até 2028 &nbsp;&nbsp; portalporque.com.br",
+      "category": "expansao",
+      "keywords": [
+        "mercado livre",
+        "inaugura",
+        "inauguração"
+      ],
+      "score": 7,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades. Região(ões) mencionada(s): Campinas.",
+      "badges": [
+        "Expansão"
+      ]
+    },
+    {
       "id": "68ca1449bd",
       "headline": "Maior centro de distribuição da Shopee no Brasil terá área equivalente a 35 campos de futebol - China 2 Brazil",
       "source": "China2Brazil",
@@ -65,7 +85,7 @@
       "headline": "Eldorado recebe incentivo de R$ 1,5 bilhão para ferrovia e Suzano projeta R$ 10 bilhões em investimentos em 2027 - Notícias em Rede",
       "source": "Noticiasemrede",
       "link": "https://noticiasemrede.com.br",
-      "time": "ontem, 15:55",
+      "time": "27/12 às 15:55",
       "dt_iso": "2026-12-27T18:55:47+00:00",
       "summary": "Eldorado recebe incentivo de R$ 1,5 bilhão para ferrovia e Suzano projeta R$ 10 bilhões em investimentos em 2027 &nbsp;&nbsp; Notícias em Rede",
       "category": "logistica",
@@ -93,6 +113,26 @@
         "magalu",
         "investimento",
         "investimentos"
+      ],
+      "score": 7,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "993cfa4311",
+      "headline": "Chinesa JD.com nega investimento no Magazine Luiza; ações do Magalu despencam 10% - Times Brasil | CNBC",
+      "source": "Timesbrasil",
+      "link": "https://timesbrasil.com.br",
+      "time": "hoje, 14:04",
+      "dt_iso": "2026-12-29T17:04:00+00:00",
+      "summary": "Chinesa JD.com nega investimento no Magazine Luiza; ações do Magalu despencam 10% &nbsp;&nbsp; Times Brasil | CNBC",
+      "category": "logistica",
+      "keywords": [
+        "magazine luiza",
+        "magalu",
+        "investimento"
       ],
       "score": 7,
       "relevance": "Investimento anunciado — capital disponível para expansão física.",
