@@ -1,7 +1,48 @@
 {
-  "gerado_em": "28/12/2026 às 16:30",
-  "total": 8,
+  "gerado_em": "28/12/2026 às 21:26",
+  "total": 10,
   "noticias": [
+    {
+      "id": "7396e0bbd5",
+      "headline": "Fundação Grupo Boticário gerou quase R$ 1 bi para o país a partir da conservação da natureza",
+      "source": "Exame",
+      "link": "https://exame.com/esg/fundacao-grupo-boticario-gerou-quase-r-1-bi-para-o-pais-a-partir-da-conservacao-da-natureza/",
+      "time": "hoje, 14:50",
+      "dt_iso": "2026-12-28T17:50:05+00:00",
+      "summary": "Estudo da Unicamp revela como 35 anos de investimentos na conservação da biodiversidade contribuíram para gerar empregos e impulsionar a economia",
+      "category": "logistica",
+      "keywords": [
+        "grupo boticário",
+        "boticário",
+        "investimento",
+        "investimentos"
+      ],
+      "score": 8,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "9af72fb25f",
+      "headline": "Luciano Hang investe R$ 250 milhões na expansão do Centro de Distribuição da Havan, o maior da América Latina, com capacidade para carga de 1.500 carretas em SC - ND Mais",
+      "source": "ND Mais",
+      "link": "https://ndmais.com.br",
+      "time": "hoje, 18:48",
+      "dt_iso": "2026-12-28T21:48:44+00:00",
+      "summary": "Luciano Hang investe R$ 250 milhões na expansão do Centro de Distribuição da Havan, o maior da América Latina, com capacidade para carga de 1.500 carretas em SC &nbsp;&nbsp; ND Mais",
+      "category": "expansao",
+      "keywords": [
+        "centro de distribuição",
+        "expansão",
+        "investe"
+      ],
+      "score": 7,
+      "relevance": "Expansão de CD — demanda direta por imóvel logístico. Sinal de expansão — prospecção ativa recomendada. Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Expansão"
+      ]
+    },
     {
       "id": "e051f31136",
       "headline": "Galpão do Mercado Livre utiliza sistema de água gelada - Revista do Frio",
@@ -101,6 +142,44 @@
       ]
     },
     {
+      "id": "029d850407",
+      "headline": "Além dos elétricos: Mercado Livre amplia aposta na descarbonização de sua logística",
+      "source": "Exame",
+      "link": "https://exame.com/esg/alem-dos-eletricos-mercado-livre-amplia-aposta-na-descarbonizacao-de-sua-logistica/",
+      "time": "hoje, 15:30",
+      "dt_iso": "2026-12-28T18:30:59+00:00",
+      "summary": "Projeto de reorganização de rotas para ampliar o uso de biometano, desenvolvido com a Transmaroni, venceu o prêmio da Abralog 2026",
+      "category": "logistica",
+      "keywords": [
+        "mercado livre",
+        "amplia"
+      ],
+      "score": 6,
+      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
+      "id": "891f9b3d3b",
+      "headline": "Assaí inaugura sua primeira loja no bairro M'Boi Mirim na Zona Sul de São Paulo - SuperVarejo",
+      "source": "Supervarejo",
+      "link": "https://www.supervarejo.com.br",
+      "time": "23/12 às 10:12",
+      "dt_iso": "2026-12-23T13:12:47+00:00",
+      "summary": "Assaí inaugura sua primeira loja no bairro M'Boi Mirim na Zona Sul de São Paulo &nbsp;&nbsp; SuperVarejo",
+      "category": "logistica",
+      "keywords": [
+        "assaí",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "Logística"
+      ]
+    },
+    {
       "id": "50ae488b6e",
       "headline": "2,4 milhões de pedidos por dia! Shopee inaugura o seu maior centro logístico no Brasil - Serra Noticiário",
       "source": "Serranoticiario",
@@ -117,44 +196,6 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
       "badges": [
         "E-commerce"
-      ]
-    },
-    {
-      "id": "c7c35fa6f1",
-      "headline": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas - BA de Valor",
-      "source": "Badevalor",
-      "link": "https://badevalor.com.br",
-      "time": "21/12 às 17:50",
-      "dt_iso": "2026-12-21T20:50:27+00:00",
-      "summary": "Braskem amplia frota naval para fortalecer competitividade global e gerar novas receitas &nbsp;&nbsp; BA de Valor",
-      "category": "logistica",
-      "keywords": [
-        "braskem",
-        "amplia"
-      ],
-      "score": 6,
-      "relevance": "Sinal de expansão — prospecção ativa recomendada.",
-      "badges": [
-        "Logística"
-      ]
-    },
-    {
-      "id": "decab2e710",
-      "headline": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% - InfoMoney",
-      "source": "InfoMoney",
-      "link": "https://www.infomoney.com.br",
-      "time": "21/12 às 18:28",
-      "dt_iso": "2026-12-21T21:28:31+00:00",
-      "summary": "Casas Bahia tem prejuízo bilionário no 3T, abre caminho para rivais e BHIA3 cai 6,35% &nbsp;&nbsp; InfoMoney",
-      "category": "logistica",
-      "keywords": [
-        "casas bahia",
-        "abre"
-      ],
-      "score": 6,
-      "relevance": "Notícia relevante para o mercado logístico.",
-      "badges": [
-        "Logística"
       ]
     }
   ]
