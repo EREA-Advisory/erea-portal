@@ -1,5 +1,5 @@
 {
-  "gerado_em": "01/01/2027 às 13:58",
+  "gerado_em": "01/01/2027 às 18:57",
   "total": 13,
   "noticias": [
     {
@@ -22,6 +22,27 @@
       "relevance": "Inauguração confirmada — prospecção para próximas unidades. Sinal de expansão — prospecção ativa recomendada.",
       "badges": [
         "Expansão"
+      ]
+    },
+    {
+      "id": "7e3eaf1204",
+      "headline": "Boticário, GPA, IBM e mais: os galpões que os FIIs terão de realugar em 2027 - Clube FII News",
+      "source": "Clubefiinews",
+      "link": "https://www.clubefiinews.com.br",
+      "time": "29/12 às 08:32",
+      "dt_iso": "2026-12-29T11:32:00+00:00",
+      "summary": "Boticário, GPA, IBM e mais: os galpões que os FIIs terão de realugar em 2027 &nbsp;&nbsp; Clube FII News",
+      "category": "investimento",
+      "keywords": [
+        "boticário",
+        "galpões",
+        "aluga"
+      ],
+      "score": 8,
+      "relevance": "Movimento de capital — FII com apetite por aquisição de ativos logísticos.",
+      "badges": [
+        "Destaque",
+        "Investimento"
       ]
     },
     {
@@ -200,25 +221,6 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
-      ]
-    },
-    {
-      "id": "aff12cae4e",
-      "headline": "Ações do Magalu despencam 19,76% após chinesa JD.com negar investimento - Times Brasil | CNBC",
-      "source": "Timesbrasil",
-      "link": "https://timesbrasil.com.br",
-      "time": "29/12 às 14:04",
-      "dt_iso": "2026-12-29T17:04:00+00:00",
-      "summary": "Ações do Magalu despencam 19,76% após chinesa JD.com negar investimento &nbsp;&nbsp; Times Brasil | CNBC",
-      "category": "logistica",
-      "keywords": [
-        "magalu",
-        "investimento"
-      ],
-      "score": 6,
-      "relevance": "Investimento anunciado — capital disponível para expansão física.",
-      "badges": [
-        "Logística"
       ]
     },
     {
