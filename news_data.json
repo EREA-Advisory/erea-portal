@@ -1,6 +1,6 @@
 {
-  "gerado_em": "01/01/2027 às 18:57",
-  "total": 13,
+  "gerado_em": "02/01/2027 às 12:54",
+  "total": 15,
   "noticias": [
     {
       "id": "d5c5539ec3",
@@ -150,7 +150,7 @@
       "headline": "CPLG11 lucra R$ 95 milhões com venda de galpões; o que vem agora? - Suno - Investimentos Inteligentes",
       "source": "Suno",
       "link": "https://www.suno.com.br",
-      "time": "ontem, 19:41",
+      "time": "30/12 às 19:41",
       "dt_iso": "2026-12-30T22:41:11+00:00",
       "summary": "CPLG11 lucra R$ 95 milhões com venda de galpões; o que vem agora? &nbsp;&nbsp; Suno - Investimentos Inteligentes",
       "category": "logistica",
@@ -209,7 +209,7 @@
       "headline": "BRCO11 renova com Mercado Livre e aluguel cai 6% - SpaceMoney",
       "source": "Spacemoney",
       "link": "https://www.spacemoney.com.br",
-      "time": "ontem, 21:08",
+      "time": "30/12 às 21:08",
       "dt_iso": "2026-12-31T00:08:00+00:00",
       "summary": "BRCO11 renova com Mercado Livre e aluguel cai 6% &nbsp;&nbsp; SpaceMoney",
       "category": "ecommerce",
@@ -221,6 +221,44 @@
       "relevance": "Notícia relevante para o mercado logístico.",
       "badges": [
         "E-commerce"
+      ]
+    },
+    {
+      "id": "fec9991488",
+      "headline": "2,4 milhões de pedidos ao dia! Shopee inaugura o seu maior centro logístico de distribuição no Brasil - Serra Noticiário",
+      "source": "Serranoticiario",
+      "link": "https://serranoticiario.com.br",
+      "time": "hoje, 11:01",
+      "dt_iso": "2027-01-02T14:01:00+00:00",
+      "summary": "2,4 milhões de pedidos ao dia! Shopee inaugura o seu maior centro logístico de distribuição no Brasil &nbsp;&nbsp; Serra Noticiário",
+      "category": "ecommerce",
+      "keywords": [
+        "shopee",
+        "inaugura"
+      ],
+      "score": 6,
+      "relevance": "Inauguração confirmada — prospecção para próximas unidades.",
+      "badges": [
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "aff12cae4e",
+      "headline": "Ações do Magalu despencam 19,76% após chinesa JD.com negar investimento - Times Brasil | CNBC",
+      "source": "Timesbrasil",
+      "link": "https://timesbrasil.com.br",
+      "time": "29/12 às 14:04",
+      "dt_iso": "2026-12-29T17:04:00+00:00",
+      "summary": "Ações do Magalu despencam 19,76% após chinesa JD.com negar investimento &nbsp;&nbsp; Times Brasil | CNBC",
+      "category": "logistica",
+      "keywords": [
+        "magalu",
+        "investimento"
+      ],
+      "score": 6,
+      "relevance": "Investimento anunciado — capital disponível para expansão física.",
+      "badges": [
+        "Logística"
       ]
     },
     {
